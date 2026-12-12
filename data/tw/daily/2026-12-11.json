@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 21:28 (台北)",
+  "source_note": "TWSE 官方盤後實測驗證 + 完整戰情資料（含期貨微台、產業羅盤、官股、主動 ETF）",
+  "market_regime": {
+    "score": -8,
+    "min": -9,
+    "max": 9,
+    "delta_1d": -1,
+    "label": "偏空警戒",
+    "tone": "bearish",
+    "headline": "美股半導體重挫延燒，台股單日暴跌 2,066 點寫下 1999 年來第 6 大跌點",
+    "summary": "美國 11 月通膨偏高疊加 AI 融資疑慮，費半重挫 4.7% 引爆台股開低走低。三大法人同步賣超 707.5 億、投信罕見轉賣 97.2 億，惟外資期貨空單逆勢回補 3,348 口且官股大買 255.9 億承接，短線呈現「現貨恐慌、期貨與官股緩衝」的背離格局。",
+    "primary_drivers": [
+      "VIX 恐慌指數跳升至 26.23",
+      "費城半導體指數（SOX）重挫 4.7%",
+      "三大法人齊賣 707.5 億元（外資連 6 賣）"
+    ],
+    "dimensions": [
+      { "name": "國際風險（VIX / SOX）", "score": -2, "max": 2, "status": "惡化", "detail": "VIX 由 20.73 跳升至 26.23，費半跌 4.7%" },
+      { "name": "大盤價量與位階", "score": -2, "max": 2, "status": "轉弱", "detail": "加權跌 5.31% 收月線下，成交量 0.71 倍因跌停鎖量" },
+      { "name": "現貨法人力道", "score": -2, "max": 2, "status": "偏空", "detail": "三大法人合計賣超 707.5 億，投信轉賣歷史第 10 大" },
+      { "name": "期權與散戶結構", "score": -1, "max": 2, "status": "背離", "detail": "外資空單減至 -9.67 萬口，但微台散戶多單衝上 50.51%" },
+      { "name": "市場寬度與廣度", "score": -1, "max": 1, "status": "極弱", "detail": "上漲 121 家對下跌 1,659 家，52 週新低 185 檔" }
+    ]
+  },
+  "indices": {
+    "taiex": {
+      "name": "加權指數 TAIEX",
+      "close": 36814.39,
+      "change_points": -2065.73,
+      "change_pct": -5.31,
+      "open": 37759.0,
+      "high": 37759.0,
+      "low": 36744.0,
+      "prev_close": 38880.12,
+      "ma20": 39424.29,
+      "low_20d": 36033.29,
+      "low_20d_date": "11/20",
+      "volume_billion": 6196.79,
+      "volume_20d_avg_billion": 8704.03,
+      "volume_ratio": 0.71,
+      "rsi14": 36.1,
+      "drawdown_3y_pct": -26.1,
+      "intraday_position_pct": 7
+    },
+    "otc": {
+      "name": "櫃買指數 OTC",
+      "change_pct": -6.30,
+      "drawdown_3y_pct": -35.9
+    },
+    "breadth": {
+      "advancers": 121,
+      "decliners": 1659,
+      "above_ma20": 481,
+      "above_ma60": 198,
+      "total_stocks": 1902,
+      "new_high_52w": 12,
+      "new_low_52w": 185
+    },
+    "global": {
+      "vix": 26.23,
+      "vix_prev": 20.73,
+      "vix_20d_high": 35.89,
+      "sox_change_pct": -4.70
+    }
+  },
+  "divergence_radar": {
+    "verdict": "期現貨與官民嚴重背離",
+    "signals": [
+      {
+        "title": "外資期現貨背離",
+        "severity": "high",
+        "metric": "現貨 -501.9 億 vs 期貨 +3,348 口",
+        "interpretation": "外資現貨重砍 501.9 億元（連 6 賣、近 1,772 交易日第 4 百分位），但台指期淨空單反而縮減至 -96,653 口，賣壓集中現貨提款而非全面追空期貨。"
+      },
+      {
+        "title": "官股護盤吸收半數賣壓",
+        "severity": "medium",
+        "metric": "官股淨買 +255.9 億（吸收率 51%）",
+        "interpretation": "八大官股買進 721.5 億、賣出 465.6 億，主力鎖定台積電（77.8 億）、0050（30.9 億）與聯發科（15.6 億），形成政策緩衝墊。"
+      },
+      {
+        "title": "散戶微台逆勢搶反彈",
+        "severity": "high",
+        "metric": "微台多空比 50.51%（單日 +15,896 口）",
+        "interpretation": "微台散戶多空比由 34.71% 跳升至 50.51%，逼近近 20 日高點 62.14%；大跌日散戶淨多單急增至 4.78 萬口，籌碼凌亂屬反指標警訊。"
+      },
+      {
+        "title": "投信與主動 ETF 同步撤守",
+        "severity": "high",
+        "metric": "投信 -97.2 億・主動 ETF 淨賣 -46.1 億",
+        "interpretation": "投信近 10 日原本累計買超 410 億護盤，今日轉為歷史第 10 大賣超；27 檔主動式 ETF 同步淨減持 46.1 億，內資承接力道暫時撤出。"
+      }
+    ]
+  },
+  "institutional": {
+    "total_billion": -707.54,
+    "foreign_billion": -501.88,
+    "foreign_streak_days": -6,
+    "foreign_streak_total_billion": -1010.0,
+    "trust_billion": -97.16,
+    "trust_10d_billion": 410.0,
+    "dealer_billion": -108.50,
+    "inst_turnover_pct": 39.9,
+    "margin_balance_billion": 4238.2,
+    "margin_change_billion": -95.8,
+    "short_balance_lots": 203135,
+    "short_change_lots": 4597,
+    "gov_banks": {
+      "buy_billion": 721.5,
+      "sell_billion": 465.6,
+      "net_billion": 255.9,
+      "top_buys": [
+        { "code": "2330", "name": "台積電", "amount_billion": 77.8 },
+        { "code": "0050", "name": "元大台灣50", "amount_billion": 30.9 },
+        { "code": "2454", "name": "聯發科", "amount_billion": 15.6 }
+      ]
+    },
+    "foreign_buy_top10": [
+      { "code": "2618", "name": "長榮航", "lots": 19781, "change_pct": -2.84 },
+      { "code": "00662", "name": "富邦NASDAQ", "lots": 16610, "change_pct": -3.02 },
+      { "code": "00712", "name": "復華富時不動產", "lots": 16490, "change_pct": 0.76 },
+      { "code": "00679B", "name": "元大美債20年", "lots": 11914, "change_pct": 0.94 },
+      { "code": "00687B", "name": "國泰20年美債", "lots": 10537, "change_pct": 0.90 },
+      { "code": "6505", "name": "台塑化", "lots": 9012, "change_pct": -7.41 },
+      { "code": "1301", "name": "台塑", "lots": 8186, "change_pct": -6.20 },
+      { "code": "00935", "name": "野村臺灣新科技50", "lots": 7979, "change_pct": -7.92 },
+      { "code": "00795B", "name": "中信美國公債20年", "lots": 7483, "change_pct": 1.05 },
+      { "code": "009816", "name": "凱基台灣TOP50", "lots": 5297, "change_pct": -5.29 }
+    ],
+    "foreign_sell_top10": [
+      { "code": "00406A", "name": "主動中信台灣收益", "lots": -206746, "change_pct": -7.77 },
+      { "code": "0050", "name": "元大台灣50", "lots": -149786, "change_pct": -5.43 },
+      { "code": "00403A", "name": "主動統一升級50", "lots": -136145, "change_pct": -7.41 },
+      { "code": "00981A", "name": "主動統一台股增長", "lots": -107284, "change_pct": -8.94 },
+      { "code": "00991A", "name": "主動復華未來50", "lots": -37847, "change_pct": -9.32 },
+      { "code": "00919", "name": "群益台灣精選高息", "lots": -31817, "change_pct": -3.00 },
+      { "code": "009828", "name": "中信台日韓PCB", "lots": -31742, "change_pct": -9.14 },
+      { "code": "00992A", "name": "主動群益科技創新", "lots": -26623, "change_pct": -9.06 },
+      { "code": "2887", "name": "台新新光金", "lots": -26544, "change_pct": -3.89 },
+      { "code": "00400A", "name": "主動國泰動能高息", "lots": -23395, "change_pct": -8.30 }
+    ],
+    "trust_buy_top10": [
+      { "code": "2887", "name": "台新新光金", "lots": 17705, "change_pct": -3.89 },
+      { "code": "2890", "name": "永豐金", "lots": 9276, "change_pct": -0.96 },
+      { "code": "2883", "name": "凱基金", "lots": 7566, "change_pct": -2.42 },
+      { "code": "2881", "name": "富邦金", "lots": 5583, "change_pct": -3.66 },
+      { "code": "2313", "name": "華通", "lots": 4272, "change_pct": -9.96 },
+      { "code": "2886", "name": "兆豐金", "lots": 3282, "change_pct": 0.65 },
+      { "code": "6147", "name": "頎邦", "lots": 3004, "change_pct": -9.29 },
+      { "code": "2316", "name": "楠梓電", "lots": 2330, "change_pct": -4.81 },
+      { "code": "4938", "name": "和碩", "lots": 2095, "change_pct": -3.61 },
+      { "code": "5871", "name": "中租-KY", "lots": 1982, "change_pct": -2.63 }
+    ],
+    "trust_sell_top10": [
+      { "code": "2618", "name": "長榮航", "lots": -17381, "change_pct": -2.84 },
+      { "code": "1301", "name": "台塑", "lots": -15024, "change_pct": -6.20 },
+      { "code": "6505", "name": "台塑化", "lots": -13573, "change_pct": -7.41 },
+      { "code": "2891", "name": "中信金", "lots": -9127, "change_pct": -5.47 },
+      { "code": "1605", "name": "華新", "lots": -7189, "change_pct": -4.47 },
+      { "code": "2610", "name": "華航", "lots": -7007, "change_pct": -2.82 },
+      { "code": "00935", "name": "野村臺灣新科技50", "lots": -6902, "change_pct": -7.92 },
+      { "code": "1303", "name": "南亞", "lots": -5083, "change_pct": -9.92 },
+      { "code": "3711", "name": "日月光投控", "lots": -3180, "change_pct": -8.58 },
+      { "code": "2368", "name": "金像電", "lots": -2739, "change_pct": -9.87 }
+    ]
+  },
+  "futures_options": {
+    "foreign_tx_oi": -96653,
+    "foreign_tx_oi_change": 3348,
+    "foreign_tx_20d_high_short": -110600,
+    "foreign_call_oi": 15200,
+    "foreign_call_change": 1337,
+    "foreign_put_oi": 1879,
+    "foreign_put_change": 552,
+    "pcr_pct": 55.75,
+    "pcr_prev_pct": 54.83,
+    "pcr_20d_range": [30.05, 72.42],
+    "mtx_retail_ratio_pct": -9.94,
+    "mtx_retail_change_lots": 293,
+    "mtx_retail_oi": -3407,
+    "tmf_retail_ratio_pct": 50.51,
+    "tmf_retail_prev_pct": 34.71,
+    "tmf_retail_change_lots": 15896,
+    "tmf_retail_oi": 47800,
+    "tmf_20d_high_pct": 62.14,
+    "commentary": "外資期貨淨空單縮減至 -9.67 萬口，同時雙買選擇權（買權 +1,337 口、賣權 +552 口），布局大波動與反彈保護；但微台散戶多空比跳升至 50.51%，籌碼短線偏空。"
+  },
+  "sectors": {
+    "summary": "35 個產業中有 32 個遭法人賣超，僅 6 個量能高於 20 日均量；半導體與電子零組件占成交 57.74% 但明顯縮量，資金零星轉入數位雲端與文創。",
+    "items": [
+      { "name": "半導體業", "change_pct": -6.91, "net_billion": -270.15, "share_pct": 39.22, "vol_ratio": 0.61, "up_ratio": 0.02, "heat": 42.99 },
+      { "name": "電子零組件業", "change_pct": -8.24, "net_billion": -63.45, "share_pct": 18.52, "vol_ratio": 0.49, "up_ratio": 0.02, "heat": 28.4 },
+      { "name": "塑膠工業", "change_pct": -9.10, "net_billion": -41.60, "share_pct": 4.2, "vol_ratio": 0.78, "up_ratio": 0.05, "heat": 19.2 },
+      { "name": "電腦及週邊設備", "change_pct": -5.53, "net_billion": 11.20, "share_pct": 11.4, "vol_ratio": 0.85, "up_ratio": 0.12, "heat": 38.5 },
+      { "name": "金融保險業", "change_pct": -2.45, "net_billion": -18.40, "share_pct": 6.8, "vol_ratio": 0.92, "up_ratio": 0.18, "heat": 31.0 },
+      { "name": "航運業", "change_pct": -3.12, "net_billion": -9.80, "share_pct": 3.6, "vol_ratio": 0.81, "up_ratio": 0.10, "heat": 24.1 },
+      { "name": "數位雲端業", "change_pct": -3.66, "net_billion": 1.40, "share_pct": 1.8, "vol_ratio": 2.59, "up_ratio": 0.27, "heat": 46.74 },
+      { "name": "食品工業", "change_pct": -0.56, "net_billion": 2.50, "share_pct": 1.4, "vol_ratio": 0.96, "up_ratio": 0.35, "heat": 35.8 },
+      { "name": "汽車工業", "change_pct": -1.61, "net_billion": 1.20, "share_pct": 1.1, "vol_ratio": 0.88, "up_ratio": 0.20, "heat": 29.5 },
+      { "name": "文化創意業", "change_pct": -3.96, "net_billion": 0.97, "share_pct": 1.2, "vol_ratio": 1.31, "up_ratio": 0.24, "heat": 41.2 },
+      { "name": "資訊服務業", "change_pct": -2.85, "net_billion": -0.37, "share_pct": 1.5, "vol_ratio": 1.29, "up_ratio": 0.22, "heat": 37.9 }
+    ]
+  },
+  "active_etf": {
+    "verdict": "偏空",
+    "summary": "全體主動式 ETF 總買超 19.8 億、總賣超 65.8 億，淨賣超 46.1 億；減持組明顯高於增持組，電子權值與 PCB 族群普遍遭調節。",
+    "buy_total_billion": 19.8,
+    "sell_total_billion": 65.8,
+    "net_billion": -46.1,
+    "top_buys": [
+      { "code": "7769", "name": "鴻勁精密", "amount_billion": 4.1, "change_pct": -9.98 },
+      { "code": "5536", "name": "聖暉*", "amount_billion": 3.2, "change_pct": -5.76 },
+      { "code": "2330", "name": "台積電", "amount_billion": 2.4, "change_pct": -4.74 },
+      { "code": "2316", "name": "楠梓電", "amount_billion": 1.5, "change_pct": -4.81 },
+      { "code": "3653", "name": "健策", "amount_billion": 1.4, "change_pct": -7.45 },
+      { "code": "6147", "name": "頎邦", "amount_billion": 1.4, "change_pct": -9.29 },
+      { "code": "6446", "name": "藥華藥", "amount_billion": 1.0, "change_pct": -3.02 },
+      { "code": "2890", "name": "永豐金", "amount_billion": 0.60, "change_pct": -0.96 }
+    ],
+    "top_sells": [
+      { "code": "2454", "name": "聯發科", "amount_billion": -11.8, "change_pct": -8.17 },
+      { "code": "2368", "name": "金像電", "amount_billion": -6.8, "change_pct": -9.87 },
+      { "code": "2308", "name": "台達電", "amount_billion": -6.8, "change_pct": -8.61 },
+      { "code": "4958", "name": "臻鼎-KY", "amount_billion": -6.0, "change_pct": -9.88 },
+      { "code": "3665", "name": "貿聯-KY", "amount_billion": -5.4, "change_pct": -9.76 },
+      { "code": "2408", "name": "南亞科", "amount_billion": -3.9, "change_pct": -6.77 },
+      { "code": "1303", "name": "南亞", "amount_billion": -3.5, "change_pct": -9.92 },
+      { "code": "2891", "name": "中信金", "amount_billion": -2.8, "change_pct": -5.47 }
+    ]
+  },
+  "day_trading_alert": {
+    "code": "6150",
+    "name": "撼訊",
+    "prev_ratio_pct": 24.5,
+    "curr_ratio_pct": 75.3,
+    "jump_pp": 50.8,
+    "note": "當沖佔比單日跳升 +50.8 個百分點至 75.3%，為當日籌碼換手異常放大之首，需留意隔日沖賣壓與波動風險。"
+  },
+  "watchlist": [
+    { "code": "6565", "name": "物聯", "sector": "數位雲端業", "vol_ratio": 17.72, "metric": "成交 1,875 張", "yoy": "43.9% / -16.0% / 57.9%", "note": "營收年增率由負轉正，量能急增" },
+    { "code": "6690", "name": "安碁資訊", "sector": "數位雲端業", "vol_ratio": 2.1, "metric": "法人近10日 +1,509 張", "yoy": "8.6% / 8.5% / 25.8%", "note": "動能轉強，惟當日隨大盤回檔 -8.31%" },
+    { "code": "8088", "name": "品安", "sector": "半導體業", "vol_ratio": 21.67, "metric": "成交 7,037 張", "yoy": "最新 +248.2%", "note": "營收大幅轉正，法人近10日淨賣 776 張" },
+    { "code": "3105", "name": "穩懋", "sector": "半導體業", "vol_ratio": 0.38, "metric": "法人近10日 +1.84 萬張", "yoy": "連 3 月約 +30%", "note": "當日重挫 9.91% 鎖量，留意法人後續動作" },
+    { "code": "3293", "name": "鈊象", "sector": "文化創意業", "vol_ratio": 1.37, "metric": "法人連 5 買 (+3,226 張)", "yoy": "25.3% / 18.7% / 20.4%", "note": "營收穩健雙位數成長，逆勢獲法人青睞" },
+    { "code": "3029", "name": "零壹", "sector": "資訊服務業", "vol_ratio": 1.45, "metric": "法人近10日 +5,615 張", "yoy": "38.6% / 91.1% / 120.0%", "note": "營收爆發成長，當日抗跌僅回檔 -3.33%" },
+    { "code": "6221", "name": "晉泰", "sector": "資訊服務業", "vol_ratio": 1.72, "metric": "法人連 2 買 (+2,775 張)", "yoy": "最新 +182.7%", "note": "系統整合動能轉強" },
+    { "code": "5475", "name": "德宏", "sector": "電子零組件業", "vol_ratio": 3.47, "metric": "成交 1.85 萬張", "yoy": "227.6% / 388.1% / 357.3%", "note": "高基期成長，惟最新動能略降" }
+  ],
+  "pillars": [
+    {
+      "id": "tone",
+      "tag": "01 大盤定調",
+      "badge": "普跌重挫",
+      "points": [
+        "12/11 加權大跌 2,066 點收 36,814 點，寫下 1999 年以來單日跌點第 6 名、單週跌點第 3 名。",
+        "導火線為美國 11 月通膨偏高與 AI 融資疑慮，前一晚費城半導體重挫 4.7%。",
+        "跌勢集中 AI 硬體供應鏈：光通訊／矽光子中位跌 9.8%、ABF 載板中位跌 9.9%，欣興、南亞跌停。",
+        "台積電單檔拖累 792 點，前 8 大權值合計占跌點約 6 成，屬系統性全面賣壓。"
+      ]
+    },
+    {
+      "id": "intraday",
+      "tag": "02 當日走勢",
+      "badge": "單邊走低",
+      "points": [
+        "開盤 37,759 點（跳空 -1,121 點）即為全場最高點，盤中完全未曾翻紅。",
+        "賣壓集中開盤首小時，09:00 至 10:00 再挫 874 點，10:34 觸及全日最低 36,744 點。",
+        "尾盤 13:00 至 13:30 續跌 183 點，終場收在全日高低區間 7% 的極低位階。"
+      ]
+    },
+    {
+      "id": "volume",
+      "tag": "03 價量與位階",
+      "badge": "鎖量下跌",
+      "points": [
+        "中小型股受傷更重，櫃買大跌 6.3%（加權 -5.31%）；近 10 日加權累跌 2,494 點。",
+        "成交金額 6,197 億元僅為 20 日均量（8,704 億）的 0.71 倍，主因多檔跌停鎖死成交，非賣壓減輕。",
+        "RSI 來到 36.1 尚未達極端超賣；加權收在月線（39,424 點）下方 2,610 點，距近 3 年高點回檔 26.1%。"
+      ]
+    },
+    {
+      "id": "chips",
+      "tag": "04 籌碼與融資",
+      "badge": "土洋齊賣",
+      "points": [
+        "三大法人合計賣超 707.5 億元：外資賣超 501.9 億（連 6 賣、累計 1,010 億）、自營商賣超 108.5 億。",
+        "投信罕見轉賣 97.2 億元（2004 年來第 10 大賣超），終止近 10 日買超 410 億的護盤節奏。",
+        "上市融資單日大減 95.8 億元至 4,238.2 億元，融券增加 4,597 張至 203,135 張，浮額開始清洗。"
+      ]
+    }
+  ],
+  "playbook": {
+    "next_session": "下一個交易日（12/14 週一）",
+    "key_levels": [
+      { "label": "月線壓力（20MA）", "value": 39424.29, "type": "resistance", "note": "距收盤 +2,610 點，中期強弱分水嶺" },
+      { "label": "跳空缺口上緣（前收）", "value": 38880.12, "type": "resistance", "note": "12/10 收盤價，短線反彈首道重壓" },
+      { "label": "當日開盤價", "value": 37759.00, "type": "pivot", "note": "全場最高點，站回才算止穩訊號" },
+      { "label": "當日收盤價", "value": 36814.39, "type": "current", "note": "收在當日區間低檔 7%" },
+      { "label": "短線防守線（當日低點）", "value": 36744.00, "type": "support", "note": "守住且外資賣超縮減 → 賣壓暫歇" },
+      { "label": "波段關鍵支撐（20日低點）", "value": 36033.29, "type": "support", "note": "11/20 收盤低點，跌破視為中期轉弱" }
+    ],
+    "scenarios": [
+      {
+        "name": "劇本 A｜急跌止穩築底",
+        "condition": "美股 12/11 夜盤止跌 + 加權守住 36,744 點 + 外資現貨賣超縮至 200 億內",
+        "action": "視為恐慌急殺後的賣壓暫歇，觀察官股與投信回補標的（金融、防禦型與營收高成長軟體股）。",
+        "tone": "bullish"
+      },
+      {
+        "name": "劇本 B｜破底延續殺盤",
+        "condition": "跌破 36,744 點並回測 36,033 點 + 外資續賣逾 500 億 + 台指期空單重返 -10 萬口",
+        "action": "確認法人賣壓未歇且微台散戶多單面臨停損多殺多，嚴控部位、等待融資連續清洗與量縮見底。",
+        "tone": "bearish"
+      },
+      {
+        "name": "劇本 C｜量縮反彈逃命",
+        "condition": "開低反彈但無法站回 37,759 點 + 成交量持續低於 6,500 億 + 跌停打開後賣壓再現",
+        "action": "屬於技術性反彈而非趨勢反轉，留意高當沖比個股（如撼訊）與 AI 上游材料股的解套賣壓。",
+        "tone": "neutral"
+      }
+    ],
+    "events": [
+      { "date": "12/11 (五) 晚間", "title": "美股常態交易與台指期夜盤", "impact": "高", "detail": "美股對通膨與 AI 題材的二次反應將直接定價週一開盤" },
+      { "date": "12/15 (二)", "title": "重點法說會：群聯、凱基金、聯茂", "impact": "中", "detail": "觀察記憶體／CCL 供應鏈對 AI 需求與毛利率的最新展望" }
+    ]
+  }
+}

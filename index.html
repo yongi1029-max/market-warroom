@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>盤門｜台股 × 美股 AI 戰情解盤入口</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #0b1017;
+      --bg-surface: #121a24;
+      --bg-elevated: #182231;
+      --border: #233044;
+      --border-strong: #344865;
+      --ink-primary: #eef2f7;
+      --ink-secondary: #a6b5ca;
+      --ink-muted: #7587a0;
+      --gold: #e0a83b;
+      --gold-soft: rgba(224, 168, 59, 0.14);
+      --blue: #4ea1f3;
+      --blue-soft: rgba(78, 161, 243, 0.14);
+      --up: #f05a5a;
+      --down: #2ec28b;
+      --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      min-height: 100vh;
+    }
+    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .up { color: var(--up); }
+    .down { color: var(--down); }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+    .header {
+      margin-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+    }
+    .title {
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      font-size: 15px;
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 680px;
+      line-height: 1.7;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .portal-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 28px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 160ms ease, transform 160ms ease, background-color 160ms ease;
+    }
+    .portal-card:hover {
+      border-color: var(--border-strong);
+      background-color: var(--bg-elevated);
+      transform: translateY(-2px);
+    }
+    .portal-card.tw:hover { border-color: var(--gold); }
+    .portal-card.us:hover { border-color: var(--blue); }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .pill {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .pill-tw { background: var(--gold-soft); color: var(--gold); }
+    .pill-us { background: var(--blue-soft); color: var(--blue); }
+
+    .card-name {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 14px 0 6px 0;
+    }
+    .card-desc {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0;
+      line-height: 1.65;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .m-label { font-size: 12px; color: var(--ink-muted); }
+    .m-val { font-size: 20px; font-weight: 700; margin-top: 3px; }
+    .enter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .tw .enter-row { color: var(--gold); }
+    .us .enter-row { color: var(--blue); }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    @media (max-width: 820px) {
+      .grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1 class="title">盤門｜台股 × 美股 AI 戰情解盤門</h1>
+      <p class="subtitle">每日盤後自動彙整公開市場行情，透過五維度多空溫度計、跨資產背離雷達、互動式產業資金羅盤與次日劇本推演，快速掌握市場全貌。</p>
+    </header>
+
+    <section class="grid" aria-label="市場入口選擇">
+      <a href="./tw/" class="portal-card tw">
+        <div>
+          <div class="card-top">
+            <span class="pill pill-tw">TAIEX 台股戰情室</span>
+            <span id="twDate" class="mono" style="font-size:12px;color:var(--ink-muted);">讀取中...</span>
+          </div>
+          <h2 class="card-name">台股盤門</h2>
+          <p class="card-desc">加權與櫃買總覽、三大法人與官股籌碼、外資期貨與微台散戶背離、產業資金羅盤、主動式 ETF 動向與土洋對作篩選。</p>
+        </div>
+        <div class="metrics">
+          <div>
+            <div class="m-label">加權指數收盤</div>
+            <div id="twClose" class="m-val mono">--</div>
+          </div>
+          <div>
+            <div class="m-label">盤門多空溫度計</div>
+            <div id="twScore" class="m-val mono">--</div>
+          </div>
+        </div>
+        <div class="enter-row">
+          <span>進入台股戰情室</span>
+          <span class="mono">./tw/</span>
+        </div>
+      </a>
+
+      <a href="./us/" class="portal-card us">
+        <div>
+          <div class="card-top">
+            <span class="pill pill-us">US Market 美股戰情室</span>
+            <span id="usDate" class="mono" style="font-size:12px;color:var(--ink-muted);">讀取中...</span>
+          </div>
+          <h2 class="card-name">美股盤門</h2>
+          <p class="card-desc">標普、那斯達克、道瓊與費半總覽、VIX 與美債 10Y 遙測、台積電 ADR 與台股開盤風向球、12 大板塊羅盤與 Mag 7 焦點股追蹤。</p>
+        </div>
+        <div class="metrics">
+          <div>
+            <div class="m-label">標普 500 收盤</div>
+            <div id="usClose" class="m-val mono">--</div>
+          </div>
+          <div>
+            <div class="m-label">美股多空溫度計</div>
+            <div id="usScore" class="m-val mono">--</div>
+          </div>
+        </div>
+        <div class="enter-row">
+          <span>進入美股戰情室</span>
+          <span class="mono">./us/</span>
+        </div>
+      </a>
+    </section>
+
+    <footer class="footer">
+      <span>資料來源：臺灣證券交易所（TWSE）、Yahoo Finance 公開行情。本站僅供研究與數據整理參考，不構成任何投資建議。</span>
+      <span class="mono">每日美股 07:30 · 台股 18:30 自動更新</span>
+    </footer>
+  </main>
+
+  <script>
+    async function loadSummary(path, prefix) {
+      try {
+        const res = await fetch(path, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        const latest = data.dates && data.dates[0];
+        if (!latest) return;
+        document.getElementById(prefix + "Date").textContent = "資料日 " + latest.date;
+        const cls = latest.change_pct > 0 ? "up" : latest.change_pct < 0 ? "down" : "";
+        const sign = latest.change_pct > 0 ? "+" : "";
+        const closeEl = document.getElementById(prefix + "Close");
+        closeEl.className = "m-val mono " + cls;
+        closeEl.textContent = `${Number(latest.close).toLocaleString("en-US", { maximumFractionDigits: 2 })} (${sign}${latest.change_pct}%)`;
+        const sSign = latest.score > 0 ? "+" : "";
+        document.getElementById(prefix + "Score").textContent = `${sSign}${latest.score} · ${latest.label}`;
+      } catch (_) {}
+    }
+    loadSummary("./data/tw/index.json", "tw");
+    loadSummary("./data/us/index.json", "us");
+  </script>
+</body>
+</html>

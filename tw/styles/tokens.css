@@ -1,0 +1,72 @@
+/* hallmark: v2.0.0 | scope: app | theme: custom-warroom | genre: editorial-terminal */
+/* critique: 深墨石板金融戰情室配琥珀金與台股紅漲綠跌語意色，全 Token 化無巢狀卡片 */
+
+:root {
+  /* 基礎色板：深墨戰情室（預設） */
+  --bg-canvas: #0c1118;
+  --bg-surface: #131a24;
+  --bg-elevated: #192230;
+  --bg-subtle: #101620;
+  --border-hairline: #232f40;
+  --border-strong: #32435b;
+
+  /* 文字層級 */
+  --ink-primary: #eef2f7;
+  --ink-secondary: #a6b4c8;
+  --ink-muted: #76879e;
+  --ink-inverse: #0c1118;
+
+  /* 品牌強調色：金融琥珀金 */
+  --accent: #e0a83b;
+  --accent-soft: rgba(224, 168, 59, 0.14);
+  --accent-hover: #edb94f;
+
+  /* 台股語意色：紅漲、綠跌、琥珀中性 */
+  --tw-up: #f05a5a;
+  --tw-up-soft: rgba(240, 90, 90, 0.14);
+  --tw-down: #2ec28b;
+  --tw-down-soft: rgba(46, 194, 139, 0.14);
+  --tw-warn: #e6a23c;
+  --tw-warn-soft: rgba(230, 162, 60, 0.14);
+  --tw-info: #569cd6;
+  --tw-info-soft: rgba(86, 156, 214, 0.14);
+
+  /* 字體系統 */
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* 尺度與間距 */
+  --container-max: 1320px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --gap-grid: 16px;
+  --focus-ring: 2px solid var(--accent);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #f3efe6;
+  --bg-surface: #fffdfa;
+  --bg-elevated: #f8f4ec;
+  --bg-subtle: #ede7da;
+  --border-hairline: #dfd6c5;
+  --border-strong: #c7bba4;
+
+  --ink-primary: #17202e;
+  --ink-secondary: #4a5568;
+  --ink-muted: #6c7584;
+  --ink-inverse: #ffffff;
+
+  --accent: #a66c12;
+  --accent-soft: rgba(166, 108, 18, 0.11);
+  --accent-hover: #8a570b;
+
+  --tw-up: #c93333;
+  --tw-up-soft: rgba(201, 51, 51, 0.10);
+  --tw-down: #12805c;
+  --tw-down-soft: rgba(18, 128, 92, 0.10);
+  --tw-warn: #b86e00;
+  --tw-warn-soft: rgba(184, 110, 0, 0.11);
+  --tw-info: #1d5fa7;
+  --tw-info-soft: rgba(29, 95, 167, 0.10);
+}

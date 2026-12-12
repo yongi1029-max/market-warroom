@@ -1,0 +1,13 @@
+{
+  "latest": "2026-12-11",
+  "dates": [
+    {
+      "date": "2026-12-11",
+      "close": 7066.17,
+      "change_pct": 0.28,
+      "score": -1,
+      "label": "震盪偏弱",
+      "source": "Yahoo Finance 即時同步"
+    }
+  ]
+}

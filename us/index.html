@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美股盤門｜US Market War Room</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18" />
+            <path d="M12 3a14 14 0 0 1 0 18" />
+            <path d="M12 3a14 14 0 0 0 0 18" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">美股盤門 US Market War Room</h1>
+          <p class="brand-sub">美股盤後多空戰情 × 台股開盤風向系統</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <a href="../" class="btn">雙市場首頁</a>
+        <a href="../tw/" class="btn">切換台股盤門</a>
+        <select id="dateSelect" class="date-select" aria-label="選擇美股交易日"></select>
+        <span class="badge badge-accent">盤後自動更新</span>
+        <button id="exportBtn" class="btn" type="button">匯出早報</button>
+        <button id="colorModeBtn" class="btn" type="button" title="切換紅漲綠跌或美股綠漲紅跌">紅漲綠跌</button>
+        <button id="themeBtn" class="btn" type="button">日報亮色</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="statusToast" class="status-toast" role="status" aria-live="polite">
+    <div class="status-toast-box">
+      <span id="statusToastMsg"></span>
+      <button id="closeToastBtn" class="btn" type="button" style="padding:3px 9px;font-size:12px;">關閉</button>
+    </div>
+  </div>
+
+  <main class="main-shell">
+    <!-- 第一屏：美股定調 + 多空溫度計 + 8 格四大指數與總經遙測 -->
+    <section class="hero-grid" aria-label="美股總覽與環境分數">
+      <div class="panel">
+        <div class="hero-meta-row">
+          <span id="regimeBadge" class="badge badge-neutral">載入中</span>
+          <span id="twLinkBadge" class="badge badge-accent"></span>
+          <span id="reportDateTag" class="mono text-muted" style="font-size:12px;"></span>
+        </div>
+        <h2 id="heroHeadline" class="hero-headline">正在載入美股盤門戰情資料...</h2>
+        <p id="heroSummary" class="hero-summary"></p>
+
+        <div class="gauge-layout">
+          <div class="gauge-box">
+            <div id="regimeGaugeMount" aria-label="美股多空溫度計"></div>
+            <div id="regimeDrivers" class="text-muted" style="font-size:12px;margin-top:4px;"></div>
+          </div>
+          <div id="dimensionList" class="dim-list"></div>
+        </div>
+      </div>
+
+      <div class="panel" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+        <div class="panel-header" style="margin-bottom:0;padding-bottom:10px;">
+          <h3 class="panel-title">四大指數與總經遙測</h3>
+          <span id="generatedAt" class="panel-meta mono"></span>
+        </div>
+        <div id="telemetryGrid" class="telemetry-grid"></div>
+      </div>
+    </section>
+
+    <!-- 量能焦點異動快訊 -->
+    <section id="spotlightSection" style="display:none;" aria-label="焦點量能異動">
+      <div class="alert-strip" id="spotlightContent"></div>
+    </section>
+
+    <!-- 跨資產背離偵測雷達 -->
+    <section class="panel" aria-label="跨資產背離偵測雷達">
+      <div class="panel-header">
+        <h3 class="panel-title">跨資產背離與台股連動雷達</h3>
+        <span id="divergenceVerdict" class="badge badge-accent"></span>
+      </div>
+      <div id="radarGrid" class="radar-grid"></div>
+    </section>
+
+    <!-- 美股 12 大板塊互動資金羅盤 -->
+    <section class="panel" aria-label="美股板塊資金羅盤">
+      <div class="panel-header">
+        <h3 class="panel-title">美股 12 大板塊資金羅盤（漲跌幅 × 相對標普超額強度 × 量能倍數）</h3>
+        <span class="panel-meta">滑過或點擊泡泡檢視板塊診斷</span>
+      </div>
+      <p id="sectorSummary" class="text-muted" style="margin:0 0 14px 0;font-size:13.5px;"></p>
+      <div class="compass-layout">
+        <div class="compass-svg-wrap" id="compassMount"></div>
+        <div class="compass-inspector" id="compassInspector"></div>
+      </div>
+    </section>
+
+    <!-- 四段盤勢解盤 + 明日戰術劇本 -->
+    <section class="split-grid" aria-label="美股盤勢拆解與劇本">
+      <div class="panel">
+        <div class="panel-header">
+          <h3 class="panel-title">結構化美股解盤與關鍵價位</h3>
+          <span class="panel-meta">含台股隔日開盤風向</span>
+        </div>
+        <div id="pillarTabs" class="tabs" role="tablist"></div>
+        <div id="pillarBody"></div>
+        <div class="levels-list" id="keyLevelsList"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h3 class="panel-title">下一個交易日戰術劇本</h3>
+          <span id="nextSessionTag" class="panel-meta"></span>
+        </div>
+        <div id="scenarioStack" class="scenario-stack"></div>
+      </div>
+    </section>
+
+    <!-- Mag 7 與 AI 半導體焦點股追蹤中心 -->
+    <section class="panel" aria-label="科技七巨頭與 AI 半導體追蹤">
+      <div class="panel-header">
+        <h3 class="panel-title">科技巨頭（Mag 7）與 AI 半導體焦點追蹤</h3>
+        <span class="panel-meta">即時對照漲跌、5 日動能、量比、20MA 位階與 RSI14</span>
+      </div>
+      <div class="table-toolbar">
+        <div id="stockTabs" class="tabs" style="margin-bottom:0;" role="tablist"></div>
+        <input id="stockSearch" class="search-input" type="search" placeholder="篩選代號、名稱或分類（例如 NVDA、TSM、AI）" aria-label="篩選美股個股" />
+      </div>
+      <div id="stockTableMount"></div>
+    </section>
+
+    <footer class="footer-note">
+      <span>美股盤門 US Market War Room 彙整 Yahoo Finance 公開行情作研究分析，不構成任何投資建議。</span>
+      <span class="mono">公開靜態版 · 每日美股盤後自動更新</span>
+    </footer>
+  </main>
+
+  <!-- 匯出早報 Modal -->
+  <div id="exportModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="exportModalTitle" style="margin:0;font-size:15px;">匯出美股盤門精簡早報（Markdown / 文字版）</h3>
+        <button id="closeModalBtn" class="btn" type="button" style="padding:4px 10px;">關閉</button>
+      </div>
+      <div class="modal-body">
+        <textarea id="briefTextarea" class="brief-textarea" readonly></textarea>
+        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:12px;">
+          <button id="copyBriefBtn" class="btn btn-primary" type="button">複製全文</button>
+          <button id="downloadBriefBtn" class="btn" type="button">下載 .md 檔案</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/charts.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
