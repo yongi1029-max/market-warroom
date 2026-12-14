@@ -224,7 +224,7 @@
   <script>
     async function loadSummary(path, prefix) {
       try {
-        const res = await fetch(path, { cache: "no-store" });
+        const res = await fetch(`${path}?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) return;
         const data = await res.json();
         const latest = data.dates && data.dates[0];

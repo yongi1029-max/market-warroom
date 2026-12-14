@@ -15,6 +15,7 @@
   const els = {
     dateSelect: document.getElementById("dateSelect"),
     refreshBtn: document.getElementById("refreshBtn"),
+    reloadBtn: document.getElementById("reloadBtn"),
     exportBtn: document.getElementById("exportBtn"),
     colorModeBtn: document.getElementById("colorModeBtn"),
     themeBtn: document.getElementById("themeBtn"),
@@ -89,7 +90,7 @@
   }
 
   async function loadDateList(selectDate) {
-    const idx = await fetchJson("../data/us/index.json");
+    const idx = await fetchJson(`../data/us/index.json?t=${Date.now()}`, { cache: "no-store" });
     state.dates = idx.dates || [];
     els.dateSelect.innerHTML = state.dates
       .map(
@@ -105,7 +106,7 @@
   }
 
   async function loadReport(dateStr) {
-    const report = await fetchJson(`../data/us/daily/${encodeURIComponent(dateStr)}.json`);
+    const report = await fetchJson(`../data/us/daily/${encodeURIComponent(dateStr)}.json?t=${Date.now()}`, { cache: "no-store" });
     state.currentDate = report.date;
     state.report = report;
     state.activePillarIdx = 0;
@@ -394,6 +395,22 @@
     state.searchQuery = e.target.value;
     renderStocks();
   });
+
+  if (els.reloadBtn) {
+    els.reloadBtn.addEventListener("click", async () => {
+      els.reloadBtn.disabled = true;
+      els.reloadBtn.textContent = "載入中...";
+      try {
+        await loadDateList();
+        showToast(`已重新載入最新美股盤後資料（最新交易日：${state.currentDate}）。若需立即觸發雲端重抓，請點擊「雲端排程」。`);
+      } catch (err) {
+        showToast(`重新載入失敗：${err.message}`);
+      } finally {
+        els.reloadBtn.disabled = false;
+        els.reloadBtn.textContent = "重新整理資料";
+      }
+    });
+  }
 
   if (els.refreshBtn) els.refreshBtn.addEventListener("click", async () => {
     els.refreshBtn.disabled = true;
