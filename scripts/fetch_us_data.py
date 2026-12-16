@@ -86,6 +86,7 @@ def fetch_symbol_history(symbol: str, retries: int = 2) -> Optional[Dict[str, An
                 continue
             payload = r.json()
             res = payload["chart"]["result"][0]
+            meta = res.get("meta") or {}
             ts_list = res.get("timestamp") or []
             q = res["indicators"]["quote"][0]
             opens = q.get("open") or []
@@ -94,19 +95,42 @@ def fetch_symbol_history(symbol: str, retries: int = 2) -> Optional[Dict[str, An
             closes = q.get("close") or []
             vols = q.get("volume") or []
 
-            bars = []
+            # 依美東日期 (UTC-5) 去重整理日 K，避免盤中快照或最後一筆 None 造成收盤價失真
+            from datetime import timedelta
+            et_tz = timezone(timedelta(hours=-5))
+            bars_by_date: Dict[str, Dict[str, Any]] = {}
             for i in range(len(ts_list)):
                 c = closes[i] if i < len(closes) else None
                 if c is None:
                     continue
-                bars.append({
+                d_str = datetime.fromtimestamp(ts_list[i], tz=et_tz).strftime("%Y-%m-%d")
+                bars_by_date[d_str] = {
                     "ts": ts_list[i],
-                    "open": opens[i] if i < len(opens) and opens[i] is not None else c,
-                    "high": highs[i] if i < len(highs) and highs[i] is not None else c,
-                    "low": lows[i] if i < len(lows) and lows[i] is not None else c,
+                    "date": d_str,
+                    "open": float(opens[i]) if i < len(opens) and opens[i] is not None else float(c),
+                    "high": float(highs[i]) if i < len(highs) and highs[i] is not None else float(c),
+                    "low": float(lows[i]) if i < len(lows) and lows[i] is not None else float(c),
                     "close": float(c),
                     "volume": float(vols[i] or 0.0) if i < len(vols) else 0.0,
-                })
+                }
+
+            # 以 meta.regularMarketPrice 覆寫／補齊最新交易日收盤價（修正 Yahoo interval=1d 尾筆延遲或 None）
+            reg_price = meta.get("regularMarketPrice")
+            reg_ts = meta.get("regularMarketTime")
+            if reg_price is not None and reg_ts is not None:
+                reg_date = datetime.fromtimestamp(reg_ts, tz=et_tz).strftime("%Y-%m-%d")
+                existing = bars_by_date.get(reg_date)
+                bars_by_date[reg_date] = {
+                    "ts": reg_ts,
+                    "date": reg_date,
+                    "open": existing["open"] if existing else float(reg_price),
+                    "high": float(meta.get("regularMarketDayHigh") or (existing["high"] if existing else reg_price)),
+                    "low": float(meta.get("regularMarketDayLow") or (existing["low"] if existing else reg_price)),
+                    "close": float(reg_price),
+                    "volume": float(meta.get("regularMarketVolume") or (existing["volume"] if existing else 0.0)),
+                }
+
+            bars = [bars_by_date[k] for k in sorted(bars_by_date.keys())]
             if len(bars) < 2:
                 return None
 
@@ -142,13 +166,12 @@ def fetch_symbol_history(symbol: str, retries: int = 2) -> Optional[Dict[str, An
             base_5d = bars[-6]["close"] if len(bars) >= 6 else bars[0]["close"]
             chg_5d_pct = ((last["close"] - base_5d) / base_5d * 100.0) if base_5d else 0.0
 
-            # 交易日期（美東 UTC-5 近似）
-            trade_dt = datetime.fromtimestamp(last["ts"], tz=timezone.utc)
-            low_dt = datetime.fromtimestamp(low_20d_bar["ts"], tz=timezone.utc)
+            # 交易日期（已轉為美東日期）
+            low_dt = datetime.fromtimestamp(low_20d_bar["ts"], tz=et_tz)
 
             return {
                 "symbol": symbol,
-                "date": trade_dt.strftime("%Y-%m-%d"),
+                "date": last["date"],
                 "open": round(last["open"], 2),
                 "high": round(last["high"], 2),
                 "low": round(last["low"], 2),
