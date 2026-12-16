@@ -1,49 +1,49 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15 07:53 (台北)",
+  "generated_at": "2026-12-16 04:49 (台北)",
   "source_note": "即時同步自臺灣證券交易所 (TWSE) 與 Yahoo Finance 公開行情",
   "market_regime": {
-    "score": -9,
+    "score": -8,
     "min": -9,
     "max": 9,
     "delta_1d": 0,
     "label": "偏空警戒",
     "tone": "bearish",
-    "headline": "加權指數收 36,102.06 點（-2.50%），三大法人合計 -298.4 億元",
-    "summary": "今日加權指數變動 -926.11 點，成交金額 6,225.5 億元（為 20 日均量 0.74 倍）。外資買賣超 -89.8 億、投信 -214.0 億，盤面呈現「偏空警戒」格局。",
+    "headline": "加權指數收 36,102.06 點（-2.50%），三大法人合計 -283.1 億元",
+    "summary": "今日加權指數變動 -926.11 點，成交金額 6,280.3 億元（為 20 日均量 0.75 倍）。外資買賣超 -89.8 億、投信 -198.7 億，盤面呈現「偏空警戒」格局。",
     "primary_drivers": [
-      "VIX 恐慌指數 24.61",
-      "費城半導體 SOX -3.07%",
-      "三大法人合計 -298.4 億元"
+      "VIX 恐慌指數 25.4",
+      "費城半導體 SOX -0.52%",
+      "三大法人合計 -283.1 億元"
     ],
     "dimensions": [
       {
         "name": "國際風險（VIX / SOX）",
-        "score": -2,
+        "score": -1,
         "max": 2,
         "status": "警戒",
-        "detail": "VIX 24.61・SOX -3.07%"
+        "detail": "VIX 25.4・SOX -0.52%"
       },
       {
         "name": "大盤價量與位階",
         "score": -2,
         "max": 2,
         "status": "轉弱",
-        "detail": "收 36,102・20MA 39,024・量比 0.74x"
+        "detail": "收 36,102・20MA 39,024・量比 0.75x"
       },
       {
         "name": "現貨法人力道",
         "score": -2,
         "max": 2,
         "status": "賣超",
-        "detail": "三大法人合計 -298.4 億元"
+        "detail": "三大法人合計 -283.1 億元"
       },
       {
         "name": "外資與投信動向",
         "score": -2,
         "max": 2,
         "status": "同步賣",
-        "detail": "外資 -89.8 億・投信 -214.0 億"
+        "detail": "外資 -89.8 億・投信 -198.7 億"
       },
       {
         "name": "市場寬度與廣度",
@@ -67,9 +67,9 @@
       "ma20": 39024.2,
       "low_20d": 36033.29,
       "low_20d_date": "11/20",
-      "volume_billion": 6225.53,
+      "volume_billion": 6280.26,
       "volume_20d_avg_billion": 8406.06,
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.75,
       "rsi14": 40.9,
       "drawdown_3y_pct": 0.0,
       "intraday_position_pct": 18
@@ -89,10 +89,10 @@
       "new_low_52w": 0
     },
     "global": {
-      "vix": 24.61,
-      "vix_prev": 23.25,
-      "vix_20d_high": 24.61,
-      "sox_change_pct": -3.07
+      "vix": 25.4,
+      "vix_prev": 24.61,
+      "vix_20d_high": 25.4,
+      "sox_change_pct": -0.52
     }
   },
   "divergence_radar": {
@@ -107,40 +107,284 @@
       {
         "title": "投信內資態度",
         "severity": "medium",
-        "metric": "投信 -214.0 億元",
+        "metric": "投信 -198.7 億元",
         "interpretation": "投信買賣超反映本土主動基金與 ETF 申贖節奏，與外資同向時趨勢更明確。"
       },
       {
         "title": "信用交易變化",
         "severity": "low",
-        "metric": "融資 +0.0 億・融券 +0 張",
-        "interpretation": "上市融資餘額目前為 0.0 億元，可搭配大盤漲跌判斷散戶籌碼浮額。"
+        "metric": "融資 -16.1 億・融券 -11,748 張",
+        "interpretation": "上市融資餘額目前為 4,180.5 億元，可搭配大盤漲跌判斷散戶籌碼浮額。"
       }
     ]
   },
   "institutional": {
-    "total_billion": -298.43,
+    "total_billion": -283.14,
     "foreign_billion": -89.77,
     "foreign_streak_days": -1,
     "foreign_streak_total_billion": -89.77,
-    "trust_billion": -213.99,
-    "trust_10d_billion": -213.99,
+    "trust_billion": -198.7,
+    "trust_10d_billion": -198.7,
     "dealer_billion": 5.33,
     "inst_turnover_pct": 0.0,
-    "margin_balance_billion": 0.0,
-    "margin_change_billion": 0.0,
-    "short_balance_lots": 0,
-    "short_change_lots": 0,
+    "margin_balance_billion": 4180.5,
+    "margin_change_billion": -16.1,
+    "short_balance_lots": 203620,
+    "short_change_lots": -11748,
     "gov_banks": {
       "buy_billion": 0.0,
       "sell_billion": 0.0,
       "net_billion": 0.0,
       "top_buys": []
     },
-    "foreign_buy_top10": [],
-    "foreign_sell_top10": [],
-    "trust_buy_top10": [],
-    "trust_sell_top10": []
+    "foreign_buy_top10": [
+      {
+        "code": "00407A",
+        "name": "主動凱基台灣",
+        "lots": 14833,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00981A",
+        "name": "主動統一台股增長",
+        "lots": 14635,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2618",
+        "name": "長榮航",
+        "lots": 11264,
+        "change_pct": 0.0
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "lots": 10350,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00712",
+        "name": "復華富時不動產",
+        "lots": 9525,
+        "change_pct": 0.0
+      },
+      {
+        "code": "6505",
+        "name": "台塑化",
+        "lots": 9436,
+        "change_pct": 0.0
+      },
+      {
+        "code": "3189",
+        "name": "景碩",
+        "lots": 8507,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00632R",
+        "name": "元大台灣50反1",
+        "lots": 8344,
+        "change_pct": 0.0
+      },
+      {
+        "code": "4958",
+        "name": "臻鼎-KY",
+        "lots": 6712,
+        "change_pct": 0.0
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "lots": 6533,
+        "change_pct": 0.0
+      }
+    ],
+    "foreign_sell_top10": [
+      {
+        "code": "00406A",
+        "name": "主動中信台灣收益",
+        "lots": -78333,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00631L",
+        "name": "元大台灣50正2",
+        "lots": -43255,
+        "change_pct": 0.0
+      },
+      {
+        "code": "0050",
+        "name": "元大台灣50",
+        "lots": -40506,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00919",
+        "name": "群益台灣精選高息",
+        "lots": -21623,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2887",
+        "name": "台新新光金",
+        "lots": -21210,
+        "change_pct": 0.0
+      },
+      {
+        "code": "1802",
+        "name": "台玻",
+        "lots": -19156,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "lots": -13348,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2330",
+        "name": "台積電",
+        "lots": -9502,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "lots": -9213,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2610",
+        "name": "華航",
+        "lots": -8950,
+        "change_pct": 0.0
+      }
+    ],
+    "trust_buy_top10": [
+      {
+        "code": "2887",
+        "name": "台新新光金",
+        "lots": 19929,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "lots": 12046,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "lots": 5490,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2603",
+        "name": "長榮",
+        "lots": 3764,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2347",
+        "name": "聯強",
+        "lots": 3672,
+        "change_pct": 0.0
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "lots": 3324,
+        "change_pct": 0.0
+      },
+      {
+        "code": "4938",
+        "name": "和碩",
+        "lots": 2873,
+        "change_pct": 0.0
+      },
+      {
+        "code": "0056",
+        "name": "元大高股息",
+        "lots": 2635,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00685L",
+        "name": "群益臺灣加權正2",
+        "lots": 2560,
+        "change_pct": 0.0
+      },
+      {
+        "code": "1402",
+        "name": "遠東新",
+        "lots": 2466,
+        "change_pct": 0.0
+      }
+    ],
+    "trust_sell_top10": [
+      {
+        "code": "2618",
+        "name": "長榮航",
+        "lots": -21542,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "lots": -13776,
+        "change_pct": 0.0
+      },
+      {
+        "code": "6505",
+        "name": "台塑化",
+        "lots": -10698,
+        "change_pct": 0.0
+      },
+      {
+        "code": "1301",
+        "name": "台塑",
+        "lots": -8115,
+        "change_pct": 0.0
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "lots": -7824,
+        "change_pct": 0.0
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "lots": -7794,
+        "change_pct": 0.0
+      },
+      {
+        "code": "1101",
+        "name": "台泥",
+        "lots": -7259,
+        "change_pct": 0.0
+      },
+      {
+        "code": "4958",
+        "name": "臻鼎-KY",
+        "lots": -4693,
+        "change_pct": 0.0
+      },
+      {
+        "code": "3189",
+        "name": "景碩",
+        "lots": -4174,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "lots": -3883,
+        "change_pct": 0.0
+      }
+    ]
   },
   "futures_options": {
     "foreign_tx_oi": 0,
@@ -188,7 +432,7 @@
       "badge": "偏空警戒",
       "points": [
         "加權指數收 36,102.06 點，單日變動 -926.11 點（-2.50%）。",
-        "成交金額 6,225.5 億元，相較近 20 日均量（8,406.1 億元）為 0.74 倍。",
+        "成交金額 6,280.3 億元，相較近 20 日均量（8,406.1 億元）為 0.75 倍。",
         "市場廣度方面，上漲 199 家、下跌 797 家。"
       ]
     },
@@ -206,8 +450,8 @@
       "tag": "03 法人與信用交易",
       "badge": "法人賣超",
       "points": [
-        "三大法人合計 -298.43 億元：外資 -89.77 億、投信 -213.99 億、自營商 +5.33 億。",
-        "上市融資餘額 0.0 億元（單日 +0.0 億），融券餘額 0 張（單日 +0 張）。"
+        "三大法人合計 -283.14 億元：外資 -89.77 億、投信 -198.70 億、自營商 +5.33 億。",
+        "上市融資餘額 4,180.5 億元（單日 -16.1 億），融券餘額 203,620 張（單日 -11,748 張）。"
       ]
     }
   ],
