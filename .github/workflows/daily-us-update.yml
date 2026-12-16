@@ -2,8 +2,9 @@ name: Daily US Market Update (07:30 Taipei)
 
 on:
   schedule:
-    # 週一至週五 UTC 23:30 = 台北時間週二至週六 07:30（美股盤後、台股開盤前）
-    - cron: "30 23 * * 1-5"
+    # 避開整點/半點 GitHub 尖峰排隊：台北時間 07:17 與 08:47 雙時段備援
+    - cron: "17 23 * * 1-5"
+    - cron: "47 0 * * 2-6"
   workflow_dispatch:
 
 permissions:
