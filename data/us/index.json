@@ -10,6 +10,14 @@
       "source": "Yahoo Finance 即時同步"
     },
     {
+      "date": "2026-12-14",
+      "close": 6984.58,
+      "change_pct": -1.15,
+      "score": -8,
+      "label": "偏空警戒",
+      "source": "Yahoo Finance 即時同步"
+    },
+    {
       "date": "2026-12-11",
       "close": 7066.17,
       "change_pct": 0.28,
