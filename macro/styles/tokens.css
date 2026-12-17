@@ -1,0 +1,79 @@
+/* hallmark: v2.0.0 | scope: app | theme: custom-macro-warroom | genre: editorial-terminal */
+/* critique: 深墨戰情室基底配宏觀靛藍識別色與可切換漲跌語意色，全 Token 化無巢狀卡片 */
+
+:root {
+  --bg-canvas: #0b0e17;
+  --bg-surface: #121726;
+  --bg-elevated: #1a2136;
+  --bg-subtle: #0f1320;
+  --border-hairline: #232c45;
+  --border-strong: #354369;
+
+  --ink-primary: #eef1fa;
+  --ink-secondary: #a8b3cf;
+  --ink-muted: #7684a6;
+  --ink-inverse: #0b0e17;
+
+  /* 匯債門專屬品牌強調色：宏觀靛藍 */
+  --accent: #818cf8;
+  --accent-soft: rgba(129, 140, 248, 0.14);
+  --accent-hover: #a5b4fc;
+  --gold: #e0a83b;
+
+  --mkt-up: #f05a5a;
+  --mkt-up-soft: rgba(240, 90, 90, 0.14);
+  --mkt-down: #2ec28b;
+  --mkt-down-soft: rgba(46, 194, 139, 0.14);
+  --mkt-warn: #e6a23c;
+  --mkt-warn-soft: rgba(230, 162, 60, 0.14);
+
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --container-max: 1320px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --gap-grid: 16px;
+  --focus-ring: 2px solid var(--accent);
+}
+
+[data-color-mode="us"] {
+  --mkt-up: #2ec28b;
+  --mkt-up-soft: rgba(46, 194, 139, 0.14);
+  --mkt-down: #f05a5a;
+  --mkt-down-soft: rgba(240, 90, 90, 0.14);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #f1f2f8;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f6f7fc;
+  --bg-subtle: #ebedf7;
+  --border-hairline: #dadde9;
+  --border-strong: #bfc5dc;
+
+  --ink-primary: #161b2e;
+  --ink-secondary: #48516b;
+  --ink-muted: #67728f;
+  --ink-inverse: #ffffff;
+
+  --accent: #4f46e5;
+  --accent-soft: rgba(79, 70, 229, 0.11);
+  --accent-hover: #4338ca;
+  --gold: #a66c12;
+
+  --mkt-up: #c93333;
+  --mkt-up-soft: rgba(201, 51, 51, 0.10);
+  --mkt-down: #12805c;
+  --mkt-down-soft: rgba(18, 128, 92, 0.10);
+  --mkt-warn: #b86e00;
+  --mkt-warn-soft: rgba(184, 110, 0, 0.11);
+}
+
+[data-theme="light"][data-color-mode="us"] {
+  --mkt-up: #12805c;
+  --mkt-up-soft: rgba(18, 128, 92, 0.10);
+  --mkt-down: #c93333;
+  --mkt-down-soft: rgba(201, 51, 51, 0.10);
+}

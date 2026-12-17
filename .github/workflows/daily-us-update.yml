@@ -37,11 +37,12 @@ jobs:
           BEFORE=$(python -c "import json; print(json.load(open('data/us/index.json', encoding='utf-8')).get('latest', ''))")
           echo "date=$BEFORE" >> $GITHUB_OUTPUT
 
-      - name: Fetch latest US market, ETF & Crypto data
+      - name: Fetch latest US market, ETF, Crypto & Macro data
         run: |
           python scripts/fetch_us_data.py
           python scripts/fetch_etf_data.py || true
           python scripts/fetch_crypto_data.py || true
+          python scripts/fetch_macro_data.py || true
 
       - name: Check if new trading day arrived
         id: curr
@@ -58,7 +59,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/us/ data/etf/ data/crypto/
+          git add data/us/ data/etf/ data/crypto/ data/macro/
           if git diff --staged --quiet; then
             echo "No new US market data changes."
           else

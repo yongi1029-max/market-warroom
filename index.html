@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>盤門｜台股 × 美股 × ETF × 加密貨幣 AI 戰情解盤門</title>
+  <title>盤門｜台股 × 美股 × ETF × 幣門 × 匯債全資產戰情門</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -25,6 +25,8 @@
       --teal-soft: rgba(43, 191, 159, 0.14);
       --amber: #f59e0b;
       --amber-soft: rgba(245, 158, 11, 0.14);
+      --indigo: #818cf8;
+      --indigo-soft: rgba(129, 140, 248, 0.14);
       --up: #f05a5a;
       --down: #2ec28b;
       --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
@@ -70,8 +72,8 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
     }
     .portal-card {
       display: flex;
@@ -95,6 +97,7 @@
     .portal-card.us:hover { border-color: var(--blue); }
     .portal-card.etf:hover { border-color: var(--teal); }
     .portal-card.crypto:hover { border-color: var(--amber); }
+    .portal-card.macro:hover { border-color: var(--indigo); }
 
     .card-top {
       display: flex;
@@ -112,6 +115,7 @@
     .pill-us { background: var(--blue-soft); color: var(--blue); }
     .pill-etf { background: var(--teal-soft); color: var(--teal); }
     .pill-crypto { background: var(--amber-soft); color: var(--amber); }
+    .pill-macro { background: var(--indigo-soft); color: var(--indigo); }
 
     .card-name {
       font-size: 22px;
@@ -146,6 +150,7 @@
     .us .enter-row { color: var(--blue); }
     .etf .enter-row { color: var(--teal); }
     .crypto .enter-row { color: var(--amber); }
+    .macro .enter-row { color: var(--indigo); }
 
     .footer {
       margin-top: 40px;
@@ -169,7 +174,7 @@
 <body>
   <main class="wrap">
     <header class="header">
-      <h1 class="title">盤門｜台股 × 美股 × ETF × 加密貨幣戰情門</h1>
+      <h1 class="title">盤門｜台股 × 美股 × ETF × 幣門 × 匯債戰情門</h1>
       <p class="subtitle">每日盤後自動彙整公開市場行情，透過五維度多空溫度計、跨資產背離雷達、互動式產業資金羅盤與次日劇本推演，快速掌握市場全貌。</p>
     </header>
 
@@ -273,6 +278,31 @@
           <span class="mono">./crypto/</span>
         </div>
       </a>
+
+      <a href="./macro/" class="portal-card macro">
+        <div>
+          <div class="card-top">
+            <span class="pill pill-macro">FX &amp; Bonds 宏觀流動性</span>
+            <span id="macroDate" class="mono" style="font-size:12px;color:var(--ink-muted);">讀取中...</span>
+          </div>
+          <h2 class="card-name">匯債門 FX &amp; Bonds</h2>
+          <p class="card-desc">美國公債殖利率曲線（3M–30Y 與 20 日前對照）、10Y−3M 利差、美元指數 DXY、美元兌台幣／日圓套利監控與黃金原油對照。</p>
+        </div>
+        <div class="metrics">
+          <div>
+            <div class="m-label">美債 10Y / 台幣</div>
+            <div id="macroRate" class="m-val mono" style="font-size:18px;">--</div>
+          </div>
+          <div>
+            <div class="m-label">宏觀流動性評分</div>
+            <div id="macroScore" class="m-val mono" style="font-size:18px;">--</div>
+          </div>
+        </div>
+        <div class="enter-row">
+          <span>進入匯債戰情室</span>
+          <span class="mono">./macro/</span>
+        </div>
+      </a>
     </section>
 
     <footer class="footer">
@@ -330,6 +360,19 @@
         btcEl.textContent = `$${Number(latest.btc_close).toLocaleString("en-US", { maximumFractionDigits: 0 })} (${sign}${latest.btc_change_pct}%)`;
         const sSign = latest.score > 0 ? "+" : "";
         document.getElementById("cryptoFng").textContent = `F&G ${latest.fng} · ${sSign}${latest.score}`;
+      } catch (_) {}
+    })();
+    (async function loadMacro() {
+      try {
+        const res = await fetch(`./data/macro/index.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        const latest = data.dates && data.dates[0];
+        if (!latest) return;
+        document.getElementById("macroDate").textContent = "資料日 " + latest.date;
+        document.getElementById("macroRate").textContent = `${Number(latest.us10y).toFixed(2)}% / ${Number(latest.usdtwd).toFixed(2)}`;
+        const sSign = latest.score > 0 ? "+" : "";
+        document.getElementById("macroScore").textContent = `${sSign}${latest.score} · ${latest.label}`;
       } catch (_) {}
     })();
   </script>
