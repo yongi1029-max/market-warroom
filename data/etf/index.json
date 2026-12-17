@@ -1,0 +1,12 @@
+{
+  "latest": "2026-12-17",
+  "dates": [
+    {
+      "date": "2026-12-17",
+      "tw_cap_pct": 4.43,
+      "bond_pct": -1.04,
+      "label": "風險偏好進攻",
+      "source": "TWSE T86 + Yahoo Finance"
+    }
+  ]
+}

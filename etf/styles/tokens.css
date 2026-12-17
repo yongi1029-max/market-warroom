@@ -1,0 +1,81 @@
+/* hallmark: v2.0.0 | scope: app | theme: custom-etf-warroom | genre: editorial-terminal */
+/* critique: 深墨戰情室基底配翡翠青綠識別色與台美可切換漲跌語意色，全 Token 化無巢狀卡片 */
+
+:root {
+  --bg-canvas: #0b1116;
+  --bg-surface: #121b22;
+  --bg-elevated: #18252f;
+  --bg-subtle: #0f171d;
+  --border-hairline: #21323f;
+  --border-strong: #31495c;
+
+  --ink-primary: #eef4f6;
+  --ink-secondary: #a5bac4;
+  --ink-muted: #748c99;
+  --ink-inverse: #0b1116;
+
+  /* ETF 盤門專屬品牌強調色：翡翠青綠 */
+  --accent: #2bbf9f;
+  --accent-soft: rgba(43, 191, 159, 0.14);
+  --accent-hover: #3ad3b1;
+  --gold: #e0a83b;
+  --gold-soft: rgba(224, 168, 59, 0.14);
+
+  --mkt-up: #f05a5a;
+  --mkt-up-soft: rgba(240, 90, 90, 0.14);
+  --mkt-down: #2ec28b;
+  --mkt-down-soft: rgba(46, 194, 139, 0.14);
+  --mkt-warn: #e6a23c;
+  --mkt-warn-soft: rgba(230, 162, 60, 0.14);
+
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --container-max: 1320px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --gap-grid: 16px;
+  --focus-ring: 2px solid var(--accent);
+}
+
+[data-color-mode="us"] {
+  --mkt-up: #2ec28b;
+  --mkt-up-soft: rgba(46, 194, 139, 0.14);
+  --mkt-down: #f05a5a;
+  --mkt-down-soft: rgba(240, 90, 90, 0.14);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #eef4f2;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f5faf8;
+  --bg-subtle: #e9f1ee;
+  --border-hairline: #d4e2dd;
+  --border-strong: #b6ccc5;
+
+  --ink-primary: #132227;
+  --ink-secondary: #435a63;
+  --ink-muted: #607a84;
+  --ink-inverse: #ffffff;
+
+  --accent: #0f8a70;
+  --accent-soft: rgba(15, 138, 112, 0.11);
+  --accent-hover: #0b6f59;
+  --gold: #a66c12;
+  --gold-soft: rgba(166, 108, 18, 0.11);
+
+  --mkt-up: #c93333;
+  --mkt-up-soft: rgba(201, 51, 51, 0.10);
+  --mkt-down: #12805c;
+  --mkt-down-soft: rgba(18, 128, 92, 0.10);
+  --mkt-warn: #b86e00;
+  --mkt-warn-soft: rgba(184, 110, 0, 0.11);
+}
+
+[data-theme="light"][data-color-mode="us"] {
+  --mkt-up: #12805c;
+  --mkt-up-soft: rgba(18, 128, 92, 0.10);
+  --mkt-down: #c93333;
+  --mkt-down-soft: rgba(201, 51, 51, 0.10);
+}

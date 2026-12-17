@@ -21,6 +21,8 @@
       --gold-soft: rgba(224, 168, 59, 0.14);
       --blue: #4ea1f3;
       --blue-soft: rgba(78, 161, 243, 0.14);
+      --teal: #2bbf9f;
+      --teal-soft: rgba(43, 191, 159, 0.14);
       --up: #f05a5a;
       --down: #2ec28b;
       --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
@@ -66,8 +68,8 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
     }
     .portal-card {
       display: flex;
@@ -89,6 +91,7 @@
     }
     .portal-card.tw:hover { border-color: var(--gold); }
     .portal-card.us:hover { border-color: var(--blue); }
+    .portal-card.etf:hover { border-color: var(--teal); }
 
     .card-top {
       display: flex;
@@ -104,6 +107,7 @@
     }
     .pill-tw { background: var(--gold-soft); color: var(--gold); }
     .pill-us { background: var(--blue-soft); color: var(--blue); }
+    .pill-etf { background: var(--teal-soft); color: var(--teal); }
 
     .card-name {
       font-size: 22px;
@@ -136,6 +140,7 @@
     }
     .tw .enter-row { color: var(--gold); }
     .us .enter-row { color: var(--blue); }
+    .etf .enter-row { color: var(--teal); }
 
     .footer {
       margin-top: 40px;
@@ -159,7 +164,7 @@
 <body>
   <main class="wrap">
     <header class="header">
-      <h1 class="title">盤門｜台股 × 美股 AI 戰情解盤門</h1>
+      <h1 class="title">盤門｜台股 × 美股 × ETF AI 戰情解盤門</h1>
       <p class="subtitle">每日盤後自動彙整公開市場行情，透過五維度多空溫度計、跨資產背離雷達、互動式產業資金羅盤與次日劇本推演，快速掌握市場全貌。</p>
     </header>
 
@@ -213,6 +218,31 @@
           <span class="mono">./us/</span>
         </div>
       </a>
+
+      <a href="./etf/" class="portal-card etf">
+        <div>
+          <div class="card-top">
+            <span class="pill pill-etf">TW × US ETF 資金流</span>
+            <span id="etfDate" class="mono" style="font-size:12px;color:var(--ink-muted);">讀取中...</span>
+          </div>
+          <h2 class="card-name">ETF 盤門</h2>
+          <p class="card-desc">台股熱門市值、高股息、長天期美債、主動式 ETF 法人籌碼（T86），以及美股 SPY／QQQ／SMH／TLT／GLD 跨資產動能羅盤。</p>
+        </div>
+        <div class="metrics">
+          <div>
+            <div class="m-label">台股市值 / 美債</div>
+            <div id="etfMetric" class="m-val mono" style="font-size:17px;">--</div>
+          </div>
+          <div>
+            <div class="m-label">ETF 資金風格</div>
+            <div id="etfLabel" class="m-val" style="font-size:17px;">--</div>
+          </div>
+        </div>
+        <div class="enter-row">
+          <span>進入 ETF 戰情室</span>
+          <span class="mono">./etf/</span>
+        </div>
+      </a>
     </section>
 
     <footer class="footer">
@@ -241,6 +271,20 @@
     }
     loadSummary("./data/tw/index.json", "tw");
     loadSummary("./data/us/index.json", "us");
+    (async function loadETF() {
+      try {
+        const res = await fetch(`./data/etf/index.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        const latest = data.dates && data.dates[0];
+        if (!latest) return;
+        document.getElementById("etfDate").textContent = "資料日 " + latest.date;
+        const s1 = latest.tw_cap_pct > 0 ? "+" : "";
+        const s2 = latest.bond_pct > 0 ? "+" : "";
+        document.getElementById("etfMetric").textContent = `${s1}${latest.tw_cap_pct}% / ${s2}${latest.bond_pct}%`;
+        document.getElementById("etfLabel").textContent = latest.label || "--";
+      } catch (_) {}
+    })();
   </script>
 </body>
 </html>
