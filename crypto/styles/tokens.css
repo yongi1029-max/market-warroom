@@ -1,0 +1,77 @@
+/* hallmark: v2.0.0 | scope: app | theme: custom-crypto-warroom | genre: editorial-terminal */
+/* critique: 深墨戰情室基底配電光橘金識別色與可切換漲跌語意色，全 Token 化無巢狀卡片 */
+
+:root {
+  --bg-canvas: #0c0f14;
+  --bg-surface: #141820;
+  --bg-elevated: #1c222d;
+  --bg-subtle: #10141b;
+  --border-hairline: #262e3c;
+  --border-strong: #394458;
+
+  --ink-primary: #f2f4f7;
+  --ink-secondary: #aeb8c7;
+  --ink-muted: #7a8799;
+  --ink-inverse: #0c0f14;
+
+  /* 幣門專屬品牌強調色：電光橘金 */
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+  --accent-hover: #fbbf24;
+
+  --mkt-up: #f05a5a;
+  --mkt-up-soft: rgba(240, 90, 90, 0.14);
+  --mkt-down: #2ec28b;
+  --mkt-down-soft: rgba(46, 194, 139, 0.14);
+  --mkt-warn: #f59e0b;
+  --mkt-warn-soft: rgba(245, 158, 11, 0.14);
+
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --container-max: 1320px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --gap-grid: 16px;
+  --focus-ring: 2px solid var(--accent);
+}
+
+[data-color-mode="us"] {
+  --mkt-up: #2ec28b;
+  --mkt-up-soft: rgba(46, 194, 139, 0.14);
+  --mkt-down: #f05a5a;
+  --mkt-down-soft: rgba(240, 90, 90, 0.14);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #f6f3ee;
+  --bg-surface: #ffffff;
+  --bg-elevated: #faf8f4;
+  --bg-subtle: #f1ede6;
+  --border-hairline: #e2dbd0;
+  --border-strong: #ccc2b2;
+
+  --ink-primary: #1a1d24;
+  --ink-secondary: #4e5665;
+  --ink-muted: #6f7787;
+  --ink-inverse: #ffffff;
+
+  --accent: #c27803;
+  --accent-soft: rgba(194, 120, 3, 0.11);
+  --accent-hover: #9c5f02;
+
+  --mkt-up: #c93333;
+  --mkt-up-soft: rgba(201, 51, 51, 0.10);
+  --mkt-down: #12805c;
+  --mkt-down-soft: rgba(18, 128, 92, 0.10);
+  --mkt-warn: #b86e00;
+  --mkt-warn-soft: rgba(184, 110, 0, 0.11);
+}
+
+[data-theme="light"][data-color-mode="us"] {
+  --mkt-up: #12805c;
+  --mkt-up-soft: rgba(18, 128, 92, 0.10);
+  --mkt-down: #c93333;
+  --mkt-down-soft: rgba(201, 51, 51, 0.10);
+}
