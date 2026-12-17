@@ -6,6 +6,12 @@ on:
     - cron: "17 23 * * 1-5"
     - cron: "47 0 * * 2-6"
   workflow_dispatch:
+    inputs:
+      force_email:
+        description: "強制寄出最新一筆美股早報（即使今天已寄過）"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -25,8 +31,25 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Record previous latest date
+        id: prev
+        run: |
+          BEFORE=$(python -c "import json; print(json.load(open('data/us/index.json', encoding='utf-8')).get('latest', ''))")
+          echo "date=$BEFORE" >> $GITHUB_OUTPUT
+
       - name: Fetch latest US market data
         run: python scripts/fetch_us_data.py
+
+      - name: Check if new trading day arrived
+        id: curr
+        run: |
+          AFTER=$(python -c "import json; print(json.load(open('data/us/index.json', encoding='utf-8')).get('latest', ''))")
+          echo "date=$AFTER" >> $GITHUB_OUTPUT
+          if [ "$AFTER" != "${{ steps.prev.outputs.date }}" ]; then
+            echo "is_new=true" >> $GITHUB_OUTPUT
+          else
+            echo "is_new=false" >> $GITHUB_OUTPUT
+          fi
 
       - name: Commit and push updated data
         run: |
@@ -36,6 +59,14 @@ jobs:
           if git diff --staged --quiet; then
             echo "No new US market data changes."
           else
-            git commit -m "chore(us): update daily US market war room data"
+            git commit -m "chore(us): update daily US market war room data (${{ steps.curr.outputs.date }})"
             git push
           fi
+
+      - name: Send Gmail Morning Brief (only on new trading day or force_email)
+        if: steps.curr.outputs.is_new == 'true' || inputs.force_email == true
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python scripts/send_cloud_email.py us
