@@ -1,6 +1,14 @@
 {
-  "latest": "2026-12-17",
+  "latest": "2026-12-18",
   "dates": [
+    {
+      "date": "2026-12-18",
+      "close": 7301.33,
+      "change_pct": 1.46,
+      "score": 5,
+      "label": "偏多進攻",
+      "source": "Yahoo Finance 即時同步"
+    },
     {
       "date": "2026-12-17",
       "close": 7196.6,
