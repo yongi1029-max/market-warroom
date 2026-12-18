@@ -1,20 +1,20 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 13:57 (台北)",
+  "generated_at": "2026-12-18 18:30 (台北)",
   "source_note": "同步自臺灣證券交易所 T86（ETF 法人籌碼）與 Yahoo Finance 公開行情",
   "regime": {
-    "label": "風險偏好進攻",
-    "tone": "bullish",
-    "headline": "科技與市值 ETF 雙線領漲（台股市值 +4.29%、美股科技 +7.17%），資金積極擁抱成長股",
-    "summary": "今日跨資產 ETF 平均表現：台股市值／科技 +4.29%、台股高股息 +1.80%、美股科技／半導體 +7.17%、長天期美債 -0.57%、黃金白銀避險 +1.97%。證交所最新（2026-12-17）共統計 253 檔上市 ETF，主動式 ETF 外資合計 +85,981 張。"
+    "label": "跨資產均衡整理",
+    "tone": "neutral",
+    "headline": "台股市值 ETF -0.12%、高股息 +0.06%、美債 -0.57%，跨資產資金呈區間輪動",
+    "summary": "今日跨資產 ETF 平均表現：台股市值／科技 -0.12%、台股高股息 +0.06%、美股科技／半導體 +7.17%、長天期美債 -0.57%、黃金白銀避險 +1.97%。證交所最新（2026-12-18）共統計 251 檔上市 ETF，主動式 ETF 外資合計 -134,372 張。"
   },
   "buckets": {
-    "tw_cap_pct": 4.29,
-    "tw_div_pct": 1.8,
+    "tw_cap_pct": -0.12,
+    "tw_div_pct": 0.06,
     "us_tech_pct": 7.17,
     "bond_pct": -0.57,
     "safe_pct": 1.97,
-    "active_foreign_net_lots": 85981
+    "active_foreign_net_lots": -134372
   },
   "compass": [
     {
@@ -24,12 +24,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 90.0,
-      "change_pct": 4.05,
-      "change_5d_pct": -1.21,
-      "change_20d_pct": 6.57,
-      "dist_ma20_pct": -1.62,
-      "vol_ratio": 0.67,
-      "rsi14": 46.0
+      "change_pct": 0.06,
+      "change_5d_pct": 4.47,
+      "change_20d_pct": 3.45,
+      "dist_ma20_pct": -1.91,
+      "vol_ratio": 0.71,
+      "rsi14": 36.6
     },
     {
       "code": "0056",
@@ -38,12 +38,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 44.97,
-      "change_pct": 1.81,
-      "change_5d_pct": -3.99,
-      "change_20d_pct": 1.49,
-      "dist_ma20_pct": -3.32,
-      "vol_ratio": 0.58,
-      "rsi14": 42.0
+      "change_pct": -0.75,
+      "change_5d_pct": -0.07,
+      "change_20d_pct": -0.95,
+      "dist_ma20_pct": -3.42,
+      "vol_ratio": 0.62,
+      "rsi14": 36.5
     },
     {
       "code": "00878",
@@ -52,12 +52,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 27.66,
-      "change_pct": 1.58,
-      "change_5d_pct": -2.78,
-      "change_20d_pct": -1.32,
-      "dist_ma20_pct": -3.43,
-      "vol_ratio": 0.55,
-      "rsi14": 36.6
+      "change_pct": -0.25,
+      "change_5d_pct": 0.58,
+      "change_20d_pct": -1.39,
+      "dist_ma20_pct": -3.38,
+      "vol_ratio": 0.58,
+      "rsi14": 30.3
     },
     {
       "code": "00919",
@@ -66,12 +66,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 25.64,
-      "change_pct": 3.3,
-      "change_5d_pct": -6.11,
-      "change_20d_pct": -6.73,
-      "dist_ma20_pct": -6.96,
+      "change_pct": 0.27,
+      "change_5d_pct": -3.21,
+      "change_20d_pct": -5.46,
+      "dist_ma20_pct": -6.63,
       "vol_ratio": 0.47,
-      "rsi14": 24.2
+      "rsi14": 21.6
     },
     {
       "code": "00713",
@@ -80,12 +80,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 59.1,
-      "change_pct": 0.85,
-      "change_5d_pct": -1.34,
+      "change_pct": 0.6,
+      "change_5d_pct": 0.0,
       "change_20d_pct": 1.9,
-      "dist_ma20_pct": -0.44,
-      "vol_ratio": 0.84,
-      "rsi14": 44.2
+      "dist_ma20_pct": -0.51,
+      "vol_ratio": 0.85,
+      "rsi14": 41.7
     },
     {
       "code": "00935",
@@ -94,12 +94,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 44.22,
-      "change_pct": 4.56,
-      "change_5d_pct": -2.15,
-      "change_20d_pct": 11.61,
-      "dist_ma20_pct": -1.19,
-      "vol_ratio": 0.53,
-      "rsi14": 48.7
+      "change_pct": -0.63,
+      "change_5d_pct": 6.27,
+      "change_20d_pct": 4.74,
+      "dist_ma20_pct": -1.72,
+      "vol_ratio": 0.54,
+      "rsi14": 41.5
     },
     {
       "code": "00757",
@@ -108,12 +108,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 133.4,
-      "change_pct": 4.55,
-      "change_5d_pct": 4.14,
-      "change_20d_pct": 6.46,
-      "dist_ma20_pct": 4.34,
-      "vol_ratio": 0.86,
-      "rsi14": 58.8
+      "change_pct": 2.81,
+      "change_5d_pct": 6.76,
+      "change_20d_pct": 8.28,
+      "dist_ma20_pct": 4.16,
+      "vol_ratio": 0.88,
+      "rsi14": 57.2
     },
     {
       "code": "00679B",
@@ -250,12 +250,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 90.0,
-      "change_pct": 4.05,
-      "change_5d_pct": -1.21,
-      "change_20d_pct": 6.57,
-      "dist_ma20_pct": -1.62,
-      "vol_ratio": 0.67,
-      "rsi14": 46.0
+      "change_pct": 0.06,
+      "change_5d_pct": 4.47,
+      "change_20d_pct": 3.45,
+      "dist_ma20_pct": -1.91,
+      "vol_ratio": 0.71,
+      "rsi14": 36.6
     },
     {
       "code": "006208",
@@ -264,12 +264,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 202.55,
-      "change_pct": 4.27,
-      "change_5d_pct": -1.51,
-      "change_20d_pct": 6.72,
-      "dist_ma20_pct": -1.6,
-      "vol_ratio": 1.26,
-      "rsi14": 46.1
+      "change_pct": 0.2,
+      "change_5d_pct": 4.57,
+      "change_20d_pct": 3.58,
+      "dist_ma20_pct": -1.89,
+      "vol_ratio": 1.27,
+      "rsi14": 37.7
     },
     {
       "code": "0056",
@@ -278,12 +278,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 44.97,
-      "change_pct": 1.81,
-      "change_5d_pct": -3.99,
-      "change_20d_pct": 1.49,
-      "dist_ma20_pct": -3.32,
-      "vol_ratio": 0.58,
-      "rsi14": 42.0
+      "change_pct": -0.75,
+      "change_5d_pct": -0.07,
+      "change_20d_pct": -0.95,
+      "dist_ma20_pct": -3.42,
+      "vol_ratio": 0.62,
+      "rsi14": 36.5
     },
     {
       "code": "00878",
@@ -292,12 +292,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 27.66,
-      "change_pct": 1.58,
-      "change_5d_pct": -2.78,
-      "change_20d_pct": -1.32,
-      "dist_ma20_pct": -3.43,
-      "vol_ratio": 0.55,
-      "rsi14": 36.6
+      "change_pct": -0.25,
+      "change_5d_pct": 0.58,
+      "change_20d_pct": -1.39,
+      "dist_ma20_pct": -3.38,
+      "vol_ratio": 0.58,
+      "rsi14": 30.3
     },
     {
       "code": "00919",
@@ -306,12 +306,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 25.64,
-      "change_pct": 3.3,
-      "change_5d_pct": -6.11,
-      "change_20d_pct": -6.73,
-      "dist_ma20_pct": -6.96,
+      "change_pct": 0.27,
+      "change_5d_pct": -3.21,
+      "change_20d_pct": -5.46,
+      "dist_ma20_pct": -6.63,
       "vol_ratio": 0.47,
-      "rsi14": 24.2
+      "rsi14": 21.6
     },
     {
       "code": "00929",
@@ -320,12 +320,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 22.61,
-      "change_pct": 0.85,
-      "change_5d_pct": -2.5,
-      "change_20d_pct": 7.31,
-      "dist_ma20_pct": -0.62,
-      "vol_ratio": 0.63,
-      "rsi14": 47.8
+      "change_pct": 0.22,
+      "change_5d_pct": 2.17,
+      "change_20d_pct": 4.15,
+      "dist_ma20_pct": -0.94,
+      "vol_ratio": 0.65,
+      "rsi14": 42.8
     },
     {
       "code": "00713",
@@ -334,12 +334,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 59.1,
-      "change_pct": 0.85,
-      "change_5d_pct": -1.34,
+      "change_pct": 0.6,
+      "change_5d_pct": 0.0,
       "change_20d_pct": 1.9,
-      "dist_ma20_pct": -0.44,
-      "vol_ratio": 0.84,
-      "rsi14": 44.2
+      "dist_ma20_pct": -0.51,
+      "vol_ratio": 0.85,
+      "rsi14": 41.7
     },
     {
       "code": "00940",
@@ -348,12 +348,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 11.15,
-      "change_pct": 2.39,
-      "change_5d_pct": -1.06,
-      "change_20d_pct": 4.89,
-      "dist_ma20_pct": -0.29,
-      "vol_ratio": 0.55,
-      "rsi14": 47.8
+      "change_pct": 0.27,
+      "change_5d_pct": 2.86,
+      "change_20d_pct": 2.67,
+      "dist_ma20_pct": -0.51,
+      "vol_ratio": 0.56,
+      "rsi14": 41.9
     },
     {
       "code": "00935",
@@ -362,12 +362,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 44.22,
-      "change_pct": 4.56,
-      "change_5d_pct": -2.15,
-      "change_20d_pct": 11.61,
-      "dist_ma20_pct": -1.19,
-      "vol_ratio": 0.53,
-      "rsi14": 48.7
+      "change_pct": -0.63,
+      "change_5d_pct": 6.27,
+      "change_20d_pct": 4.74,
+      "dist_ma20_pct": -1.72,
+      "vol_ratio": 0.54,
+      "rsi14": 41.5
     },
     {
       "code": "00757",
@@ -376,12 +376,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 133.4,
-      "change_pct": 4.55,
-      "change_5d_pct": 4.14,
-      "change_20d_pct": 6.46,
-      "dist_ma20_pct": 4.34,
-      "vol_ratio": 0.86,
-      "rsi14": 58.8
+      "change_pct": 2.81,
+      "change_5d_pct": 6.76,
+      "change_20d_pct": 8.28,
+      "dist_ma20_pct": 4.16,
+      "vol_ratio": 0.88,
+      "rsi14": 57.2
     },
     {
       "code": "00662",
@@ -390,12 +390,12 @@
       "market": "TW",
       "date": "2026-12-18",
       "close": 23.05,
-      "change_pct": 4.3,
-      "change_5d_pct": 2.31,
-      "change_20d_pct": 4.06,
-      "dist_ma20_pct": 2.51,
-      "vol_ratio": 0.42,
-      "rsi14": 55.1
+      "change_pct": 2.49,
+      "change_5d_pct": 5.49,
+      "change_20d_pct": 5.54,
+      "dist_ma20_pct": 2.43,
+      "vol_ratio": 0.43,
+      "rsi14": 53.0
     },
     {
       "code": "00679B",
@@ -611,169 +611,169 @@
     }
   ],
   "chips": {
-    "t86_date": "2026-12-17",
-    "total_etf_count": 253,
+    "t86_date": "2026-12-18",
+    "total_etf_count": 251,
     "foreign_buy_top10": [
-      {
-        "code": "00406A",
-        "name": "主動中信台灣收益",
-        "foreign_lots": 64225,
-        "trust_lots": 0,
-        "total_lots": 73346,
-        "is_active": true
-      },
-      {
-        "code": "009828",
-        "name": "中信台日韓PCB",
-        "foreign_lots": 27743,
-        "trust_lots": 0,
-        "total_lots": 28258,
-        "is_active": false
-      },
-      {
-        "code": "00403A",
-        "name": "主動統一升級50",
-        "foreign_lots": 23150,
-        "trust_lots": 0,
-        "total_lots": 39258,
-        "is_active": true
-      },
-      {
-        "code": "00992A",
-        "name": "主動群益科技創新",
-        "foreign_lots": 17906,
-        "trust_lots": 0,
-        "total_lots": -828,
-        "is_active": true
-      },
       {
         "code": "00631L",
         "name": "元大台灣50正2",
-        "foreign_lots": 17596,
+        "foreign_lots": 20447,
         "trust_lots": 0,
-        "total_lots": 63257,
-        "is_active": false
-      },
-      {
-        "code": "00982A",
-        "name": "主動群益台灣強棒",
-        "foreign_lots": 11215,
-        "trust_lots": 0,
-        "total_lots": 5940,
-        "is_active": true
-      },
-      {
-        "code": "009816",
-        "name": "凱基台灣TOP50",
-        "foreign_lots": 9720,
-        "trust_lots": 0,
-        "total_lots": -5310,
+        "total_lots": 126882,
         "is_active": false
       },
       {
         "code": "0050",
         "name": "元大台灣50",
-        "foreign_lots": 8560,
-        "trust_lots": 2760,
-        "total_lots": 20719,
+        "foreign_lots": 10234,
+        "trust_lots": 1870,
+        "total_lots": 28807,
         "is_active": false
       },
-      {
-        "code": "00919",
-        "name": "群益台灣精選高息",
-        "foreign_lots": 6842,
-        "trust_lots": -600,
-        "total_lots": 2581,
-        "is_active": false
-      },
-      {
-        "code": "00929",
-        "name": "復華台灣科技優息",
-        "foreign_lots": 6585,
-        "trust_lots": 0,
-        "total_lots": 8218,
-        "is_active": false
-      }
-    ],
-    "foreign_sell_top10": [
       {
         "code": "00981A",
         "name": "主動統一台股增長",
-        "foreign_lots": -28069,
-        "trust_lots": 0,
-        "total_lots": -22831,
-        "is_active": true
-      },
-      {
-        "code": "00918",
-        "name": "大華優利高填息30",
-        "foreign_lots": -12912,
-        "trust_lots": 0,
-        "total_lots": -64863,
-        "is_active": false
-      },
-      {
-        "code": "00405A",
-        "name": "主動富邦台灣龍耀",
-        "foreign_lots": -11555,
-        "trust_lots": 0,
-        "total_lots": 15221,
-        "is_active": true
-      },
-      {
-        "code": "00991A",
-        "name": "主動復華未來50",
-        "foreign_lots": -11540,
-        "trust_lots": 0,
-        "total_lots": -18406,
-        "is_active": true
-      },
-      {
-        "code": "00990A",
-        "name": "主動元大AI新經濟",
-        "foreign_lots": -10825,
-        "trust_lots": 0,
-        "total_lots": 2282,
+        "foreign_lots": 8993,
+        "trust_lots": -44,
+        "total_lots": 13108,
         "is_active": true
       },
       {
         "code": "00712",
         "name": "復華富時不動產",
-        "foreign_lots": -4958,
+        "foreign_lots": 8770,
         "trust_lots": 0,
-        "total_lots": -29797,
+        "total_lots": 12565,
+        "is_active": false
+      },
+      {
+        "code": "00988A",
+        "name": "主動統一全球創新",
+        "foreign_lots": 6030,
+        "trust_lots": 0,
+        "total_lots": 9790,
+        "is_active": true
+      },
+      {
+        "code": "00991A",
+        "name": "主動復華未來50",
+        "foreign_lots": 5894,
+        "trust_lots": 0,
+        "total_lots": 8996,
+        "is_active": true
+      },
+      {
+        "code": "00632R",
+        "name": "元大台灣50反1",
+        "foreign_lots": 4940,
+        "trust_lots": 0,
+        "total_lots": -108930,
         "is_active": false
       },
       {
         "code": "00685L",
         "name": "群益臺灣加權正2",
-        "foreign_lots": -2368,
+        "foreign_lots": 3211,
         "trust_lots": 0,
-        "total_lots": 64252,
+        "total_lots": 121698,
+        "is_active": false
+      },
+      {
+        "code": "00830",
+        "name": "國泰費城半導體",
+        "foreign_lots": 3096,
+        "trust_lots": 0,
+        "total_lots": 5325,
         "is_active": false
       },
       {
         "code": "00947",
         "name": "台新臺灣IC設計",
-        "foreign_lots": -2239,
+        "foreign_lots": 2610,
+        "trust_lots": -76,
+        "total_lots": 3298,
+        "is_active": false
+      }
+    ],
+    "foreign_sell_top10": [
+      {
+        "code": "00406A",
+        "name": "主動中信台灣收益",
+        "foreign_lots": -102657,
         "trust_lots": 0,
-        "total_lots": -6082,
+        "total_lots": -237355,
+        "is_active": true
+      },
+      {
+        "code": "00403A",
+        "name": "主動統一升級50",
+        "foreign_lots": -17205,
+        "trust_lots": 0,
+        "total_lots": -17248,
+        "is_active": true
+      },
+      {
+        "code": "0056",
+        "name": "元大高股息",
+        "foreign_lots": -7864,
+        "trust_lots": 0,
+        "total_lots": -15178,
         "is_active": false
       },
       {
-        "code": "00984D",
-        "name": "主動聯博全球非投",
-        "foreign_lots": -1405,
+        "code": "00405A",
+        "name": "主動富邦台灣龍耀",
+        "foreign_lots": -5085,
         "trust_lots": 0,
-        "total_lots": -2019,
+        "total_lots": 989,
         "is_active": true
       },
       {
         "code": "0052",
         "name": "富邦科技",
-        "foreign_lots": -1280,
-        "trust_lots": -185,
-        "total_lots": 3064,
+        "foreign_lots": -5080,
+        "trust_lots": -90,
+        "total_lots": 3,
+        "is_active": false
+      },
+      {
+        "code": "00418A",
+        "name": "主動復華台灣新星",
+        "foreign_lots": -4901,
+        "trust_lots": 0,
+        "total_lots": -3841,
+        "is_active": true
+      },
+      {
+        "code": "00919",
+        "name": "群益台灣精選高息",
+        "foreign_lots": -4761,
+        "trust_lots": 0,
+        "total_lots": 6771,
+        "is_active": false
+      },
+      {
+        "code": "00992A",
+        "name": "主動群益科技創新",
+        "foreign_lots": -4524,
+        "trust_lots": 0,
+        "total_lots": -1840,
+        "is_active": true
+      },
+      {
+        "code": "00415A",
+        "name": "主動群益核心50",
+        "foreign_lots": -4249,
+        "trust_lots": 0,
+        "total_lots": -1812,
+        "is_active": true
+      },
+      {
+        "code": "009816",
+        "name": "凱基台灣TOP50",
+        "foreign_lots": -3984,
+        "trust_lots": 1700,
+        "total_lots": 45614,
         "is_active": false
       }
     ],
@@ -781,124 +781,124 @@
       {
         "code": "00406A",
         "name": "主動中信台灣收益",
-        "foreign_lots": 64225,
+        "foreign_lots": -102657,
         "trust_lots": 0,
-        "total_lots": 73346,
-        "is_active": true
-      },
-      {
-        "code": "00981A",
-        "name": "主動統一台股增長",
-        "foreign_lots": -28069,
-        "trust_lots": 0,
-        "total_lots": -22831,
+        "total_lots": -237355,
         "is_active": true
       },
       {
         "code": "00403A",
         "name": "主動統一升級50",
-        "foreign_lots": 23150,
+        "foreign_lots": -17205,
         "trust_lots": 0,
-        "total_lots": 39258,
+        "total_lots": -17248,
         "is_active": true
       },
       {
-        "code": "00992A",
-        "name": "主動群益科技創新",
-        "foreign_lots": 17906,
-        "trust_lots": 0,
-        "total_lots": -828,
+        "code": "00981A",
+        "name": "主動統一台股增長",
+        "foreign_lots": 8993,
+        "trust_lots": -44,
+        "total_lots": 13108,
         "is_active": true
       },
       {
-        "code": "00405A",
-        "name": "主動富邦台灣龍耀",
-        "foreign_lots": -11555,
+        "code": "00988A",
+        "name": "主動統一全球創新",
+        "foreign_lots": 6030,
         "trust_lots": 0,
-        "total_lots": 15221,
+        "total_lots": 9790,
         "is_active": true
       },
       {
         "code": "00991A",
         "name": "主動復華未來50",
-        "foreign_lots": -11540,
+        "foreign_lots": 5894,
         "trust_lots": 0,
-        "total_lots": -18406,
+        "total_lots": 8996,
         "is_active": true
       },
       {
-        "code": "00982A",
-        "name": "主動群益台灣強棒",
-        "foreign_lots": 11215,
+        "code": "00405A",
+        "name": "主動富邦台灣龍耀",
+        "foreign_lots": -5085,
         "trust_lots": 0,
-        "total_lots": 5940,
-        "is_active": true
-      },
-      {
-        "code": "00990A",
-        "name": "主動元大AI新經濟",
-        "foreign_lots": -10825,
-        "trust_lots": 0,
-        "total_lots": 2282,
-        "is_active": true
-      },
-      {
-        "code": "00407A",
-        "name": "主動凱基台灣",
-        "foreign_lots": 4726,
-        "trust_lots": 0,
-        "total_lots": 8004,
-        "is_active": true
-      },
-      {
-        "code": "00412A",
-        "name": "主動安聯亞半導體",
-        "foreign_lots": 4202,
-        "trust_lots": 0,
-        "total_lots": 1245,
-        "is_active": true
-      },
-      {
-        "code": "00999A",
-        "name": "主動野村臺灣高息",
-        "foreign_lots": 3611,
-        "trust_lots": 0,
-        "total_lots": 2364,
+        "total_lots": 989,
         "is_active": true
       },
       {
         "code": "00418A",
         "name": "主動復華台灣新星",
-        "foreign_lots": 3487,
+        "foreign_lots": -4901,
         "trust_lots": 0,
-        "total_lots": 135,
+        "total_lots": -3841,
         "is_active": true
       },
       {
-        "code": "00404A",
-        "name": "主動聯博動能50",
-        "foreign_lots": 3486,
+        "code": "00992A",
+        "name": "主動群益科技創新",
+        "foreign_lots": -4524,
         "trust_lots": 0,
-        "total_lots": 4395,
+        "total_lots": -1840,
         "is_active": true
       },
       {
         "code": "00415A",
         "name": "主動群益核心50",
-        "foreign_lots": 3151,
+        "foreign_lots": -4249,
         "trust_lots": 0,
-        "total_lots": 2912,
+        "total_lots": -1812,
+        "is_active": true
+      },
+      {
+        "code": "00982A",
+        "name": "主動群益台灣強棒",
+        "foreign_lots": -3155,
+        "trust_lots": -67,
+        "total_lots": 2119,
+        "is_active": true
+      },
+      {
+        "code": "00410A",
+        "name": "主動永豐科技趨勢",
+        "foreign_lots": -3066,
+        "trust_lots": 0,
+        "total_lots": -1055,
         "is_active": true
       },
       {
         "code": "00980A",
         "name": "主動野村臺灣優選",
-        "foreign_lots": 2342,
+        "foreign_lots": -2384,
+        "trust_lots": 351,
+        "total_lots": -834,
+        "is_active": true
+      },
+      {
+        "code": "00997A",
+        "name": "主動群益美國增長",
+        "foreign_lots": 2246,
         "trust_lots": 0,
-        "total_lots": 1431,
+        "total_lots": 5619,
+        "is_active": true
+      },
+      {
+        "code": "00985A",
+        "name": "主動野村台灣50",
+        "foreign_lots": -2140,
+        "trust_lots": 0,
+        "total_lots": -2125,
+        "is_active": true
+      },
+      {
+        "code": "00407A",
+        "name": "主動凱基台灣",
+        "foreign_lots": -1650,
+        "trust_lots": 0,
+        "total_lots": 382,
         "is_active": true
       }
     ],
-    "active_foreign_net_lots": 85981
+    "active_foreign_net_lots": -134372
   }
 }

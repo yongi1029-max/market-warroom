@@ -3,9 +3,9 @@
   "dates": [
     {
       "date": "2026-12-18",
-      "tw_cap_pct": 4.29,
+      "tw_cap_pct": -0.12,
       "bond_pct": -0.57,
-      "label": "風險偏好進攻",
+      "label": "跨資產均衡整理",
       "source": "TWSE T86 + Yahoo Finance"
     },
     {
