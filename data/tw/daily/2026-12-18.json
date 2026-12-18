@@ -1,9 +1,9 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 16:18 (台北)",
+  "generated_at": "2026-12-18 16:57 (台北)",
   "source_note": "即時同步自臺灣證券交易所 (TWSE) 與 Yahoo Finance 公開行情",
   "market_regime": {
-    "score": 1,
+    "score": 2,
     "min": -9,
     "max": 9,
     "delta_1d": 0,
@@ -12,17 +12,17 @@
     "headline": "加權指數收 38,437.38 點（+0.44%），三大法人合計 +214.7 億元",
     "summary": "今日加權指數變動 +170.15 點，成交金額 10,597.0 億元（為 20 日均量 1.32 倍）。外資買賣超 +207.7 億、投信 -10.8 億，盤面呈現「溫和偏多」格局。",
     "primary_drivers": [
-      "VIX 恐慌指數 18.37",
-      "費城半導體 SOX -1.52%",
+      "VIX 恐慌指數 18.01",
+      "費城半導體 SOX -0.70%",
       "三大法人合計 +214.7 億元"
     ],
     "dimensions": [
       {
         "name": "國際風險（VIX / SOX）",
-        "score": -1,
+        "score": 0,
         "max": 2,
-        "status": "警戒",
-        "detail": "VIX 18.37・SOX -1.52%"
+        "status": "中性",
+        "detail": "VIX 18.01・SOX -0.70%"
       },
       {
         "name": "大盤價量與位階",
@@ -89,10 +89,10 @@
       "new_low_52w": 0
     },
     "global": {
-      "vix": 18.37,
+      "vix": 18.01,
       "vix_prev": 20.38,
       "vix_20d_high": 20.38,
-      "sox_change_pct": -1.52
+      "sox_change_pct": -0.7
     }
   },
   "divergence_radar": {
