@@ -3,8 +3,8 @@
   "dates": [
     {
       "date": "2026-12-23",
-      "btc_close": 44979.6,
-      "btc_change_pct": -0.01,
+      "btc_close": 45005.7,
+      "btc_change_pct": 0.05,
       "fng": 12,
       "score": -6,
       "label": "恐慌警戒"
