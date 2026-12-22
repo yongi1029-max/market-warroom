@@ -1,28 +1,28 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22 10:30 (台北)",
+  "generated_at": "2026-12-22 17:35 (台北)",
   "source_note": "即時同步自臺灣證券交易所 (TWSE) 與 Yahoo Finance 公開行情",
   "market_regime": {
-    "score": -6,
+    "score": -7,
     "min": -9,
     "max": 9,
     "delta_1d": 0,
     "label": "偏空警戒",
     "tone": "bearish",
-    "headline": "加權指數收 38,667.49 點（-2.16%），三大法人合計 -191.3 億元",
-    "summary": "今日加權指數變動 -853.20 點，成交金額 7,313.9 億元（為 20 日均量 0.92 倍）。外資買賣超 -158.1 億、投信 -33.3 億，盤面呈現「偏空警戒」格局。",
+    "headline": "加權指數收 38,667.49 點（-2.16%），三大法人合計 -178.6 億元",
+    "summary": "今日加權指數變動 -853.20 點，成交金額 7,313.9 億元（為 20 日均量 0.92 倍）。外資買賣超 -158.1 億、投信 -20.6 億，盤面呈現「偏空警戒」格局。",
     "primary_drivers": [
-      "VIX 恐慌指數 17.72",
-      "費城半導體 SOX -0.67%",
-      "三大法人合計 -191.3 億元"
+      "VIX 恐慌指數 18.1",
+      "費城半導體 SOX -5.94%",
+      "三大法人合計 -178.6 億元"
     ],
     "dimensions": [
       {
         "name": "國際風險（VIX / SOX）",
-        "score": 0,
+        "score": -1,
         "max": 2,
-        "status": "中性",
-        "detail": "VIX 17.72・SOX -0.67%"
+        "status": "警戒",
+        "detail": "VIX 18.1・SOX -5.94%"
       },
       {
         "name": "大盤價量與位階",
@@ -36,14 +36,14 @@
         "score": -2,
         "max": 2,
         "status": "賣超",
-        "detail": "三大法人合計 -191.3 億元"
+        "detail": "三大法人合計 -178.6 億元"
       },
       {
         "name": "外資與投信動向",
         "score": -2,
         "max": 2,
         "status": "同步賣",
-        "detail": "外資 -158.1 億・投信 -33.3 億"
+        "detail": "外資 -158.1 億・投信 -20.6 億"
       },
       {
         "name": "市場寬度與廣度",
@@ -89,10 +89,10 @@
       "new_low_52w": 0
     },
     "global": {
-      "vix": 17.72,
+      "vix": 18.1,
       "vix_prev": 17.0,
-      "vix_20d_high": 17.72,
-      "sox_change_pct": -0.67
+      "vix_20d_high": 18.1,
+      "sox_change_pct": -5.94
     }
   },
   "divergence_radar": {
@@ -106,31 +106,31 @@
       },
       {
         "title": "投信內資態度",
-        "severity": "medium",
-        "metric": "投信 -33.3 億元",
+        "severity": "low",
+        "metric": "投信 -20.6 億元",
         "interpretation": "投信買賣超反映本土主動基金與 ETF 申贖節奏，與外資同向時趨勢更明確。"
       },
       {
         "title": "信用交易變化",
         "severity": "low",
-        "metric": "融資 +0.0 億・融券 +0 張",
-        "interpretation": "上市融資餘額目前為 0.0 億元，可搭配大盤漲跌判斷散戶籌碼浮額。"
+        "metric": "融資 +3.3 億・融券 +17,033 張",
+        "interpretation": "上市融資餘額目前為 4,243.3 億元，可搭配大盤漲跌判斷散戶籌碼浮額。"
       }
     ]
   },
   "institutional": {
-    "total_billion": -191.27,
+    "total_billion": -178.59,
     "foreign_billion": -158.11,
     "foreign_streak_days": -1,
     "foreign_streak_total_billion": -158.11,
-    "trust_billion": -33.28,
-    "trust_10d_billion": -33.28,
+    "trust_billion": -20.6,
+    "trust_10d_billion": -20.6,
     "dealer_billion": 0.12,
     "inst_turnover_pct": 0.0,
-    "margin_balance_billion": 0.0,
-    "margin_change_billion": 0.0,
-    "short_balance_lots": 0,
-    "short_change_lots": 0,
+    "margin_balance_billion": 4243.3,
+    "margin_change_billion": 3.3,
+    "short_balance_lots": 210009,
+    "short_change_lots": 17033,
     "gov_banks": {
       "buy_billion": 0.0,
       "sell_billion": 0.0,
@@ -289,7 +289,7 @@
       {
         "code": "2303",
         "name": "聯電",
-        "lots": 11047,
+        "lots": 11121,
         "change_pct": 0.0
       },
       {
@@ -333,7 +333,7 @@
       {
         "code": "2891",
         "name": "中信金",
-        "lots": -142521,
+        "lots": -142946,
         "change_pct": 0.0
       },
       {
@@ -450,8 +450,8 @@
       "tag": "03 法人與信用交易",
       "badge": "法人賣超",
       "points": [
-        "三大法人合計 -191.27 億元：外資 -158.11 億、投信 -33.28 億、自營商 +0.12 億。",
-        "上市融資餘額 0.0 億元（單日 +0.0 億），融券餘額 0 張（單日 +0 張）。"
+        "三大法人合計 -178.59 億元：外資 -158.11 億、投信 -20.60 億、自營商 +0.12 億。",
+        "上市融資餘額 4,243.3 億元（單日 +3.3 億），融券餘額 210,009 張（單日 +17,033 張）。"
       ]
     }
   ],
