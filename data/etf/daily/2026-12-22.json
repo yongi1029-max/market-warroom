@@ -1,18 +1,18 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22 11:53 (台北)",
+  "generated_at": "2026-12-22 15:06 (台北)",
   "source_note": "同步自臺灣證券交易所 T86（ETF 法人籌碼）與 Yahoo Finance 公開行情",
   "regime": {
-    "label": "跨資產均衡整理",
+    "label": "高息防禦輪動",
     "tone": "neutral",
-    "headline": "台股市值 ETF +2.18%、高股息 +2.16%、美債 -0.50%，跨資產資金呈區間輪動",
-    "summary": "今日跨資產 ETF 平均表現：台股市值／科技 +2.18%、台股高股息 +2.16%、美股科技／半導體 -0.60%、長天期美債 -0.50%、黃金白銀避險 -1.20%。證交所最新（2026-12-21）共統計 254 檔上市 ETF，主動式 ETF 外資合計 +50,289 張。"
+    "headline": "高股息 ETF（+1.25%）表現優於市值型（+0.59%），內資偏好息收抗震標的",
+    "summary": "今日跨資產 ETF 平均表現：台股市值／科技 +0.59%、台股高股息 +1.25%、美股科技／半導體 -0.60%、長天期美債 -0.49%、黃金白銀避險 -1.20%。證交所最新（2026-12-21）共統計 254 檔上市 ETF，主動式 ETF 外資合計 +50,289 張。"
   },
   "buckets": {
-    "tw_cap_pct": 2.18,
-    "tw_div_pct": 2.16,
+    "tw_cap_pct": 0.59,
+    "tw_div_pct": 1.25,
     "us_tech_pct": -0.6,
-    "bond_pct": -0.5,
+    "bond_pct": -0.49,
     "safe_pct": -1.2,
     "active_foreign_net_lots": 50289
   },
@@ -23,13 +23,13 @@
       "category": "市值型",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 91.8,
-      "change_pct": 2.0,
-      "change_5d_pct": 5.46,
-      "change_20d_pct": -4.08,
-      "dist_ma20_pct": -0.21,
-      "vol_ratio": 0.26,
-      "rsi14": 38.5
+      "close": 90.45,
+      "change_pct": 0.5,
+      "change_5d_pct": 3.91,
+      "change_20d_pct": -5.49,
+      "dist_ma20_pct": -1.61,
+      "vol_ratio": 0.54,
+      "rsi14": 35.2
     },
     {
       "code": "0056",
@@ -37,13 +37,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 45.76,
-      "change_pct": 1.76,
-      "change_5d_pct": 2.79,
-      "change_20d_pct": -8.37,
-      "dist_ma20_pct": -1.76,
-      "vol_ratio": 0.29,
-      "rsi14": 36.6
+      "close": 45.23,
+      "change_pct": 0.58,
+      "change_5d_pct": 1.59,
+      "change_20d_pct": -9.43,
+      "dist_ma20_pct": -2.85,
+      "vol_ratio": 0.58,
+      "rsi14": 33.6
     },
     {
       "code": "00878",
@@ -51,13 +51,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 28.23,
-      "change_pct": 2.06,
-      "change_5d_pct": 2.77,
-      "change_20d_pct": -8.37,
-      "dist_ma20_pct": -1.42,
-      "vol_ratio": 0.26,
-      "rsi14": 35.4
+      "close": 27.97,
+      "change_pct": 1.12,
+      "change_5d_pct": 1.82,
+      "change_20d_pct": -9.22,
+      "dist_ma20_pct": -2.28,
+      "vol_ratio": 0.52,
+      "rsi14": 32.5
     },
     {
       "code": "00919",
@@ -65,13 +65,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 26.28,
-      "change_pct": 2.5,
-      "change_5d_pct": -0.83,
-      "change_20d_pct": -10.92,
-      "dist_ma20_pct": -4.15,
-      "vol_ratio": 0.16,
-      "rsi14": 29.3
+      "close": 26.15,
+      "change_pct": 1.99,
+      "change_5d_pct": -1.32,
+      "change_20d_pct": -11.36,
+      "dist_ma20_pct": -4.61,
+      "vol_ratio": 0.3,
+      "rsi14": 27.9
     },
     {
       "code": "00713",
@@ -79,13 +79,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 58.4,
-      "change_pct": -1.18,
-      "change_5d_pct": -1.43,
-      "change_20d_pct": -4.89,
-      "dist_ma20_pct": -1.72,
-      "vol_ratio": 0.34,
-      "rsi14": 36.4
+      "close": 58.0,
+      "change_pct": -1.86,
+      "change_5d_pct": -2.11,
+      "change_20d_pct": -5.54,
+      "dist_ma20_pct": -2.36,
+      "vol_ratio": 0.65,
+      "rsi14": 34.1
     },
     {
       "code": "00935",
@@ -93,13 +93,13 @@
       "category": "科技主題",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 45.3,
-      "change_pct": 2.44,
-      "change_5d_pct": 7.6,
-      "change_20d_pct": -2.45,
-      "dist_ma20_pct": 0.34,
-      "vol_ratio": 0.3,
-      "rsi14": 40.4
+      "close": 44.56,
+      "change_pct": 0.77,
+      "change_5d_pct": 5.84,
+      "change_20d_pct": -4.05,
+      "dist_ma20_pct": -1.22,
+      "vol_ratio": 0.55,
+      "rsi14": 38.1
     },
     {
       "code": "00757",
@@ -107,13 +107,13 @@
       "category": "美股科技",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 138.5,
-      "change_pct": 3.82,
-      "change_5d_pct": 6.83,
-      "change_20d_pct": 8.2,
-      "dist_ma20_pct": 7.5,
-      "vol_ratio": 0.27,
-      "rsi14": 62.9
+      "close": 137.9,
+      "change_pct": 3.37,
+      "change_5d_pct": 6.36,
+      "change_20d_pct": 7.73,
+      "dist_ma20_pct": 7.06,
+      "vol_ratio": 0.43,
+      "rsi14": 62.2
     },
     {
       "code": "00679B",
@@ -121,13 +121,13 @@
       "category": "長天期美債",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 26.34,
-      "change_pct": -0.6,
-      "change_5d_pct": -1.64,
-      "change_20d_pct": -0.49,
-      "dist_ma20_pct": -0.48,
-      "vol_ratio": 0.35,
-      "rsi14": 53.2
+      "close": 26.35,
+      "change_pct": -0.57,
+      "change_5d_pct": -1.61,
+      "change_20d_pct": -0.45,
+      "dist_ma20_pct": -0.45,
+      "vol_ratio": 0.51,
+      "rsi14": 53.5
     },
     {
       "code": "SPY",
@@ -249,13 +249,13 @@
       "category": "市值型",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 91.8,
-      "change_pct": 2.0,
-      "change_5d_pct": 5.46,
-      "change_20d_pct": -4.08,
-      "dist_ma20_pct": -0.21,
-      "vol_ratio": 0.26,
-      "rsi14": 38.5
+      "close": 90.45,
+      "change_pct": 0.5,
+      "change_5d_pct": 3.91,
+      "change_20d_pct": -5.49,
+      "dist_ma20_pct": -1.61,
+      "vol_ratio": 0.54,
+      "rsi14": 35.2
     },
     {
       "code": "006208",
@@ -263,13 +263,13 @@
       "category": "市值型",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 206.8,
-      "change_pct": 2.1,
-      "change_5d_pct": 5.54,
-      "change_20d_pct": -3.86,
-      "dist_ma20_pct": -0.11,
-      "vol_ratio": 0.24,
-      "rsi14": 39.0
+      "close": 203.55,
+      "change_pct": 0.49,
+      "change_5d_pct": 3.88,
+      "change_20d_pct": -5.37,
+      "dist_ma20_pct": -1.6,
+      "vol_ratio": 0.65,
+      "rsi14": 35.6
     },
     {
       "code": "0056",
@@ -277,13 +277,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 45.76,
-      "change_pct": 1.76,
-      "change_5d_pct": 2.79,
-      "change_20d_pct": -8.37,
-      "dist_ma20_pct": -1.76,
-      "vol_ratio": 0.29,
-      "rsi14": 36.6
+      "close": 45.23,
+      "change_pct": 0.58,
+      "change_5d_pct": 1.59,
+      "change_20d_pct": -9.43,
+      "dist_ma20_pct": -2.85,
+      "vol_ratio": 0.58,
+      "rsi14": 33.6
     },
     {
       "code": "00878",
@@ -291,13 +291,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 28.23,
-      "change_pct": 2.06,
-      "change_5d_pct": 2.77,
-      "change_20d_pct": -8.37,
-      "dist_ma20_pct": -1.42,
-      "vol_ratio": 0.26,
-      "rsi14": 35.4
+      "close": 27.97,
+      "change_pct": 1.12,
+      "change_5d_pct": 1.82,
+      "change_20d_pct": -9.22,
+      "dist_ma20_pct": -2.28,
+      "vol_ratio": 0.52,
+      "rsi14": 32.5
     },
     {
       "code": "00919",
@@ -305,13 +305,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 26.28,
-      "change_pct": 2.5,
-      "change_5d_pct": -0.83,
-      "change_20d_pct": -10.92,
-      "dist_ma20_pct": -4.15,
-      "vol_ratio": 0.16,
-      "rsi14": 29.3
+      "close": 26.15,
+      "change_pct": 1.99,
+      "change_5d_pct": -1.32,
+      "change_20d_pct": -11.36,
+      "dist_ma20_pct": -4.61,
+      "vol_ratio": 0.3,
+      "rsi14": 27.9
     },
     {
       "code": "00929",
@@ -319,13 +319,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 23.53,
-      "change_pct": 4.07,
-      "change_5d_pct": 6.47,
-      "change_20d_pct": -1.13,
-      "dist_ma20_pct": 2.68,
-      "vol_ratio": 0.39,
-      "rsi14": 48.5
+      "close": 23.29,
+      "change_pct": 3.01,
+      "change_5d_pct": 5.38,
+      "change_20d_pct": -2.14,
+      "dist_ma20_pct": 1.69,
+      "vol_ratio": 0.64,
+      "rsi14": 46.5
     },
     {
       "code": "00713",
@@ -333,13 +333,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 58.4,
-      "change_pct": -1.18,
-      "change_5d_pct": -1.43,
-      "change_20d_pct": -4.89,
-      "dist_ma20_pct": -1.72,
-      "vol_ratio": 0.34,
-      "rsi14": 36.4
+      "close": 58.0,
+      "change_pct": -1.86,
+      "change_5d_pct": -2.11,
+      "change_20d_pct": -5.54,
+      "dist_ma20_pct": -2.36,
+      "vol_ratio": 0.65,
+      "rsi14": 34.1
     },
     {
       "code": "00940",
@@ -347,13 +347,13 @@
       "category": "高股息",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 11.57,
-      "change_pct": 3.77,
-      "change_5d_pct": 6.34,
-      "change_20d_pct": -0.69,
-      "dist_ma20_pct": 2.91,
-      "vol_ratio": 0.4,
-      "rsi14": 48.7
+      "close": 11.45,
+      "change_pct": 2.69,
+      "change_5d_pct": 5.24,
+      "change_20d_pct": -1.72,
+      "dist_ma20_pct": 1.9,
+      "vol_ratio": 0.63,
+      "rsi14": 46.4
     },
     {
       "code": "00935",
@@ -361,13 +361,13 @@
       "category": "科技主題",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 45.3,
-      "change_pct": 2.44,
-      "change_5d_pct": 7.6,
-      "change_20d_pct": -2.45,
-      "dist_ma20_pct": 0.34,
-      "vol_ratio": 0.3,
-      "rsi14": 40.4
+      "close": 44.56,
+      "change_pct": 0.77,
+      "change_5d_pct": 5.84,
+      "change_20d_pct": -4.05,
+      "dist_ma20_pct": -1.22,
+      "vol_ratio": 0.55,
+      "rsi14": 38.1
     },
     {
       "code": "00757",
@@ -375,13 +375,13 @@
       "category": "美股科技",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 138.5,
-      "change_pct": 3.82,
-      "change_5d_pct": 6.83,
-      "change_20d_pct": 8.2,
-      "dist_ma20_pct": 7.5,
-      "vol_ratio": 0.27,
-      "rsi14": 62.9
+      "close": 137.9,
+      "change_pct": 3.37,
+      "change_5d_pct": 6.36,
+      "change_20d_pct": 7.73,
+      "dist_ma20_pct": 7.06,
+      "vol_ratio": 0.43,
+      "rsi14": 62.2
     },
     {
       "code": "00662",
@@ -389,13 +389,13 @@
       "category": "美股科技",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 23.67,
-      "change_pct": 2.69,
-      "change_5d_pct": 6.05,
-      "change_20d_pct": 4.5,
-      "dist_ma20_pct": 4.76,
-      "vol_ratio": 0.18,
-      "rsi14": 58.8
+      "close": 23.58,
+      "change_pct": 2.3,
+      "change_5d_pct": 5.65,
+      "change_20d_pct": 4.11,
+      "dist_ma20_pct": 4.38,
+      "vol_ratio": 0.31,
+      "rsi14": 57.9
     },
     {
       "code": "00679B",
@@ -403,13 +403,13 @@
       "category": "長天期美債",
       "market": "TW",
       "date": "2026-12-22",
-      "close": 26.34,
-      "change_pct": -0.6,
-      "change_5d_pct": -1.64,
-      "change_20d_pct": -0.49,
-      "dist_ma20_pct": -0.48,
-      "vol_ratio": 0.35,
-      "rsi14": 53.2
+      "close": 26.35,
+      "change_pct": -0.57,
+      "change_5d_pct": -1.61,
+      "change_20d_pct": -0.45,
+      "dist_ma20_pct": -0.45,
+      "vol_ratio": 0.51,
+      "rsi14": 53.5
     },
     {
       "code": "00687B",
@@ -422,7 +422,7 @@
       "change_5d_pct": -2.84,
       "change_20d_pct": -1.76,
       "dist_ma20_pct": -1.43,
-      "vol_ratio": 0.31,
+      "vol_ratio": 0.45,
       "rsi14": 44.7
     },
     {
@@ -436,7 +436,7 @@
       "change_5d_pct": -1.67,
       "change_20d_pct": -0.53,
       "dist_ma20_pct": -0.49,
-      "vol_ratio": 0.06,
+      "vol_ratio": 0.12,
       "rsi14": 52.8
     }
   ],
