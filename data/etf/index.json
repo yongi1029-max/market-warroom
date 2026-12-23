@@ -1,6 +1,13 @@
 {
-  "latest": "2026-12-22",
+  "latest": "2026-12-23",
   "dates": [
+    {
+      "date": "2026-12-23",
+      "tw_cap_pct": -2.86,
+      "bond_pct": -0.55,
+      "label": "高息防禦輪動",
+      "source": "TWSE T86 + Yahoo Finance"
+    },
     {
       "date": "2026-12-22",
       "tw_cap_pct": 0.59,
