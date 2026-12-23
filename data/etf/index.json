@@ -3,8 +3,8 @@
   "dates": [
     {
       "date": "2026-12-23",
-      "tw_cap_pct": -2.86,
-      "bond_pct": -0.55,
+      "tw_cap_pct": -3.74,
+      "bond_pct": -0.5,
       "label": "高息防禦輪動",
       "source": "TWSE T86 + Yahoo Finance"
     },
