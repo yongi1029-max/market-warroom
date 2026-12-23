@@ -3,11 +3,11 @@
   "dates": [
     {
       "date": "2026-12-23",
-      "btc_close": 47082.3,
-      "btc_change_pct": 4.66,
+      "btc_close": 47230.1,
+      "btc_change_pct": -1.57,
       "fng": 10,
-      "score": 2,
-      "label": "溫和偏多"
+      "score": -1,
+      "label": "震盪偏弱"
     },
     {
       "date": "2026-12-22",
