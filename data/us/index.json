@@ -1,6 +1,14 @@
 {
-  "latest": "2026-12-22",
+  "latest": "2026-12-23",
   "dates": [
+    {
+      "date": "2026-12-23",
+      "close": 7378.44,
+      "change_pct": 0.4,
+      "score": 1,
+      "label": "溫和偏多",
+      "source": "Yahoo Finance 即時同步"
+    },
     {
       "date": "2026-12-22",
       "close": 7318.07,

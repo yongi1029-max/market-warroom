@@ -1,0 +1,959 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 23:30 (台北)",
+  "source_note": "即時同步自 Yahoo Finance 公開美股與總經行情",
+  "market_regime": {
+    "score": 1,
+    "min": -9,
+    "max": 9,
+    "label": "溫和偏多",
+    "tone": "bullish",
+    "headline": "標普 500 收 7,378.44（+0.40%），費半 -2.91%、台積電 ADR -2.29%｜台股開盤承壓逆風",
+    "summary": "美股 2026-12-23 收盤：S&P 500 變動 +29.28 點、那斯達克 100 -0.12%、道瓊 +0.62%。12 大板塊 ETF 上漲 10 檔、下跌 2 檔，最強為 能源板塊（+1.64%）、最弱為 半導體 ETF（-3.06%）。VIX 收 15.68、美國 10 年期公債殖利率 5.03%，整體環境評分 +1 分（溫和偏多）。",
+    "tw_link_verdict": "台股開盤承壓逆風",
+    "tw_link_score": -2.63,
+    "primary_drivers": [
+      "費半 SOX -2.91%",
+      "VIX 15.68",
+      "進攻/防禦差 -1.80%"
+    ],
+    "dimensions": [
+      {
+        "name": "恐慌與利率（VIX / 10Y）",
+        "score": 0,
+        "max": 2,
+        "detail": "VIX 15.68 ｜ 10Y 5.03% (+0.36%)"
+      },
+      {
+        "name": "標普趨勢與位階",
+        "score": 1,
+        "max": 2,
+        "detail": "SPX 7,378.4 ｜ 20MA 7,223.1 (+2.15%)"
+      },
+      {
+        "name": "費半與 AI 領先動能",
+        "score": 0,
+        "max": 2,
+        "detail": "SOX -2.91% ｜ TSM ADR -2.29%"
+      },
+      {
+        "name": "板塊廣度與風險偏好",
+        "score": 0,
+        "max": 2,
+        "detail": "板塊 10 漲 2 跌 ｜ 進攻-防禦 -1.80%"
+      },
+      {
+        "name": "小型股與美元流動性",
+        "score": 0,
+        "max": 1,
+        "detail": "羅素2000 -0.26% ｜ DXY 106.35"
+      }
+    ]
+  },
+  "indices": {
+    "spx": {
+      "symbol": "^GSPC",
+      "date": "2026-12-23",
+      "open": 7316.93,
+      "high": 7380.31,
+      "low": 7301.82,
+      "close": 7378.44,
+      "prev_close": 7349.16,
+      "change": 29.28,
+      "change_pct": 0.4,
+      "change_5d_pct": 7.04,
+      "ma20": 7223.13,
+      "dist_ma20_pct": 2.15,
+      "low_20d": 6893.46,
+      "low_20d_date": "12/15",
+      "high_20d": 7405.98,
+      "volume": 2125244000,
+      "vol_ratio": 0.38,
+      "rsi14": 49.0
+    },
+    "ndx": {
+      "symbol": "^NDX",
+      "date": "2026-12-23",
+      "open": 27488.59,
+      "high": 27879.91,
+      "low": 27413.82,
+      "close": 27865.04,
+      "prev_close": 27897.92,
+      "change": -32.88,
+      "change_pct": -0.12,
+      "change_5d_pct": 8.3,
+      "ma20": 26833.52,
+      "dist_ma20_pct": 3.84,
+      "low_20d": 25728.48,
+      "low_20d_date": "12/15",
+      "high_20d": 27897.92,
+      "volume": 1229321000,
+      "vol_ratio": 0.13,
+      "rsi14": 54.3
+    },
+    "dji": {
+      "symbol": "^DJI",
+      "date": "2026-12-23",
+      "open": 49840.13,
+      "high": 50118.84,
+      "low": 49794.08,
+      "close": 50106.46,
+      "prev_close": 49799.83,
+      "change": 306.63,
+      "change_pct": 0.62,
+      "change_5d_pct": 5.02,
+      "ma20": 49926.59,
+      "dist_ma20_pct": 0.36,
+      "low_20d": 47713.51,
+      "low_20d_date": "12/15",
+      "high_20d": 51257.32,
+      "volume": 436793872,
+      "vol_ratio": 0.64,
+      "rsi14": 41.2
+    },
+    "sox": {
+      "symbol": "^SOX",
+      "date": "2026-12-23",
+      "open": 9559.72,
+      "high": 9857.64,
+      "low": 9499.32,
+      "close": 9831.26,
+      "prev_close": 10125.62,
+      "change": -294.36,
+      "change_pct": -2.91,
+      "change_5d_pct": 11.21,
+      "ma20": 9382.58,
+      "dist_ma20_pct": 4.78,
+      "low_20d": 8774.86,
+      "low_20d_date": "11/25",
+      "high_20d": 10194.41,
+      "volume": 0,
+      "vol_ratio": 1.0,
+      "rsi14": 52.2
+    },
+    "rut": {
+      "symbol": "^RUT",
+      "date": "2026-12-23",
+      "open": 2679.34,
+      "high": 2689.76,
+      "low": 2669.77,
+      "close": 2688.78,
+      "prev_close": 2695.66,
+      "change": -6.88,
+      "change_pct": -0.26,
+      "change_5d_pct": 3.99,
+      "ma20": 2700.88,
+      "dist_ma20_pct": -0.45,
+      "low_20d": 2585.55,
+      "low_20d_date": "12/15",
+      "high_20d": 2781.24,
+      "volume": 0,
+      "vol_ratio": 1.0,
+      "rsi14": 36.8
+    },
+    "macro": {
+      "vix": {
+        "symbol": "^VIX",
+        "date": "2026-12-23",
+        "open": 17.26,
+        "high": 17.5,
+        "low": 15.68,
+        "close": 15.68,
+        "prev_close": 17.0,
+        "change": -1.32,
+        "change_pct": -7.76,
+        "change_5d_pct": -38.27,
+        "ma20": 21.91,
+        "dist_ma20_pct": -28.43,
+        "low_20d": 15.68,
+        "low_20d_date": "12/23",
+        "high_20d": 28.29,
+        "volume": 0,
+        "vol_ratio": 1.0,
+        "rsi14": 45.1
+      },
+      "tnx": {
+        "symbol": "^TNX",
+        "date": "2026-12-23",
+        "open": 5.02,
+        "high": 5.04,
+        "low": 5.01,
+        "close": 5.03,
+        "prev_close": 5.01,
+        "change": 0.02,
+        "change_pct": 0.36,
+        "change_5d_pct": 3.91,
+        "ma20": 4.96,
+        "dist_ma20_pct": 1.39,
+        "low_20d": 4.84,
+        "low_20d_date": "12/15",
+        "high_20d": 5.08,
+        "volume": 0,
+        "vol_ratio": 1.0,
+        "rsi14": 44.4
+      },
+      "dxy": {
+        "symbol": "DX-Y.NYB",
+        "date": "2026-12-23",
+        "open": 106.13,
+        "high": 106.47,
+        "low": 105.97,
+        "close": 106.35,
+        "prev_close": 106.16,
+        "change": 0.19,
+        "change_pct": 0.18,
+        "change_5d_pct": 0.6,
+        "ma20": 105.19,
+        "dist_ma20_pct": 1.11,
+        "low_20d": 103.67,
+        "low_20d_date": "11/25",
+        "high_20d": 106.62,
+        "volume": 0,
+        "vol_ratio": 1.0,
+        "rsi14": 66.4
+      },
+      "gold": {
+        "symbol": "GC=F",
+        "date": "2026-12-23",
+        "open": 3641.6,
+        "high": 3643.2,
+        "low": 3635.8,
+        "close": 3642.3,
+        "prev_close": 3607.3,
+        "change": 35.0,
+        "change_pct": 0.97,
+        "change_5d_pct": 0.1,
+        "ma20": 3697.02,
+        "dist_ma20_pct": -1.48,
+        "low_20d": 3535.8,
+        "low_20d_date": "11/25",
+        "high_20d": 3801.8,
+        "volume": 1006,
+        "vol_ratio": 0.01,
+        "rsi14": 38.3
+      },
+      "btc": {
+        "symbol": "BTC-USD",
+        "date": "2026-12-23",
+        "open": 47039.28,
+        "high": 47973.51,
+        "low": 46163.81,
+        "close": 47039.28,
+        "prev_close": 47039.28,
+        "change": -0.0,
+        "change_pct": -0.0,
+        "change_5d_pct": -0.02,
+        "ma20": 46421.89,
+        "dist_ma20_pct": 1.33,
+        "low_20d": 43018.34,
+        "low_20d_date": "12/04",
+        "high_20d": 50420.13,
+        "volume": 23442159616,
+        "vol_ratio": 0.69,
+        "rsi14": 50.6
+      },
+      "tsm": {
+        "symbol": "TSM",
+        "date": "2026-12-23",
+        "open": 339.53,
+        "high": 350.35,
+        "low": 338.97,
+        "close": 349.85,
+        "prev_close": 358.04,
+        "change": -8.19,
+        "change_pct": -2.29,
+        "change_5d_pct": 10.22,
+        "ma20": 348.14,
+        "dist_ma20_pct": 0.49,
+        "low_20d": 317.41,
+        "low_20d_date": "12/15",
+        "high_20d": 378.32,
+        "volume": 8077896,
+        "vol_ratio": 0.53,
+        "rsi14": 42.5
+      }
+    },
+    "breadth": {
+      "sectors_up": 10,
+      "sectors_down": 2,
+      "risk_appetite_spread": -1.8
+    }
+  },
+  "divergence_radar": {
+    "verdict": "台股開盤承壓逆風",
+    "signals": [
+      {
+        "title": "費半與台積電 ADR 連動預警",
+        "severity": "high",
+        "metric": "SOX -2.91% ｜ TSM ADR -2.29%",
+        "interpretation": "台股開盤承壓逆風（綜合權重動能 -2.63%）。費半收 9,831.26 點，位於 20MA（9,382.58）上方，直接定調台股電子權值開盤氣氛。"
+      },
+      {
+        "title": "進攻 vs 防禦板塊輪動差",
+        "severity": "high",
+        "metric": "進攻 -0.55% vs 防禦 +1.25%（差值 -1.80%）",
+        "interpretation": "資金轉往公用事業、醫療與必需消費避險，成長股承壓。"
+      },
+      {
+        "title": "大盤與小型股廣度對照",
+        "severity": "low",
+        "metric": "NDX -0.12% vs 羅素2000 -0.26%",
+        "interpretation": "大型權值與中小型股步調大致同步。"
+      },
+      {
+        "title": "VIX 波動率與美債 10Y 壓力",
+        "severity": "medium",
+        "metric": "VIX 15.68（-7.76%）｜ 10Y 5.03%",
+        "interpretation": "VIX 處於可控區間，公債殖利率未引發系統性估值殺盤。"
+      }
+    ]
+  },
+  "sectors": {
+    "summary": "12 大美股產業板塊上漲 10 個、下跌 2 個；進攻型均漲跌 -0.55%、防禦型 +1.25%。橫軸為當日漲跌幅、縱軸為相對 S&P 500 超額強度、泡泡大小為 20 日均量倍數。",
+    "items": [
+      {
+        "symbol": "SMH",
+        "name": "半導體 ETF",
+        "style": "進攻",
+        "close": 451.68,
+        "change_pct": -3.06,
+        "change_5d_pct": 10.28,
+        "rel_spx_pct": -3.46,
+        "vol_ratio": 0.63,
+        "dist_ma20_pct": 2.58,
+        "rsi14": 49.1
+      },
+      {
+        "symbol": "XLK",
+        "name": "資訊科技",
+        "style": "進攻",
+        "close": 166.81,
+        "change_pct": -1.06,
+        "change_5d_pct": 9.74,
+        "rel_spx_pct": -1.46,
+        "vol_ratio": 0.48,
+        "dist_ma20_pct": 3.89,
+        "rsi14": 52.9
+      },
+      {
+        "symbol": "XLC",
+        "name": "通訊服務",
+        "style": "進攻",
+        "close": 116.62,
+        "change_pct": 1.21,
+        "change_5d_pct": 7.97,
+        "rel_spx_pct": 0.81,
+        "vol_ratio": 0.68,
+        "dist_ma20_pct": 5.98,
+        "rsi14": 64.0
+      },
+      {
+        "symbol": "XLY",
+        "name": "非必需消費",
+        "style": "進攻",
+        "close": 118.39,
+        "change_pct": 0.72,
+        "change_5d_pct": 4.16,
+        "rel_spx_pct": 0.32,
+        "vol_ratio": 0.67,
+        "dist_ma20_pct": 0.71,
+        "rsi14": 40.4
+      },
+      {
+        "symbol": "XLF",
+        "name": "金融板塊",
+        "style": "循環",
+        "close": 55.52,
+        "change_pct": 1.04,
+        "change_5d_pct": 5.13,
+        "rel_spx_pct": 0.64,
+        "vol_ratio": 0.51,
+        "dist_ma20_pct": -0.04,
+        "rsi14": 38.5
+      },
+      {
+        "symbol": "XLI",
+        "name": "工業板塊",
+        "style": "循環",
+        "close": 168.57,
+        "change_pct": 1.09,
+        "change_5d_pct": 5.89,
+        "rel_spx_pct": 0.69,
+        "vol_ratio": 0.64,
+        "dist_ma20_pct": 1.68,
+        "rsi14": 46.1
+      },
+      {
+        "symbol": "XLE",
+        "name": "能源板塊",
+        "style": "循環",
+        "close": 61.54,
+        "change_pct": 1.64,
+        "change_5d_pct": 8.04,
+        "rel_spx_pct": 1.24,
+        "vol_ratio": 0.69,
+        "dist_ma20_pct": 0.92,
+        "rsi14": 41.3
+      },
+      {
+        "symbol": "XLB",
+        "name": "原物料",
+        "style": "循環",
+        "close": 49.31,
+        "change_pct": 0.94,
+        "change_5d_pct": 2.73,
+        "rel_spx_pct": 0.54,
+        "vol_ratio": 0.53,
+        "dist_ma20_pct": -2.19,
+        "rsi14": 37.2
+      },
+      {
+        "symbol": "XLV",
+        "name": "醫療保健",
+        "style": "防禦",
+        "close": 179.76,
+        "change_pct": 0.95,
+        "change_5d_pct": 2.2,
+        "rel_spx_pct": 0.55,
+        "vol_ratio": 0.58,
+        "dist_ma20_pct": -0.85,
+        "rsi14": 38.4
+      },
+      {
+        "symbol": "XLP",
+        "name": "必需消費",
+        "style": "防禦",
+        "close": 88.37,
+        "change_pct": 1.27,
+        "change_5d_pct": 0.53,
+        "rel_spx_pct": 0.87,
+        "vol_ratio": 0.43,
+        "dist_ma20_pct": -2.19,
+        "rsi14": 33.9
+      },
+      {
+        "symbol": "XLU",
+        "name": "公用事業",
+        "style": "防禦",
+        "close": 43.35,
+        "change_pct": 1.19,
+        "change_5d_pct": 3.49,
+        "rel_spx_pct": 0.79,
+        "vol_ratio": 0.55,
+        "dist_ma20_pct": 0.12,
+        "rsi14": 39.2
+      },
+      {
+        "symbol": "XLRE",
+        "name": "房地產",
+        "style": "防禦",
+        "close": 44.64,
+        "change_pct": 1.59,
+        "change_5d_pct": 2.6,
+        "rel_spx_pct": 1.19,
+        "vol_ratio": 0.7,
+        "dist_ma20_pct": 1.68,
+        "rsi14": 60.8
+      }
+    ]
+  },
+  "spotlight_alert": {
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "vol_ratio": 0.86,
+    "change_pct": 0.38,
+    "note": "成交量達近 20 日均量 0.86 倍，單日漲跌 +0.38%，為焦點追蹤名單中量能異動最顯著個股。"
+  },
+  "stocks": {
+    "all": [
+      {
+        "symbol": "NVDA",
+        "name": "輝達 NVIDIA",
+        "tag": "AI 晶片",
+        "close": 140.81,
+        "change_pct": -0.45,
+        "change_5d_pct": 18.11,
+        "vol_ratio": 0.63,
+        "dist_ma20_pct": 1.32,
+        "rsi14": 41.6
+      },
+      {
+        "symbol": "TSM",
+        "name": "台積電 ADR",
+        "tag": "晶圓代工",
+        "close": 349.85,
+        "change_pct": -2.29,
+        "change_5d_pct": 10.22,
+        "vol_ratio": 0.53,
+        "dist_ma20_pct": 0.49,
+        "rsi14": 42.5
+      },
+      {
+        "symbol": "AAPL",
+        "name": "蘋果 Apple",
+        "tag": "消費科技",
+        "close": 342.43,
+        "change_pct": 0.12,
+        "change_5d_pct": 4.5,
+        "vol_ratio": 0.51,
+        "dist_ma20_pct": -0.61,
+        "rsi14": 42.5
+      },
+      {
+        "symbol": "MSFT",
+        "name": "微軟 Microsoft",
+        "tag": "雲端 AI",
+        "close": 460.21,
+        "change_pct": 0.32,
+        "change_5d_pct": 8.98,
+        "vol_ratio": 0.43,
+        "dist_ma20_pct": 0.12,
+        "rsi14": 44.4
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "谷歌 Alphabet",
+        "tag": "雲端搜尋",
+        "close": 289.42,
+        "change_pct": -0.26,
+        "change_5d_pct": 10.23,
+        "vol_ratio": 0.48,
+        "dist_ma20_pct": 2.93,
+        "rsi14": 48.2
+      },
+      {
+        "symbol": "AMZN",
+        "name": "亞馬遜 Amazon",
+        "tag": "電商雲端",
+        "close": 273.24,
+        "change_pct": 1.34,
+        "change_5d_pct": 8.92,
+        "vol_ratio": 0.52,
+        "dist_ma20_pct": 6.25,
+        "rsi14": 60.4
+      },
+      {
+        "symbol": "META",
+        "name": "Meta",
+        "tag": "社群 AI",
+        "close": 730.22,
+        "change_pct": 1.07,
+        "change_5d_pct": 11.02,
+        "vol_ratio": 0.53,
+        "dist_ma20_pct": 10.87,
+        "rsi14": 70.3
+      },
+      {
+        "symbol": "TSLA",
+        "name": "特斯拉 Tesla",
+        "tag": "電動車",
+        "close": 394.02,
+        "change_pct": 0.63,
+        "change_5d_pct": 7.6,
+        "vol_ratio": 0.57,
+        "dist_ma20_pct": 2.49,
+        "rsi14": 38.4
+      },
+      {
+        "symbol": "AVGO",
+        "name": "博通 Broadcom",
+        "tag": "AI 網通",
+        "close": 399.65,
+        "change_pct": -0.04,
+        "change_5d_pct": 14.2,
+        "vol_ratio": 0.49,
+        "dist_ma20_pct": 16.99,
+        "rsi14": 72.3
+      },
+      {
+        "symbol": "AMD",
+        "name": "超微 AMD",
+        "tag": "AI 晶片",
+        "close": 487.62,
+        "change_pct": -3.43,
+        "change_5d_pct": 17.28,
+        "vol_ratio": 0.52,
+        "dist_ma20_pct": 9.1,
+        "rsi14": 54.9
+      },
+      {
+        "symbol": "MU",
+        "name": "美光 Micron",
+        "tag": "記憶體",
+        "close": 771.03,
+        "change_pct": -3.62,
+        "change_5d_pct": 3.74,
+        "vol_ratio": 0.56,
+        "dist_ma20_pct": 5.78,
+        "rsi14": 55.0
+      },
+      {
+        "symbol": "ASML",
+        "name": "艾司摩爾 ASML",
+        "tag": "半導體設備",
+        "close": 1365.01,
+        "change_pct": -3.09,
+        "change_5d_pct": 7.31,
+        "vol_ratio": 0.6,
+        "dist_ma20_pct": 2.53,
+        "rsi14": 55.0
+      },
+      {
+        "symbol": "ARM",
+        "name": "安謀 ARM",
+        "tag": "晶片架構",
+        "close": 187.6,
+        "change_pct": -4.87,
+        "change_5d_pct": 19.92,
+        "vol_ratio": 0.61,
+        "dist_ma20_pct": 10.69,
+        "rsi14": 56.1
+      },
+      {
+        "symbol": "PLTR",
+        "name": "Palantir",
+        "tag": "AI 軟體",
+        "close": 207.83,
+        "change_pct": 0.38,
+        "change_5d_pct": 16.78,
+        "vol_ratio": 0.86,
+        "dist_ma20_pct": 13.84,
+        "rsi14": 69.5
+      }
+    ],
+    "gainers": [
+      {
+        "symbol": "AMZN",
+        "name": "亞馬遜 Amazon",
+        "tag": "電商雲端",
+        "close": 273.24,
+        "change_pct": 1.34,
+        "change_5d_pct": 8.92,
+        "vol_ratio": 0.52,
+        "dist_ma20_pct": 6.25,
+        "rsi14": 60.4
+      },
+      {
+        "symbol": "META",
+        "name": "Meta",
+        "tag": "社群 AI",
+        "close": 730.22,
+        "change_pct": 1.07,
+        "change_5d_pct": 11.02,
+        "vol_ratio": 0.53,
+        "dist_ma20_pct": 10.87,
+        "rsi14": 70.3
+      },
+      {
+        "symbol": "TSLA",
+        "name": "特斯拉 Tesla",
+        "tag": "電動車",
+        "close": 394.02,
+        "change_pct": 0.63,
+        "change_5d_pct": 7.6,
+        "vol_ratio": 0.57,
+        "dist_ma20_pct": 2.49,
+        "rsi14": 38.4
+      },
+      {
+        "symbol": "PLTR",
+        "name": "Palantir",
+        "tag": "AI 軟體",
+        "close": 207.83,
+        "change_pct": 0.38,
+        "change_5d_pct": 16.78,
+        "vol_ratio": 0.86,
+        "dist_ma20_pct": 13.84,
+        "rsi14": 69.5
+      },
+      {
+        "symbol": "MSFT",
+        "name": "微軟 Microsoft",
+        "tag": "雲端 AI",
+        "close": 460.21,
+        "change_pct": 0.32,
+        "change_5d_pct": 8.98,
+        "vol_ratio": 0.43,
+        "dist_ma20_pct": 0.12,
+        "rsi14": 44.4
+      },
+      {
+        "symbol": "AAPL",
+        "name": "蘋果 Apple",
+        "tag": "消費科技",
+        "close": 342.43,
+        "change_pct": 0.12,
+        "change_5d_pct": 4.5,
+        "vol_ratio": 0.51,
+        "dist_ma20_pct": -0.61,
+        "rsi14": 42.5
+      },
+      {
+        "symbol": "AVGO",
+        "name": "博通 Broadcom",
+        "tag": "AI 網通",
+        "close": 399.65,
+        "change_pct": -0.04,
+        "change_5d_pct": 14.2,
+        "vol_ratio": 0.49,
+        "dist_ma20_pct": 16.99,
+        "rsi14": 72.3
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ARM",
+        "name": "安謀 ARM",
+        "tag": "晶片架構",
+        "close": 187.6,
+        "change_pct": -4.87,
+        "change_5d_pct": 19.92,
+        "vol_ratio": 0.61,
+        "dist_ma20_pct": 10.69,
+        "rsi14": 56.1
+      },
+      {
+        "symbol": "MU",
+        "name": "美光 Micron",
+        "tag": "記憶體",
+        "close": 771.03,
+        "change_pct": -3.62,
+        "change_5d_pct": 3.74,
+        "vol_ratio": 0.56,
+        "dist_ma20_pct": 5.78,
+        "rsi14": 55.0
+      },
+      {
+        "symbol": "AMD",
+        "name": "超微 AMD",
+        "tag": "AI 晶片",
+        "close": 487.62,
+        "change_pct": -3.43,
+        "change_5d_pct": 17.28,
+        "vol_ratio": 0.52,
+        "dist_ma20_pct": 9.1,
+        "rsi14": 54.9
+      },
+      {
+        "symbol": "ASML",
+        "name": "艾司摩爾 ASML",
+        "tag": "半導體設備",
+        "close": 1365.01,
+        "change_pct": -3.09,
+        "change_5d_pct": 7.31,
+        "vol_ratio": 0.6,
+        "dist_ma20_pct": 2.53,
+        "rsi14": 55.0
+      },
+      {
+        "symbol": "TSM",
+        "name": "台積電 ADR",
+        "tag": "晶圓代工",
+        "close": 349.85,
+        "change_pct": -2.29,
+        "change_5d_pct": 10.22,
+        "vol_ratio": 0.53,
+        "dist_ma20_pct": 0.49,
+        "rsi14": 42.5
+      },
+      {
+        "symbol": "NVDA",
+        "name": "輝達 NVIDIA",
+        "tag": "AI 晶片",
+        "close": 140.81,
+        "change_pct": -0.45,
+        "change_5d_pct": 18.11,
+        "vol_ratio": 0.63,
+        "dist_ma20_pct": 1.32,
+        "rsi14": 41.6
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "谷歌 Alphabet",
+        "tag": "雲端搜尋",
+        "close": 289.42,
+        "change_pct": -0.26,
+        "change_5d_pct": 10.23,
+        "vol_ratio": 0.48,
+        "dist_ma20_pct": 2.93,
+        "rsi14": 48.2
+      }
+    ],
+    "high_vol": [
+      {
+        "symbol": "PLTR",
+        "name": "Palantir",
+        "tag": "AI 軟體",
+        "close": 207.83,
+        "change_pct": 0.38,
+        "change_5d_pct": 16.78,
+        "vol_ratio": 0.86,
+        "dist_ma20_pct": 13.84,
+        "rsi14": 69.5
+      },
+      {
+        "symbol": "NVDA",
+        "name": "輝達 NVIDIA",
+        "tag": "AI 晶片",
+        "close": 140.81,
+        "change_pct": -0.45,
+        "change_5d_pct": 18.11,
+        "vol_ratio": 0.63,
+        "dist_ma20_pct": 1.32,
+        "rsi14": 41.6
+      },
+      {
+        "symbol": "ARM",
+        "name": "安謀 ARM",
+        "tag": "晶片架構",
+        "close": 187.6,
+        "change_pct": -4.87,
+        "change_5d_pct": 19.92,
+        "vol_ratio": 0.61,
+        "dist_ma20_pct": 10.69,
+        "rsi14": 56.1
+      },
+      {
+        "symbol": "ASML",
+        "name": "艾司摩爾 ASML",
+        "tag": "半導體設備",
+        "close": 1365.01,
+        "change_pct": -3.09,
+        "change_5d_pct": 7.31,
+        "vol_ratio": 0.6,
+        "dist_ma20_pct": 2.53,
+        "rsi14": 55.0
+      },
+      {
+        "symbol": "TSLA",
+        "name": "特斯拉 Tesla",
+        "tag": "電動車",
+        "close": 394.02,
+        "change_pct": 0.63,
+        "change_5d_pct": 7.6,
+        "vol_ratio": 0.57,
+        "dist_ma20_pct": 2.49,
+        "rsi14": 38.4
+      },
+      {
+        "symbol": "MU",
+        "name": "美光 Micron",
+        "tag": "記憶體",
+        "close": 771.03,
+        "change_pct": -3.62,
+        "change_5d_pct": 3.74,
+        "vol_ratio": 0.56,
+        "dist_ma20_pct": 5.78,
+        "rsi14": 55.0
+      },
+      {
+        "symbol": "TSM",
+        "name": "台積電 ADR",
+        "tag": "晶圓代工",
+        "close": 349.85,
+        "change_pct": -2.29,
+        "change_5d_pct": 10.22,
+        "vol_ratio": 0.53,
+        "dist_ma20_pct": 0.49,
+        "rsi14": 42.5
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "id": "tone",
+      "tag": "01 美股定調",
+      "badge": "溫和偏多",
+      "points": [
+        "S&P 500 收 7,378.44（+0.40%），那斯達克 100 收 27,865.04（-0.12%），道瓊收 50,106.46（+0.62%）。",
+        "費城半導體指數收 9,831.26（-2.91%），近 5 日累計 +11.21%。",
+        "羅素 2000 小型股收 2,688.78（-0.26%），反映中小型內需資金態度。"
+      ]
+    },
+    {
+      "id": "macro",
+      "tag": "02 總經與利率",
+      "badge": "VIX 15.68",
+      "points": [
+        "VIX 恐慌指數收 15.68（-7.76%），作為短線避險情緒溫度計。",
+        "美國 10 年期公債殖利率收 5.03%（單日 +0.36%），直接牽動高估值科技股折現率。",
+        "美元指數 DXY 收 106.35（+0.18%），黃金收 3,642.3、比特幣 47,039。"
+      ]
+    },
+    {
+      "id": "sectors",
+      "tag": "03 板塊與巨頭",
+      "badge": "板塊 10漲2跌",
+      "points": [
+        "最強板塊：能源板塊（XLE，+1.64%，量比 0.69x）。",
+        "最弱板塊：半導體 ETF（SMH，-3.06%，量比 0.63x）。",
+        "科技巨頭領漲：亞馬遜 Amazon（AMZN +1.34%）；領跌：安謀 ARM（ARM -4.87%）。"
+      ]
+    },
+    {
+      "id": "tw_impact",
+      "tag": "04 台股連動風向",
+      "badge": "台股開盤承壓逆風",
+      "points": [
+        "台積電 ADR（TSM）收 349.85 美元（-2.29%），近 5 日 +10.22%，距 20 日均線 +0.49%。",
+        "費半（-2.91%）與 TSM ADR（-2.29%）綜合動能為 -2.63%，定調「台股開盤承壓逆風」。",
+        "建議開盤前對照台指期夜盤收盤位置，並觀察台股 AI 權值與半導體設備族群的跳空缺口是否獲法人承接。"
+      ]
+    }
+  ],
+  "playbook": {
+    "next_session": "下一個美股交易日與台股開盤劇本",
+    "key_levels": [
+      {
+        "label": "S&P 500 20日高點壓力",
+        "value": 7405.98,
+        "type": "resistance",
+        "note": "突破視為多頭新一波啟動"
+      },
+      {
+        "label": "S&P 500 月線（20MA）",
+        "value": 7223.13,
+        "type": "pivot",
+        "note": "距收盤 +2.15%，中期多空分水嶺"
+      },
+      {
+        "label": "S&P 500 當日收盤",
+        "value": 7378.44,
+        "type": "current",
+        "note": "RSI14 49.0・量比 0.38x"
+      },
+      {
+        "label": "S&P 500 20日低點支撐",
+        "value": 6893.46,
+        "type": "support",
+        "note": "12/15 收盤低點，跌破視為轉弱"
+      },
+      {
+        "label": "費半 SOX 收盤 / 20MA",
+        "value": 9831.26,
+        "type": "pivot",
+        "note": "20MA 位於 9,382.58（差距 +4.78%）"
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "劇本 A｜科技領漲延續多頭",
+        "condition": "S&P 500 站穩 7,223 之上 + VIX 回落至 18 以下 + 費半與 SMH 量增走強",
+        "action": "順勢關注 AI 晶片（NVDA / AVGO / TSM）與高相對強度進攻板塊，並留意台股半導體供應鏈補漲。",
+        "tone": "bullish"
+      },
+      {
+        "name": "劇本 B｜殖利率與 VIX 雙升殺盤",
+        "condition": "S&P 500 跌破 6,893 + 10Y 殖利率走高 + VIX 突破 22",
+        "action": "高估值科技與費半承壓，降低高 Beta 部位，觀察防禦型板塊（XLU / XLP / XLV）與公債避險訊號。",
+        "tone": "bearish"
+      },
+      {
+        "name": "劇本 C｜權值整理、風格輪動",
+        "condition": "S&P 500 於 6,893～7,406 區間震盪 + 羅素 2000 或金融工業輪漲",
+        "action": "不追高單日爆量題材股，改以財報基本面與站上 20MA 的相對強勢板塊分批布局。",
+        "tone": "neutral"
+      }
+    ]
+  }
+}
