@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 10:30 (台北)",
+  "source_note": "即時同步自臺灣證券交易所 (TWSE) 與 Yahoo Finance 公開行情",
+  "market_regime": {
+    "score": 4,
+    "min": -9,
+    "max": 9,
+    "delta_1d": 0,
+    "label": "偏多進攻",
+    "tone": "bullish",
+    "headline": "加權指數收 38,040.02 點（+2.06%），三大法人合計 +246.6 億元",
+    "summary": "今日加權指數變動 +768.89 點，成交金額 5,882.9 億元（為 20 日均量 0.75 倍）。外資買賣超 +253.0 億、投信 -27.1 億，盤面呈現「偏多進攻」格局。",
+    "primary_drivers": [
+      "VIX 恐慌指數 15.59",
+      "費城半導體 SOX +1.75%",
+      "三大法人合計 +246.6 億元"
+    ],
+    "dimensions": [
+      {
+        "name": "國際風險（VIX / SOX）",
+        "score": 1,
+        "max": 2,
+        "status": "偏多",
+        "detail": "VIX 15.59・SOX +1.75%"
+      },
+      {
+        "name": "大盤價量與位階",
+        "score": 0,
+        "max": 2,
+        "status": "整理",
+        "detail": "收 38,040・20MA 38,931・量比 0.75x"
+      },
+      {
+        "name": "現貨法人力道",
+        "score": 2,
+        "max": 2,
+        "status": "買超",
+        "detail": "三大法人合計 +246.6 億元"
+      },
+      {
+        "name": "外資與投信動向",
+        "score": 0,
+        "max": 2,
+        "status": "分歧",
+        "detail": "外資 +253.0 億・投信 -27.1 億"
+      },
+      {
+        "name": "市場寬度與廣度",
+        "score": 1,
+        "max": 1,
+        "status": "健康",
+        "detail": "上漲 651 家對下跌 321 家"
+      }
+    ]
+  },
+  "indices": {
+    "taiex": {
+      "name": "加權指數 TAIEX",
+      "close": 38040.02,
+      "change_points": 768.89,
+      "change_pct": 2.06,
+      "open": 37271.13,
+      "high": 38040.02,
+      "low": 37271.13,
+      "prev_close": 37271.13,
+      "ma20": 38930.89,
+      "low_20d": 36102.06,
+      "low_20d_date": "12/15",
+      "volume_billion": 5882.95,
+      "volume_20d_avg_billion": 7817.94,
+      "volume_ratio": 0.75,
+      "rsi14": 38.2,
+      "drawdown_3y_pct": 0.0,
+      "intraday_position_pct": 82
+    },
+    "otc": {
+      "name": "櫃買指數 OTC",
+      "change_pct": 2.16,
+      "drawdown_3y_pct": 0.0
+    },
+    "breadth": {
+      "advancers": 651,
+      "decliners": 321,
+      "above_ma20": 585,
+      "above_ma60": 390,
+      "total_stocks": 972,
+      "new_high_52w": 0,
+      "new_low_52w": 0
+    },
+    "global": {
+      "vix": 15.59,
+      "vix_prev": 15.68,
+      "vix_20d_high": 15.68,
+      "sox_change_pct": 1.75
+    }
+  },
+  "divergence_radar": {
+    "verdict": "外資與投信對作",
+    "signals": [
+      {
+        "title": "外資現貨動向",
+        "severity": "high",
+        "metric": "外資 +253.0 億元",
+        "interpretation": "外資為今日權值股主要推手，須配合後續量能觀察延續性。"
+      },
+      {
+        "title": "投信內資態度",
+        "severity": "low",
+        "metric": "投信 -27.1 億元",
+        "interpretation": "投信買賣超反映本土主動基金與 ETF 申贖節奏，與外資同向時趨勢更明確。"
+      },
+      {
+        "title": "信用交易變化",
+        "severity": "low",
+        "metric": "融資 +0.0 億・融券 +0 張",
+        "interpretation": "上市融資餘額目前為 0.0 億元，可搭配大盤漲跌判斷散戶籌碼浮額。"
+      }
+    ]
+  },
+  "institutional": {
+    "total_billion": 246.59,
+    "foreign_billion": 253.0,
+    "foreign_streak_days": 1,
+    "foreign_streak_total_billion": 253.0,
+    "trust_billion": -27.09,
+    "trust_10d_billion": -27.09,
+    "dealer_billion": 20.69,
+    "inst_turnover_pct": 0.0,
+    "margin_balance_billion": 0.0,
+    "margin_change_billion": 0.0,
+    "short_balance_lots": 0,
+    "short_change_lots": 0,
+    "gov_banks": {
+      "buy_billion": 0.0,
+      "sell_billion": 0.0,
+      "net_billion": 0.0,
+      "top_buys": []
+    },
+    "foreign_buy_top10": [
+      {
+        "code": "2880",
+        "name": "華南金",
+        "lots": 127256,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "lots": 120089,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "lots": 89044,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00406A",
+        "name": "主動中信台灣收益",
+        "lots": 79035,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00403A",
+        "name": "主動統一升級50",
+        "lots": 39515,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00981A",
+        "name": "主動統一台股增長",
+        "lots": 33116,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2618",
+        "name": "長榮航",
+        "lots": 20475,
+        "change_pct": 0.0
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "lots": 20219,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "lots": 14352,
+        "change_pct": 0.0
+      },
+      {
+        "code": "00405A",
+        "name": "主動富邦台灣龍耀",
+        "lots": 12914,
+        "change_pct": 0.0
+      }
+    ],
+    "foreign_sell_top10": [
+      {
+        "code": "6505",
+        "name": "台塑化",
+        "lots": -24194,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "lots": -13936,
+        "change_pct": 0.0
+      },
+      {
+        "code": "3702",
+        "name": "大聯大",
+        "lots": -12347,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2408",
+        "name": "南亞科",
+        "lots": -9941,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2610",
+        "name": "華航",
+        "lots": -9318,
+        "change_pct": 0.0
+      },
+      {
+        "code": "6770",
+        "name": "力積電",
+        "lots": -8633,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2301",
+        "name": "光寶科",
+        "lots": -7702,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2464",
+        "name": "盟立",
+        "lots": -7079,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "lots": -7023,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2887",
+        "name": "台新新光金",
+        "lots": -6859,
+        "change_pct": 0.0
+      }
+    ],
+    "trust_buy_top10": [
+      {
+        "code": "6505",
+        "name": "台塑化",
+        "lots": 24447,
+        "change_pct": 0.0
+      },
+      {
+        "code": "3702",
+        "name": "大聯大",
+        "lots": 20663,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2382",
+        "name": "廣達",
+        "lots": 13246,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "lots": 12528,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2887",
+        "name": "台新新光金",
+        "lots": 11879,
+        "change_pct": 0.0
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "lots": 11784,
+        "change_pct": 0.0
+      },
+      {
+        "code": "3706",
+        "name": "神達",
+        "lots": 11026,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "lots": 10620,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2882",
+        "name": "國泰金",
+        "lots": 8025,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2301",
+        "name": "光寶科",
+        "lots": 7358,
+        "change_pct": 0.0
+      }
+    ],
+    "trust_sell_top10": [
+      {
+        "code": "2891",
+        "name": "中信金",
+        "lots": -138133,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2880",
+        "name": "華南金",
+        "lots": -121672,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "lots": -91745,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2618",
+        "name": "長榮航",
+        "lots": -28716,
+        "change_pct": 0.0
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "lots": -20192,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "lots": -19020,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2881",
+        "name": "富邦金",
+        "lots": -12480,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "lots": -11747,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2884",
+        "name": "玉山金",
+        "lots": -11334,
+        "change_pct": 0.0
+      },
+      {
+        "code": "2845",
+        "name": "遠東銀",
+        "lots": -9020,
+        "change_pct": 0.0
+      }
+    ]
+  },
+  "futures_options": {
+    "foreign_tx_oi": 0,
+    "foreign_tx_oi_change": 0,
+    "foreign_tx_20d_high_short": 0,
+    "foreign_call_oi": 0,
+    "foreign_call_change": 0,
+    "foreign_put_oi": 0,
+    "foreign_put_change": 0,
+    "pcr_pct": 0.0,
+    "pcr_prev_pct": 0.0,
+    "pcr_20d_range": [
+      0.0,
+      0.0
+    ],
+    "mtx_retail_ratio_pct": 0.0,
+    "mtx_retail_change_lots": 0,
+    "mtx_retail_oi": 0,
+    "tmf_retail_ratio_pct": 0.0,
+    "tmf_retail_prev_pct": 0.0,
+    "tmf_retail_change_lots": 0,
+    "tmf_retail_oi": 0,
+    "tmf_20d_high_pct": 0.0,
+    "commentary": "本日為證交所現貨即時同步模式；期貨與散戶微台指標可於期交所盤後檔案更新後併入檢視。"
+  },
+  "sectors": {
+    "summary": "本日透過 TWSE 現貨即時同步完成，可切換至 2026-12-11 檢視完整 11 產業羅盤範本，或擴充證交所類股成交比重 API。",
+    "items": []
+  },
+  "active_etf": {
+    "verdict": "待盤後揭露",
+    "summary": "主動式 ETF 持股揭露通常於盤後晚間更新。",
+    "buy_total_billion": 0.0,
+    "sell_total_billion": 0.0,
+    "net_billion": 0.0,
+    "top_buys": [],
+    "top_sells": []
+  },
+  "day_trading_alert": null,
+  "watchlist": [],
+  "pillars": [
+    {
+      "id": "tone",
+      "tag": "01 大盤定調",
+      "badge": "偏多進攻",
+      "points": [
+        "加權指數收 38,040.02 點，單日變動 +768.89 點（+2.06%）。",
+        "成交金額 5,882.9 億元，相較近 20 日均量（7,817.9 億元）為 0.75 倍。",
+        "市場廣度方面，上漲 651 家、下跌 321 家。"
+      ]
+    },
+    {
+      "id": "volume",
+      "tag": "02 位階與動能",
+      "badge": "月線下方",
+      "points": [
+        "目前收盤位於 20 日均線（38,930.89 點）下方，差距 -890.9 點。",
+        "14 日 RSI 指標位於 38.2，近 20 日收盤低點為 36,102.06 點（12/15）。"
+      ]
+    },
+    {
+      "id": "chips",
+      "tag": "03 法人與信用交易",
+      "badge": "法人買超",
+      "points": [
+        "三大法人合計 +246.59 億元：外資 +253.00 億、投信 -27.09 億、自營商 +20.69 億。",
+        "上市融資餘額 0.0 億元（單日 +0.0 億），融券餘額 0 張（單日 +0 張）。"
+      ]
+    }
+  ],
+  "playbook": {
+    "next_session": "下一個交易日觀察劇本",
+    "key_levels": [
+      {
+        "label": "上檔關鍵壓力",
+        "value": 38930.89,
+        "type": "resistance",
+        "note": "月線與前收高檔壓力區"
+      },
+      {
+        "label": "當日收盤價",
+        "value": 38040.02,
+        "type": "current",
+        "note": "多空基準位置"
+      },
+      {
+        "label": "波段支撐（20日低點）",
+        "value": 36102.06,
+        "type": "support",
+        "note": "12/15 收盤低點"
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "劇本 A｜量增站穩轉強",
+        "condition": "指數站穩 38,931 點之上，且外資買賣超轉正、量能回溫至均量以上",
+        "action": "確認多頭承接力道回歸，優先關注外資與投信同步買超的強勢族群。",
+        "tone": "bullish"
+      },
+      {
+        "name": "劇本 B｜回測支撐偏弱整理",
+        "condition": "指數跌破 36,102 點，且外資賣壓擴大伴隨融資增加",
+        "action": "提高現金比例並避開高槓桿題材股，等待市場寬度收斂再行評估。",
+        "tone": "bearish"
+      }
+    ],
+    "events": [
+      {
+        "date": "盤後自動同步",
+        "title": "TWSE 官方盤後資料已更新",
+        "impact": "中",
+        "detail": "資料基準日 2026-12-24"
+      }
+    ]
+  }
+}
