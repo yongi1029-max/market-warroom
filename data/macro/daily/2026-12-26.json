@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 01:57 (台北)",
+  "generated_at": "2026-12-26 07:30 (台北)",
   "source_note": "同步自 Yahoo Finance 全球外匯、美國公債殖利率與大宗商品公開行情",
   "regime": {
     "score": -1,
@@ -8,8 +8,8 @@
     "max": 9,
     "label": "美元利率偏緊",
     "tone": "bearish",
-    "headline": "美債 10Y 報 5.028%（+0.0 bp），美元指數 106.06、台幣 32.984｜美元利率偏緊",
-    "summary": "美國公債殖利率曲線 10Y−3M 利差為 +69.8 bp（正常正斜率）。美元指數 DXY 收 106.06（-0.29%），美元兌台幣 32.984（台幣偏升），美元兌日圓 161.8，綜合宏觀流動性評分 -1 分（美元利率偏緊）。",
+    "headline": "美債 10Y 報 5.028%（+0.0 bp），美元指數 106.06、台幣 32.983｜美元利率偏緊",
+    "summary": "美國公債殖利率曲線 10Y−3M 利差為 +69.8 bp（正常正斜率）。美元指數 DXY 收 106.06（-0.29%），美元兌台幣 32.983（台幣偏升），美元兌日圓 161.8，綜合宏觀流動性評分 -1 分（美元利率偏緊）。",
     "dimensions": [
       {
         "name": "10Y 美債殖利率壓力",
@@ -33,7 +33,7 @@
         "name": "台幣匯率熱錢方向",
         "score": 0,
         "max": 2,
-        "detail": "USD/TWD 32.984（5日 -0.36%）"
+        "detail": "USD/TWD 32.983（5日 -0.36%）"
       },
       {
         "name": "日圓套利穩定度",
@@ -191,17 +191,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-25",
-      "close": 32.984,
-      "prev_close": 32.984,
+      "close": 32.983,
+      "prev_close": 32.983,
       "val_20d_ago": 32.873,
       "diff_1d": -0.0,
       "diff_bp": 0.0,
       "change_1d_pct": -0.0,
       "change_5d_pct": -0.36,
-      "change_20d_pct": 0.34,
+      "change_20d_pct": 0.33,
       "ma20": 33.012,
       "dist_ma20_pct": -0.09,
-      "rsi14": 52.1
+      "rsi14": 52.0
     },
     "usdjpy": {
       "code": "USD/JPY",
@@ -273,7 +273,7 @@
       {
         "title": "美元兌台幣（USD/TWD）熱錢溫度",
         "severity": "medium",
-        "metric": "USD/TWD 32.984（單日 -0.00% ｜ 5日 -0.36%）",
+        "metric": "USD/TWD 32.983（單日 -0.00% ｜ 5日 -0.36%）",
         "interpretation": "台幣偏升（有利外資回流）。當美元兌台幣走低（台幣升值）通常伴隨外資匯入台股；反之走高則代表資金撤出或避險需求升溫。"
       },
       {
@@ -395,17 +395,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-25",
-      "close": 32.984,
-      "prev_close": 32.984,
+      "close": 32.983,
+      "prev_close": 32.983,
       "val_20d_ago": 32.873,
       "diff_1d": -0.0,
       "diff_bp": 0.0,
       "change_1d_pct": -0.0,
       "change_5d_pct": -0.36,
-      "change_20d_pct": 0.34,
+      "change_20d_pct": 0.33,
       "ma20": 33.012,
       "dist_ma20_pct": -0.09,
-      "rsi14": 52.1
+      "rsi14": 52.0
     },
     {
       "code": "USD/JPY",
@@ -433,17 +433,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-25",
-      "close": 1.0716,
-      "prev_close": 1.0716,
+      "close": 1.0704,
+      "prev_close": 1.0704,
       "val_20d_ago": 1.0883,
-      "diff_1d": 0.0,
+      "diff_1d": -0.0,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.0,
-      "change_5d_pct": 0.33,
-      "change_20d_pct": -1.53,
-      "ma20": 1.0775,
-      "dist_ma20_pct": -0.55,
-      "rsi14": 35.6
+      "change_1d_pct": -0.0,
+      "change_5d_pct": 0.22,
+      "change_20d_pct": -1.64,
+      "ma20": 1.0774,
+      "dist_ma20_pct": -0.65,
+      "rsi14": 34.1
     },
     {
       "code": "GBP/USD",
@@ -452,17 +452,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-25",
-      "close": 1.2792,
-      "prev_close": 1.2792,
+      "close": 1.2796,
+      "prev_close": 1.2796,
       "val_20d_ago": 1.3041,
-      "diff_1d": 0.0,
+      "diff_1d": -0.0,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.0,
-      "change_5d_pct": 0.07,
-      "change_20d_pct": -1.91,
-      "ma20": 1.2892,
-      "dist_ma20_pct": -0.78,
-      "rsi14": 30.0
+      "change_1d_pct": -0.0,
+      "change_5d_pct": 0.1,
+      "change_20d_pct": -1.88,
+      "ma20": 1.2893,
+      "dist_ma20_pct": -0.75,
+      "rsi14": 30.6
     },
     {
       "code": "USD/CNY",
@@ -471,17 +471,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-25",
-      "close": 6.6702,
-      "prev_close": 6.6702,
+      "close": 6.6713,
+      "prev_close": 6.6713,
       "val_20d_ago": 6.664,
       "diff_1d": 0.0,
       "diff_bp": 0.0,
       "change_1d_pct": 0.0,
-      "change_5d_pct": -0.52,
-      "change_20d_pct": 0.09,
-      "ma20": 6.6822,
-      "dist_ma20_pct": -0.18,
-      "rsi14": 52.4
+      "change_5d_pct": -0.51,
+      "change_20d_pct": 0.11,
+      "ma20": 6.6823,
+      "dist_ma20_pct": -0.17,
+      "rsi14": 53.0
     },
     {
       "code": "AUD/USD",
