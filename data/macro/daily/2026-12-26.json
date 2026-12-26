@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 10:57 (台北)",
+  "generated_at": "2026-12-26 14:46 (台北)",
   "source_note": "同步自 Yahoo Finance 全球外匯、美國公債殖利率與大宗商品公開行情",
   "regime": {
     "score": 0,
@@ -471,17 +471,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-25",
-      "close": 6.6713,
+      "close": 6.6803,
       "prev_close": 6.7052,
       "val_20d_ago": 6.664,
-      "diff_1d": -0.0339,
+      "diff_1d": -0.0249,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.51,
-      "change_5d_pct": -0.51,
-      "change_20d_pct": 0.11,
-      "ma20": 6.682,
-      "dist_ma20_pct": -0.16,
-      "rsi14": 50.7
+      "change_1d_pct": -0.37,
+      "change_5d_pct": -0.37,
+      "change_20d_pct": 0.24,
+      "ma20": 6.6824,
+      "dist_ma20_pct": -0.03,
+      "rsi14": 56.3
     },
     {
       "code": "AUD/USD",
@@ -489,7 +489,7 @@
       "tag": "商品風險貨幣",
       "group": "fx",
       "tenor": "",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "close": 0.6526,
       "prev_close": 0.6503,
       "val_20d_ago": 0.6648,
