@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-29 05:43 (台北)",
+  "generated_at": "2026-12-29 07:31 (台北)",
   "source_note": "同步自臺灣證券交易所 T86（ETF 法人籌碼）與 Yahoo Finance 公開行情",
   "regime": {
     "label": "跨資產均衡整理",
@@ -140,7 +140,7 @@
       "change_5d_pct": 1.54,
       "change_20d_pct": 0.77,
       "dist_ma20_pct": 2.16,
-      "vol_ratio": 0.71,
+      "vol_ratio": 0.72,
       "rsi14": 58.5
     },
     {
@@ -154,7 +154,7 @@
       "change_5d_pct": 0.11,
       "change_20d_pct": 3.12,
       "dist_ma20_pct": 3.08,
-      "vol_ratio": 0.61,
+      "vol_ratio": 0.62,
       "rsi14": 63.6
     },
     {
@@ -196,7 +196,7 @@
       "change_5d_pct": 2.16,
       "change_20d_pct": -1.44,
       "dist_ma20_pct": 0.84,
-      "vol_ratio": 0.95,
+      "vol_ratio": 0.96,
       "rsi14": 44.0
     },
     {
@@ -452,7 +452,7 @@
       "change_5d_pct": 1.54,
       "change_20d_pct": 0.77,
       "dist_ma20_pct": 2.16,
-      "vol_ratio": 0.71,
+      "vol_ratio": 0.72,
       "rsi14": 58.5
     },
     {
@@ -466,7 +466,7 @@
       "change_5d_pct": 0.11,
       "change_20d_pct": 3.12,
       "dist_ma20_pct": 3.08,
-      "vol_ratio": 0.61,
+      "vol_ratio": 0.62,
       "rsi14": 63.6
     },
     {
@@ -494,7 +494,7 @@
       "change_5d_pct": -4.12,
       "change_20d_pct": 3.41,
       "dist_ma20_pct": 2.69,
-      "vol_ratio": 0.58,
+      "vol_ratio": 0.59,
       "rsi14": 59.6
     },
     {
@@ -522,7 +522,7 @@
       "change_5d_pct": 2.16,
       "change_20d_pct": -1.44,
       "dist_ma20_pct": 0.84,
-      "vol_ratio": 0.95,
+      "vol_ratio": 0.96,
       "rsi14": 44.0
     },
     {
@@ -550,7 +550,7 @@
       "change_5d_pct": -0.25,
       "change_20d_pct": -0.99,
       "dist_ma20_pct": -0.42,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.67,
       "rsi14": 45.7
     },
     {
