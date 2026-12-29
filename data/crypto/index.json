@@ -1,6 +1,14 @@
 {
-  "latest": "2026-12-29",
+  "latest": "2026-12-30",
   "dates": [
+    {
+      "date": "2026-12-30",
+      "btc_close": 47940.3,
+      "btc_change_pct": -2.09,
+      "fng": 12,
+      "score": -5,
+      "label": "恐慌警戒"
+    },
     {
       "date": "2026-12-29",
       "btc_close": 48507.3,
