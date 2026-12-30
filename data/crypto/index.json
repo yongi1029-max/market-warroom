@@ -1,6 +1,14 @@
 {
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "dates": [
+    {
+      "date": "2026-12-31",
+      "btc_close": 48554.1,
+      "btc_change_pct": 1.08,
+      "fng": 10,
+      "score": 0,
+      "label": "區間盤整"
+    },
     {
       "date": "2026-12-30",
       "btc_close": 48581.2,
