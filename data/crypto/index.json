@@ -3,9 +3,9 @@
   "dates": [
     {
       "date": "2026-12-30",
-      "btc_close": 48073.1,
-      "btc_change_pct": -1.82,
-      "fng": 12,
+      "btc_close": 48174.8,
+      "btc_change_pct": -1.61,
+      "fng": 10,
       "score": -4,
       "label": "恐慌警戒"
     },
