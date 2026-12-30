@@ -1,6 +1,14 @@
 {
-  "latest": "2026-12-29",
+  "latest": "2026-12-30",
   "dates": [
+    {
+      "date": "2026-12-30",
+      "close": 7331.44,
+      "change_pct": -0.84,
+      "score": -3,
+      "label": "震盪偏弱",
+      "source": "Yahoo Finance 即時同步"
+    },
     {
       "date": "2026-12-29",
       "close": 7393.4,
