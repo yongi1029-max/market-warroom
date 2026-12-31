@@ -3,9 +3,9 @@
   "dates": [
     {
       "date": "2026-12-31",
-      "btc_close": 49748.3,
-      "btc_change_pct": 3.57,
-      "fng": 10,
+      "btc_close": 51017.1,
+      "btc_change_pct": 6.21,
+      "fng": 19,
       "score": 0,
       "label": "區間盤整"
     },

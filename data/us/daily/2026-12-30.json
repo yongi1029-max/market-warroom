@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 23:30 (台北)",
+  "generated_at": "2026-12-31 03:41 (台北)",
   "source_note": "即時同步自 Yahoo Finance 公開美股與總經行情",
   "market_regime": {
     "score": -3,
@@ -46,7 +46,7 @@
         "name": "小型股與美元流動性",
         "score": 0,
         "max": 1,
-        "detail": "羅素2000 -1.53% ｜ DXY 106.98"
+        "detail": "羅素2000 -1.53% ｜ DXY 106.97"
       }
     ]
   },
@@ -195,19 +195,19 @@
       "dxy": {
         "symbol": "DX-Y.NYB",
         "date": "2026-12-30",
-        "open": 106.77,
-        "high": 107.02,
-        "low": 106.7,
-        "close": 106.98,
+        "open": 106.95,
+        "high": 107.07,
+        "low": 106.94,
+        "close": 106.97,
         "prev_close": 106.81,
-        "change": 0.17,
-        "change_pct": 0.16,
-        "change_5d_pct": 0.82,
+        "change": 0.16,
+        "change_pct": 0.15,
+        "change_5d_pct": 0.81,
         "ma20": 105.77,
-        "dist_ma20_pct": 1.14,
+        "dist_ma20_pct": 1.13,
         "low_20d": 104.64,
         "low_20d_date": "12/07",
-        "high_20d": 106.98,
+        "high_20d": 106.97,
         "volume": 0,
         "vol_ratio": 1.0,
         "rsi14": 72.5
@@ -218,39 +218,39 @@
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
-        "close": 3534.5,
+        "close": 3580.3,
         "prev_close": 3564.2,
-        "change": -29.7,
-        "change_pct": -0.83,
-        "change_5d_pct": -2.02,
-        "ma20": 3689.81,
-        "dist_ma20_pct": -4.21,
-        "low_20d": 3534.5,
-        "low_20d_date": "12/30",
+        "change": 16.1,
+        "change_pct": 0.45,
+        "change_5d_pct": -0.75,
+        "ma20": 3692.1,
+        "dist_ma20_pct": -3.03,
+        "low_20d": 3564.2,
+        "low_20d_date": "12/29",
         "high_20d": 3801.8,
         "volume": 0,
         "vol_ratio": 1.0,
-        "rsi14": 28.9
+        "rsi14": 32.2
       },
       "btc": {
         "symbol": "BTC-USD",
         "date": "2026-12-30",
-        "open": 49759.99,
-        "high": 49787.27,
-        "low": 47681.39,
-        "close": 49759.99,
-        "prev_close": 49759.99,
-        "change": 0.0,
-        "change_pct": 0.0,
-        "change_5d_pct": 0.94,
-        "ma20": 47354.95,
-        "dist_ma20_pct": 5.08,
+        "open": 49941.16,
+        "high": 51566.57,
+        "low": 49927.26,
+        "close": 51017.1,
+        "prev_close": 48033.08,
+        "change": 2984.02,
+        "change_pct": 6.21,
+        "change_5d_pct": 2.33,
+        "ma20": 47276.32,
+        "dist_ma20_pct": 7.91,
         "low_20d": 43988.54,
         "low_20d_date": "12/15",
-        "high_20d": 49856.13,
-        "volume": 22131146752,
-        "vol_ratio": 0.95,
-        "rsi14": 66.9
+        "high_20d": 51017.1,
+        "volume": 27672774656,
+        "vol_ratio": 1.17,
+        "rsi14": 71.0
       },
       "tsm": {
         "symbol": "TSM",
@@ -877,7 +877,7 @@
       "points": [
         "VIX 恐慌指數收 16.82（+8.17%），作為短線避險情緒溫度計。",
         "美國 10 年期公債殖利率收 5.06%（單日 -0.16%），直接牽動高估值科技股折現率。",
-        "美元指數 DXY 收 106.98（+0.16%），黃金收 3,534.5、比特幣 49,760。"
+        "美元指數 DXY 收 106.97（+0.15%），黃金收 3,580.3、比特幣 51,017。"
       ]
     },
     {

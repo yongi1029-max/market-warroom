@@ -1,6 +1,13 @@
 {
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "dates": [
+    {
+      "date": "2026-12-31",
+      "tw_cap_pct": 0.24,
+      "bond_pct": -0.44,
+      "label": "跨資產均衡整理",
+      "source": "TWSE T86 + Yahoo Finance"
+    },
     {
       "date": "2026-12-30",
       "tw_cap_pct": 0.64,
