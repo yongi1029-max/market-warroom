@@ -1,6 +1,14 @@
 {
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "dates": [
+    {
+      "date": "2026-12-31",
+      "close": 7265.61,
+      "change_pct": -0.9,
+      "score": -5,
+      "label": "偏空警戒",
+      "source": "Yahoo Finance 即時同步"
+    },
     {
       "date": "2026-12-30",
       "close": 7331.44,

@@ -1,19 +1,19 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2027-01-01 03:05 (台北)",
+  "generated_at": "2027-01-01 07:30 (台北)",
   "source_note": "同步自臺灣證券交易所 T86（ETF 法人籌碼）與 Yahoo Finance 公開行情",
   "regime": {
     "label": "高息防禦輪動",
     "tone": "neutral",
     "headline": "高股息 ETF（-0.10%）表現優於市值型（-0.59%），內資偏好息收抗震標的",
-    "summary": "今日跨資產 ETF 平均表現：台股市值／科技 -0.59%、台股高股息 -0.10%、美股科技／半導體 -1.85%、長天期美債 -0.92%、黃金白銀避險 +3.27%。證交所最新（2026-12-31）共統計 254 檔上市 ETF，主動式 ETF 外資合計 +3,889 張。"
+    "summary": "今日跨資產 ETF 平均表現：台股市值／科技 -0.59%、台股高股息 -0.10%、美股科技／半導體 -1.34%、長天期美債 -0.97%、黃金白銀避險 +2.93%。證交所最新（2026-12-31）共統計 254 檔上市 ETF，主動式 ETF 外資合計 +3,889 張。"
   },
   "buckets": {
     "tw_cap_pct": -0.59,
     "tw_div_pct": -0.1,
-    "us_tech_pct": -1.85,
-    "bond_pct": -0.92,
-    "safe_pct": 3.27,
+    "us_tech_pct": -1.34,
+    "bond_pct": -0.97,
+    "safe_pct": 2.93,
     "active_foreign_net_lots": 3889
   },
   "compass": [
@@ -135,13 +135,13 @@
       "category": "美股大盤",
       "market": "US",
       "date": "2026-12-31",
-      "close": 721.0,
-      "change_pct": -1.18,
-      "change_5d_pct": -1.83,
-      "change_20d_pct": -2.46,
-      "dist_ma20_pct": -0.11,
-      "vol_ratio": 0.5,
-      "rsi14": 59.2
+      "close": 723.41,
+      "change_pct": -0.85,
+      "change_5d_pct": -1.5,
+      "change_20d_pct": -2.13,
+      "dist_ma20_pct": 0.21,
+      "vol_ratio": 1.27,
+      "rsi14": 60.8
     },
     {
       "code": "QQQ",
@@ -149,13 +149,13 @@
       "category": "美股科技",
       "market": "US",
       "date": "2026-12-31",
-      "close": 659.8,
-      "change_pct": -1.47,
-      "change_5d_pct": -2.58,
-      "change_20d_pct": -1.84,
-      "dist_ma20_pct": 0.14,
-      "vol_ratio": 0.55,
-      "rsi14": 61.8
+      "close": 662.52,
+      "change_pct": -1.06,
+      "change_5d_pct": -2.18,
+      "change_20d_pct": -1.43,
+      "dist_ma20_pct": 0.53,
+      "vol_ratio": 0.81,
+      "rsi14": 63.3
     },
     {
       "code": "SMH",
@@ -163,13 +163,13 @@
       "category": "半導體",
       "market": "US",
       "date": "2026-12-31",
-      "close": 428.87,
-      "change_pct": -1.89,
-      "change_5d_pct": -5.05,
-      "change_20d_pct": -8.59,
-      "dist_ma20_pct": -2.53,
-      "vol_ratio": 0.42,
-      "rsi14": 54.9
+      "close": 431.04,
+      "change_pct": -1.4,
+      "change_5d_pct": -4.57,
+      "change_20d_pct": -8.13,
+      "dist_ma20_pct": -2.06,
+      "vol_ratio": 0.74,
+      "rsi14": 55.7
     },
     {
       "code": "IWM",
@@ -177,13 +177,13 @@
       "category": "小型股",
       "market": "US",
       "date": "2026-12-31",
-      "close": 259.07,
-      "change_pct": -1.29,
-      "change_5d_pct": -2.88,
-      "change_20d_pct": -6.37,
-      "dist_ma20_pct": -2.7,
-      "vol_ratio": 0.63,
-      "rsi14": 42.1
+      "close": 259.94,
+      "change_pct": -0.96,
+      "change_5d_pct": -2.56,
+      "change_20d_pct": -6.06,
+      "dist_ma20_pct": -2.39,
+      "vol_ratio": 1.25,
+      "rsi14": 43.3
     },
     {
       "code": "SCHD",
@@ -191,13 +191,13 @@
       "category": "高股息",
       "market": "US",
       "date": "2026-12-31",
-      "close": 34.45,
-      "change_pct": -0.73,
-      "change_5d_pct": -0.16,
-      "change_20d_pct": -3.19,
-      "dist_ma20_pct": -0.21,
-      "vol_ratio": 0.67,
-      "rsi14": 51.4
+      "close": 34.52,
+      "change_pct": -0.55,
+      "change_5d_pct": 0.03,
+      "change_20d_pct": -3.01,
+      "dist_ma20_pct": -0.03,
+      "vol_ratio": 0.96,
+      "rsi14": 52.3
     },
     {
       "code": "TLT",
@@ -205,13 +205,13 @@
       "category": "長天期美債",
       "market": "US",
       "date": "2026-12-31",
-      "close": 77.92,
-      "change_pct": -1.58,
-      "change_5d_pct": -2.47,
-      "change_20d_pct": -2.44,
-      "dist_ma20_pct": -3.12,
-      "vol_ratio": 1.11,
-      "rsi14": 15.3
+      "close": 77.79,
+      "change_pct": -1.74,
+      "change_5d_pct": -2.63,
+      "change_20d_pct": -2.6,
+      "dist_ma20_pct": -3.28,
+      "vol_ratio": 1.78,
+      "rsi14": 14.9
     },
     {
       "code": "GLD",
@@ -219,13 +219,13 @@
       "category": "避險商品",
       "market": "US",
       "date": "2026-12-31",
-      "close": 327.59,
-      "change_pct": 1.66,
-      "change_5d_pct": -1.12,
-      "change_20d_pct": -4.44,
-      "dist_ma20_pct": -2.55,
-      "vol_ratio": 0.53,
-      "rsi14": 39.0
+      "close": 326.88,
+      "change_pct": 1.44,
+      "change_5d_pct": -1.34,
+      "change_20d_pct": -4.65,
+      "dist_ma20_pct": -2.75,
+      "vol_ratio": 0.75,
+      "rsi14": 38.1
     },
     {
       "code": "IBIT",
@@ -233,13 +233,13 @@
       "category": "加密資產",
       "market": "US",
       "date": "2026-12-31",
-      "close": 27.8,
-      "change_pct": 1.83,
-      "change_5d_pct": 4.24,
-      "change_20d_pct": -6.3,
-      "dist_ma20_pct": 3.46,
-      "vol_ratio": 0.57,
-      "rsi14": 56.1
+      "close": 27.86,
+      "change_pct": 2.05,
+      "change_5d_pct": 4.46,
+      "change_20d_pct": -6.1,
+      "dist_ma20_pct": 3.67,
+      "vol_ratio": 0.72,
+      "rsi14": 56.4
     }
   ],
   "tw_etfs": [
@@ -447,13 +447,13 @@
       "category": "美股大盤",
       "market": "US",
       "date": "2026-12-31",
-      "close": 721.0,
-      "change_pct": -1.18,
-      "change_5d_pct": -1.83,
-      "change_20d_pct": -2.46,
-      "dist_ma20_pct": -0.11,
-      "vol_ratio": 0.5,
-      "rsi14": 59.2
+      "close": 723.41,
+      "change_pct": -0.85,
+      "change_5d_pct": -1.5,
+      "change_20d_pct": -2.13,
+      "dist_ma20_pct": 0.21,
+      "vol_ratio": 1.27,
+      "rsi14": 60.8
     },
     {
       "code": "QQQ",
@@ -461,13 +461,13 @@
       "category": "美股科技",
       "market": "US",
       "date": "2026-12-31",
-      "close": 659.8,
-      "change_pct": -1.47,
-      "change_5d_pct": -2.58,
-      "change_20d_pct": -1.84,
-      "dist_ma20_pct": 0.14,
-      "vol_ratio": 0.55,
-      "rsi14": 61.8
+      "close": 662.52,
+      "change_pct": -1.06,
+      "change_5d_pct": -2.18,
+      "change_20d_pct": -1.43,
+      "dist_ma20_pct": 0.53,
+      "vol_ratio": 0.81,
+      "rsi14": 63.3
     },
     {
       "code": "SMH",
@@ -475,13 +475,13 @@
       "category": "半導體",
       "market": "US",
       "date": "2026-12-31",
-      "close": 428.87,
-      "change_pct": -1.89,
-      "change_5d_pct": -5.05,
-      "change_20d_pct": -8.59,
-      "dist_ma20_pct": -2.53,
-      "vol_ratio": 0.42,
-      "rsi14": 54.9
+      "close": 431.04,
+      "change_pct": -1.4,
+      "change_5d_pct": -4.57,
+      "change_20d_pct": -8.13,
+      "dist_ma20_pct": -2.06,
+      "vol_ratio": 0.74,
+      "rsi14": 55.7
     },
     {
       "code": "SOXX",
@@ -489,13 +489,13 @@
       "category": "半導體",
       "market": "US",
       "date": "2026-12-31",
-      "close": 134.8,
-      "change_pct": -2.19,
-      "change_5d_pct": -5.82,
-      "change_20d_pct": -8.49,
-      "dist_ma20_pct": -2.53,
-      "vol_ratio": 0.36,
-      "rsi14": 55.9
+      "close": 135.67,
+      "change_pct": -1.56,
+      "change_5d_pct": -5.21,
+      "change_20d_pct": -7.9,
+      "dist_ma20_pct": -1.94,
+      "vol_ratio": 0.56,
+      "rsi14": 56.8
     },
     {
       "code": "IWM",
@@ -503,13 +503,13 @@
       "category": "小型股",
       "market": "US",
       "date": "2026-12-31",
-      "close": 259.07,
-      "change_pct": -1.29,
-      "change_5d_pct": -2.88,
-      "change_20d_pct": -6.37,
-      "dist_ma20_pct": -2.7,
-      "vol_ratio": 0.63,
-      "rsi14": 42.1
+      "close": 259.94,
+      "change_pct": -0.96,
+      "change_5d_pct": -2.56,
+      "change_20d_pct": -6.06,
+      "dist_ma20_pct": -2.39,
+      "vol_ratio": 1.25,
+      "rsi14": 43.3
     },
     {
       "code": "SCHD",
@@ -517,13 +517,13 @@
       "category": "高股息",
       "market": "US",
       "date": "2026-12-31",
-      "close": 34.45,
-      "change_pct": -0.73,
-      "change_5d_pct": -0.16,
-      "change_20d_pct": -3.19,
-      "dist_ma20_pct": -0.21,
-      "vol_ratio": 0.67,
-      "rsi14": 51.4
+      "close": 34.52,
+      "change_pct": -0.55,
+      "change_5d_pct": 0.03,
+      "change_20d_pct": -3.01,
+      "dist_ma20_pct": -0.03,
+      "vol_ratio": 0.96,
+      "rsi14": 52.3
     },
     {
       "code": "TLT",
@@ -531,13 +531,13 @@
       "category": "長天期美債",
       "market": "US",
       "date": "2026-12-31",
-      "close": 77.92,
-      "change_pct": -1.58,
-      "change_5d_pct": -2.47,
-      "change_20d_pct": -2.44,
-      "dist_ma20_pct": -3.12,
-      "vol_ratio": 1.11,
-      "rsi14": 15.3
+      "close": 77.79,
+      "change_pct": -1.74,
+      "change_5d_pct": -2.63,
+      "change_20d_pct": -2.6,
+      "dist_ma20_pct": -3.28,
+      "vol_ratio": 1.78,
+      "rsi14": 14.9
     },
     {
       "code": "IEF",
@@ -545,13 +545,13 @@
       "category": "中期美債",
       "market": "US",
       "date": "2026-12-31",
-      "close": 89.67,
-      "change_pct": -0.96,
-      "change_5d_pct": -1.18,
-      "change_20d_pct": -0.79,
-      "dist_ma20_pct": -1.46,
-      "vol_ratio": 0.8,
-      "rsi14": 21.9
+      "close": 89.62,
+      "change_pct": -1.02,
+      "change_5d_pct": -1.25,
+      "change_20d_pct": -0.85,
+      "dist_ma20_pct": -1.52,
+      "vol_ratio": 1.29,
+      "rsi14": 21.6
     },
     {
       "code": "GLD",
@@ -559,13 +559,13 @@
       "category": "避險商品",
       "market": "US",
       "date": "2026-12-31",
-      "close": 327.59,
-      "change_pct": 1.66,
-      "change_5d_pct": -1.12,
-      "change_20d_pct": -4.44,
-      "dist_ma20_pct": -2.55,
-      "vol_ratio": 0.53,
-      "rsi14": 39.0
+      "close": 326.88,
+      "change_pct": 1.44,
+      "change_5d_pct": -1.34,
+      "change_20d_pct": -4.65,
+      "dist_ma20_pct": -2.75,
+      "vol_ratio": 0.75,
+      "rsi14": 38.1
     },
     {
       "code": "SLV",
@@ -573,13 +573,13 @@
       "category": "避險商品",
       "market": "US",
       "date": "2026-12-31",
-      "close": 38.2,
-      "change_pct": 4.87,
-      "change_5d_pct": 0.88,
-      "change_20d_pct": -8.03,
-      "dist_ma20_pct": -1.97,
-      "vol_ratio": 1.06,
-      "rsi14": 44.7
+      "close": 38.03,
+      "change_pct": 4.42,
+      "change_5d_pct": 0.45,
+      "change_20d_pct": -8.43,
+      "dist_ma20_pct": -2.37,
+      "vol_ratio": 1.33,
+      "rsi14": 43.8
     },
     {
       "code": "IBIT",
@@ -587,13 +587,13 @@
       "category": "加密資產",
       "market": "US",
       "date": "2026-12-31",
-      "close": 27.8,
-      "change_pct": 1.83,
-      "change_5d_pct": 4.24,
-      "change_20d_pct": -6.3,
-      "dist_ma20_pct": 3.46,
-      "vol_ratio": 0.57,
-      "rsi14": 56.1
+      "close": 27.86,
+      "change_pct": 2.05,
+      "change_5d_pct": 4.46,
+      "change_20d_pct": -6.1,
+      "dist_ma20_pct": 3.67,
+      "vol_ratio": 0.72,
+      "rsi14": 56.4
     },
     {
       "code": "ARKK",
@@ -601,13 +601,13 @@
       "category": "成長主題",
       "market": "US",
       "date": "2026-12-31",
-      "close": 73.55,
-      "change_pct": -1.5,
-      "change_5d_pct": -4.16,
-      "change_20d_pct": -1.42,
-      "dist_ma20_pct": 0.33,
-      "vol_ratio": 0.68,
-      "rsi14": 64.8
+      "close": 74.07,
+      "change_pct": -0.8,
+      "change_5d_pct": -3.48,
+      "change_20d_pct": -0.72,
+      "dist_ma20_pct": 1.0,
+      "vol_ratio": 1.54,
+      "rsi14": 67.0
     }
   ],
   "chips": {
