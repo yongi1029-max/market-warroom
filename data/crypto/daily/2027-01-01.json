@@ -1,15 +1,15 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 11:46 (台北)",
+  "generated_at": "2027-01-01 15:42 (台北)",
   "source_note": "同步自 Yahoo Finance 與 Alternative.me Fear & Greed 公開行情",
   "regime": {
-    "score": -1,
+    "score": 1,
     "min": -9,
     "max": 9,
-    "label": "震盪偏弱",
-    "tone": "bearish",
-    "headline": "比特幣報 $49,226.9（-1.42%），恐懼貪婪指數 19（極度恐懼）｜大餅與山寨步調同步",
-    "summary": "24H 加密市場焦點：BTC -1.42%（7日 +0.08%）、ETH $1,591.5（-0.19%）、SOL $60.00（-0.61%）。主流山寨幣 1/11 檔收紅，華爾街加密標的均變動 +1.95%，綜合環境評分 -1 分（震盪偏弱）。",
+    "label": "溫和偏多",
+    "tone": "bullish",
+    "headline": "比特幣報 $49,286.3（-0.07%），恐懼貪婪指數 19（極度恐懼）｜大餅與山寨步調同步",
+    "summary": "24H 加密市場焦點：BTC -0.07%（7日 -1.14%）、ETH $1,595.7（-0.12%）、SOL $60.05（+0.48%）。主流山寨幣 8/11 檔收紅，華爾街加密標的均變動 +1.95%，綜合環境評分 +1 分（溫和偏多）。",
     "dimensions": [
       {
         "name": "恐懼貪婪情緒",
@@ -21,13 +21,13 @@
         "name": "比特幣主趨勢",
         "score": 1,
         "max": 2,
-        "detail": "BTC $49,227 ｜ 20MA +3.99%"
+        "detail": "BTC $49,286 ｜ 20MA +3.92%"
       },
       {
         "name": "山寨幣廣度輪動",
-        "score": -1,
+        "score": 1,
         "max": 2,
-        "detail": "上漲 1/11 檔 ｜ 強弱差 -0.08%"
+        "detail": "上漲 8/11 檔 ｜ 強弱差 +0.32%"
       },
       {
         "name": "華爾街 ETF / 概念股",
@@ -39,7 +39,7 @@
         "name": "主流幣量能動能",
         "score": 0,
         "max": 1,
-        "detail": "平均量比 1.01x"
+        "detail": "平均量比 0.94x"
       }
     ]
   },
@@ -57,15 +57,15 @@
       "category": "數位黃金",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 49226.9,
-      "change_24h_pct": -1.42,
-      "change_7d_pct": 0.08,
-      "ma20": 47337.2,
-      "dist_ma20_pct": 3.99,
+      "close": 49286.3,
+      "change_24h_pct": -0.07,
+      "change_7d_pct": -1.14,
+      "ma20": 47426.2,
+      "dist_ma20_pct": 3.92,
       "high_20d": 49938.2,
       "low_20d": 43988.5,
-      "vol_ratio": 1.06,
-      "rsi14": 64.3
+      "vol_ratio": 0.95,
+      "rsi14": 62.2
     },
     "eth": {
       "code": "ETH",
@@ -73,15 +73,15 @@
       "category": "智慧合約",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 1591.5,
-      "change_24h_pct": -0.19,
-      "change_7d_pct": 2.02,
-      "ma20": 1512.8,
-      "dist_ma20_pct": 5.2,
-      "high_20d": 1594.6,
+      "close": 1595.7,
+      "change_24h_pct": -0.12,
+      "change_7d_pct": 0.5,
+      "ma20": 1520.0,
+      "dist_ma20_pct": 4.98,
+      "high_20d": 1597.6,
       "low_20d": 1358.8,
-      "vol_ratio": 0.94,
-      "rsi14": 66.9
+      "vol_ratio": 0.88,
+      "rsi14": 60.5
     },
     "sol": {
       "code": "SOL",
@@ -89,15 +89,15 @@
       "category": "高速公鏈",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 60.0,
-      "change_24h_pct": -0.61,
-      "change_7d_pct": -2.05,
-      "ma20": 58.61,
-      "dist_ma20_pct": 2.36,
+      "close": 60.05,
+      "change_24h_pct": 0.48,
+      "change_7d_pct": -2.14,
+      "ma20": 58.75,
+      "dist_ma20_pct": 2.21,
       "high_20d": 61.36,
       "low_20d": 54.15,
-      "vol_ratio": 1.18,
-      "rsi14": 62.1
+      "vol_ratio": 1.1,
+      "rsi14": 57.7
     },
     "ibit": {
       "code": "IBIT",
@@ -131,8 +131,8 @@
       "vol_ratio": 1.1,
       "rsi14": 49.6
     },
-    "eth_btc_ratio": 0.03233,
-    "alts_up": 1,
+    "eth_btc_ratio": 0.03238,
+    "alts_up": 8,
     "alts_total": 11
   },
   "radar": {
@@ -147,8 +147,8 @@
       {
         "title": "BTC vs 山寨幣資金輪動",
         "severity": "low",
-        "metric": "BTC -1.42% vs 山寨均 -1.50%（ETH/BTC 0.03233）",
-        "interpretation": "大餅與山寨步調同步；11 檔主流山寨幣今日上漲 1 檔、下跌 10 檔。"
+        "metric": "BTC -0.07% vs 山寨均 +0.25%（ETH/BTC 0.03238）",
+        "interpretation": "大餅與山寨步調同步；11 檔主流山寨幣今日上漲 8 檔、下跌 3 檔。"
       },
       {
         "title": "華爾街現貨 ETF 與概念股連動",
@@ -159,8 +159,8 @@
       {
         "title": "比特幣關鍵月線位階",
         "severity": "medium",
-        "metric": "BTC $49,226.9 ｜ 20MA $47,337.2（+3.99%）",
-        "interpretation": "比特幣目前位於 20 日均線上方，20 日區間為 $43,988 ～ $49,938，RSI14 為 64.3。"
+        "metric": "BTC $49,286.3 ｜ 20MA $47,426.2（+3.92%）",
+        "interpretation": "比特幣目前位於 20 日均線上方，20 日區間為 $43,988 ～ $49,938，RSI14 為 62.2。"
       }
     ]
   },
@@ -171,15 +171,15 @@
       "category": "數位黃金",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 49226.9,
-      "change_24h_pct": -1.42,
-      "change_7d_pct": 0.08,
-      "ma20": 47337.2,
-      "dist_ma20_pct": 3.99,
+      "close": 49286.3,
+      "change_24h_pct": -0.07,
+      "change_7d_pct": -1.14,
+      "ma20": 47426.2,
+      "dist_ma20_pct": 3.92,
       "high_20d": 49938.2,
       "low_20d": 43988.5,
-      "vol_ratio": 1.06,
-      "rsi14": 64.3
+      "vol_ratio": 0.95,
+      "rsi14": 62.2
     },
     {
       "code": "ETH",
@@ -187,15 +187,15 @@
       "category": "智慧合約",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 1591.5,
-      "change_24h_pct": -0.19,
-      "change_7d_pct": 2.02,
-      "ma20": 1512.8,
-      "dist_ma20_pct": 5.2,
-      "high_20d": 1594.6,
+      "close": 1595.7,
+      "change_24h_pct": -0.12,
+      "change_7d_pct": 0.5,
+      "ma20": 1520.0,
+      "dist_ma20_pct": 4.98,
+      "high_20d": 1597.6,
       "low_20d": 1358.8,
-      "vol_ratio": 0.94,
-      "rsi14": 66.9
+      "vol_ratio": 0.88,
+      "rsi14": 60.5
     },
     {
       "code": "SOL",
@@ -203,15 +203,15 @@
       "category": "高速公鏈",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 60.0,
-      "change_24h_pct": -0.61,
-      "change_7d_pct": -2.05,
-      "ma20": 58.61,
-      "dist_ma20_pct": 2.36,
+      "close": 60.05,
+      "change_24h_pct": 0.48,
+      "change_7d_pct": -2.14,
+      "ma20": 58.75,
+      "dist_ma20_pct": 2.21,
       "high_20d": 61.36,
       "low_20d": 54.15,
-      "vol_ratio": 1.18,
-      "rsi14": 62.1
+      "vol_ratio": 1.1,
+      "rsi14": 57.7
     },
     {
       "code": "BNB",
@@ -219,15 +219,15 @@
       "category": "交易所公鏈",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 464.89,
-      "change_24h_pct": 0.33,
-      "change_7d_pct": 0.33,
-      "ma20": 452.08,
-      "dist_ma20_pct": 2.83,
+      "close": 461.52,
+      "change_24h_pct": -0.32,
+      "change_7d_pct": -1.31,
+      "ma20": 452.58,
+      "dist_ma20_pct": 1.98,
       "high_20d": 467.64,
       "low_20d": 429.83,
-      "vol_ratio": 1.03,
-      "rsi14": 66.1
+      "vol_ratio": 0.98,
+      "rsi14": 60.9
     },
     {
       "code": "XRP",
@@ -235,15 +235,15 @@
       "category": "跨境支付",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 0.7406,
-      "change_24h_pct": -2.16,
-      "change_7d_pct": -8.82,
-      "ma20": 0.7718,
-      "dist_ma20_pct": -4.04,
+      "close": 0.741,
+      "change_24h_pct": 0.26,
+      "change_7d_pct": -9.51,
+      "ma20": 0.7699,
+      "dist_ma20_pct": -3.75,
       "high_20d": 0.8189,
       "low_20d": 0.7331,
-      "vol_ratio": 1.01,
-      "rsi14": 45.7
+      "vol_ratio": 0.94,
+      "rsi14": 43.8
     },
     {
       "code": "DOGE",
@@ -251,15 +251,15 @@
       "category": "迷因龍頭",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 0.0461,
-      "change_24h_pct": -1.87,
-      "change_7d_pct": -8.16,
+      "close": 0.0463,
+      "change_24h_pct": 0.44,
+      "change_7d_pct": -7.91,
       "ma20": 0.0477,
-      "dist_ma20_pct": -3.35,
+      "dist_ma20_pct": -2.83,
       "high_20d": 0.0511,
       "low_20d": 0.0441,
-      "vol_ratio": 0.77,
-      "rsi14": 51.6
+      "vol_ratio": 0.71,
+      "rsi14": 44.9
     },
     {
       "code": "ADA",
@@ -267,15 +267,15 @@
       "category": "公鏈生態",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 0.1238,
-      "change_24h_pct": -2.18,
-      "change_7d_pct": -5.62,
-      "ma20": 0.1261,
-      "dist_ma20_pct": -1.79,
+      "close": 0.1253,
+      "change_24h_pct": 0.45,
+      "change_7d_pct": -4.13,
+      "ma20": 0.1262,
+      "dist_ma20_pct": -0.73,
       "high_20d": 0.1337,
       "low_20d": 0.1176,
-      "vol_ratio": 1.65,
-      "rsi14": 46.2
+      "vol_ratio": 1.46,
+      "rsi14": 42.1
     },
     {
       "code": "AVAX",
@@ -283,15 +283,15 @@
       "category": "公鏈生態",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 5.48,
-      "change_24h_pct": -2.56,
-      "change_7d_pct": -8.31,
-      "ma20": 5.76,
-      "dist_ma20_pct": -4.91,
+      "close": 5.53,
+      "change_24h_pct": 0.4,
+      "change_7d_pct": -6.79,
+      "ma20": 5.75,
+      "dist_ma20_pct": -3.92,
       "high_20d": 6.14,
-      "low_20d": 5.48,
-      "vol_ratio": 0.9,
-      "rsi14": 37.1
+      "low_20d": 5.5,
+      "vol_ratio": 0.83,
+      "rsi14": 32.3
     },
     {
       "code": "LINK",
@@ -299,15 +299,15 @@
       "category": "預言機 / RWA",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 7.38,
-      "change_24h_pct": -3.18,
-      "change_7d_pct": -7.04,
-      "ma20": 7.54,
-      "dist_ma20_pct": -2.11,
+      "close": 7.41,
+      "change_24h_pct": 0.16,
+      "change_7d_pct": -6.72,
+      "ma20": 7.55,
+      "dist_ma20_pct": -1.89,
       "high_20d": 7.95,
       "low_20d": 6.88,
-      "vol_ratio": 0.96,
-      "rsi14": 48.6
+      "vol_ratio": 0.95,
+      "rsi14": 39.0
     },
     {
       "code": "DOT",
@@ -315,15 +315,15 @@
       "category": "跨鏈基礎",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 0.5249,
-      "change_24h_pct": -2.64,
-      "change_7d_pct": -6.18,
-      "ma20": 0.5498,
-      "dist_ma20_pct": -4.53,
+      "close": 0.5309,
+      "change_24h_pct": 1.83,
+      "change_7d_pct": -5.32,
+      "ma20": 0.5492,
+      "dist_ma20_pct": -3.34,
       "high_20d": 0.5954,
       "low_20d": 0.5183,
-      "vol_ratio": 0.96,
-      "rsi14": 35.7
+      "vol_ratio": 0.95,
+      "rsi14": 33.2
     },
     {
       "code": "LTC",
@@ -331,15 +331,15 @@
       "category": "支付公鏈",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 39.88,
-      "change_24h_pct": -0.63,
-      "change_7d_pct": -6.38,
-      "ma20": 41.25,
-      "dist_ma20_pct": -3.33,
+      "close": 39.57,
+      "change_24h_pct": -0.98,
+      "change_7d_pct": -6.18,
+      "ma20": 41.24,
+      "dist_ma20_pct": -4.04,
       "high_20d": 43.9,
       "low_20d": 39.37,
-      "vol_ratio": 0.73,
-      "rsi14": 44.7
+      "vol_ratio": 0.75,
+      "rsi14": 39.6
     },
     {
       "code": "BCH",
@@ -347,15 +347,15 @@
       "category": "支付公鏈",
       "group": "coin",
       "date": "2027-01-01",
-      "close": 184.11,
-      "change_24h_pct": -0.77,
-      "change_7d_pct": -0.55,
-      "ma20": 182.66,
-      "dist_ma20_pct": 0.8,
+      "close": 183.8,
+      "change_24h_pct": 0.19,
+      "change_7d_pct": -2.05,
+      "ma20": 182.52,
+      "dist_ma20_pct": 0.7,
       "high_20d": 187.66,
       "low_20d": 175.42,
-      "vol_ratio": 0.87,
-      "rsi14": 54.8
+      "vol_ratio": 0.83,
+      "rsi14": 55.5
     }
   ],
   "wallst": [
