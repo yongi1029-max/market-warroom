@@ -1,6 +1,14 @@
 {
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "dates": [
+    {
+      "date": "2027-01-02",
+      "btc_close": 48999.8,
+      "btc_change_pct": -0.66,
+      "fng": 19,
+      "score": 2,
+      "label": "溫和偏多"
+    },
     {
       "date": "2027-01-01",
       "btc_close": 49421.6,
