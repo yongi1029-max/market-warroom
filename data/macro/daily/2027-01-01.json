@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 07:30 (台北)",
+  "generated_at": "2027-01-01 11:46 (台北)",
   "source_note": "同步自 Yahoo Finance 全球外匯、美國公債殖利率與大宗商品公開行情",
   "regime": {
     "score": -1,
@@ -9,7 +9,7 @@
     "label": "美元利率偏緊",
     "tone": "bearish",
     "headline": "美債 10Y 報 5.200%（+14.4 bp），美元指數 107.45、台幣 33.114｜美元利率偏緊",
-    "summary": "美國公債殖利率曲線 10Y−3M 利差為 +89.3 bp（正常正斜率）。美元指數 DXY 收 107.45（+0.42%），美元兌台幣 33.114（台幣偏貶），美元兌日圓 162.75，綜合宏觀流動性評分 -1 分（美元利率偏緊）。",
+    "summary": "美國公債殖利率曲線 10Y−3M 利差為 +89.3 bp（正常正斜率）。美元指數 DXY 收 107.45（+0.42%），美元兌台幣 33.114（台幣偏貶），美元兌日圓 162.86，綜合宏觀流動性評分 -1 分（美元利率偏緊）。",
     "dimensions": [
       {
         "name": "10Y 美債殖利率壓力",
@@ -39,7 +39,7 @@
         "name": "日圓套利穩定度",
         "score": 1,
         "max": 1,
-        "detail": "USD/JPY 162.75（5日 +0.58%）"
+        "detail": "USD/JPY 162.86（5日 +0.65%）"
       }
     ]
   },
@@ -192,15 +192,15 @@
       "tenor": "",
       "date": "2026-12-31",
       "close": 33.114,
-      "prev_close": 33.114,
+      "prev_close": 33.067,
       "val_20d_ago": 32.918,
-      "diff_1d": 0.0,
+      "diff_1d": 0.047,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.0,
+      "change_1d_pct": 0.14,
       "change_5d_pct": 0.18,
       "change_20d_pct": 0.6,
-      "ma20": 33.041,
-      "dist_ma20_pct": 0.22,
+      "ma20": 33.039,
+      "dist_ma20_pct": 0.23,
       "rsi14": 56.2
     },
     "usdjpy": {
@@ -210,17 +210,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-31",
-      "close": 162.75,
-      "prev_close": 162.75,
+      "close": 162.86,
+      "prev_close": 162.43,
       "val_20d_ago": 160.93,
-      "diff_1d": 0.0,
+      "diff_1d": 0.44,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.0,
-      "change_5d_pct": 0.58,
-      "change_20d_pct": 1.13,
-      "ma20": 161.68,
-      "dist_ma20_pct": 0.66,
-      "rsi14": 70.2
+      "change_1d_pct": 0.27,
+      "change_5d_pct": 0.65,
+      "change_20d_pct": 1.2,
+      "ma20": 161.67,
+      "dist_ma20_pct": 0.74,
+      "rsi14": 67.7
     },
     "gold": {
       "code": "GOLD",
@@ -273,13 +273,13 @@
       {
         "title": "美元兌台幣（USD/TWD）熱錢溫度",
         "severity": "medium",
-        "metric": "USD/TWD 33.114（單日 +0.00% ｜ 5日 +0.18%）",
+        "metric": "USD/TWD 33.114（單日 +0.14% ｜ 5日 +0.18%）",
         "interpretation": "台幣偏貶（留意熱錢外流）。當美元兌台幣走低（台幣升值）通常伴隨外資匯入台股；反之走高則代表資金撤出或避險需求升溫。"
       },
       {
         "title": "日圓套利交易（USD/JPY）波動監控",
         "severity": "low",
-        "metric": "USD/JPY 162.75（單日 +0.00% ｜ 5日 +0.58%）",
+        "metric": "USD/JPY 162.86（單日 +0.27% ｜ 5日 +0.65%）",
         "interpretation": "日圓若短線急升（USD/JPY 大跌），易觸發全球日圓套利交易（Carry Trade）平倉賣壓，拖累美日台科技股。"
       },
       {
@@ -396,15 +396,15 @@
       "tenor": "",
       "date": "2026-12-31",
       "close": 33.114,
-      "prev_close": 33.114,
+      "prev_close": 33.067,
       "val_20d_ago": 32.918,
-      "diff_1d": 0.0,
+      "diff_1d": 0.047,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.0,
+      "change_1d_pct": 0.14,
       "change_5d_pct": 0.18,
       "change_20d_pct": 0.6,
-      "ma20": 33.041,
-      "dist_ma20_pct": 0.22,
+      "ma20": 33.039,
+      "dist_ma20_pct": 0.23,
       "rsi14": 56.2
     },
     {
@@ -414,17 +414,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-31",
-      "close": 162.75,
-      "prev_close": 162.75,
+      "close": 162.86,
+      "prev_close": 162.43,
       "val_20d_ago": 160.93,
-      "diff_1d": 0.0,
+      "diff_1d": 0.44,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.0,
-      "change_5d_pct": 0.58,
-      "change_20d_pct": 1.13,
-      "ma20": 161.68,
-      "dist_ma20_pct": 0.66,
-      "rsi14": 70.2
+      "change_1d_pct": 0.27,
+      "change_5d_pct": 0.65,
+      "change_20d_pct": 1.2,
+      "ma20": 161.67,
+      "dist_ma20_pct": 0.74,
+      "rsi14": 67.7
     },
     {
       "code": "EUR/USD",
@@ -433,17 +433,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-31",
-      "close": 1.054,
-      "prev_close": 1.054,
+      "close": 1.0552,
+      "prev_close": 1.0597,
       "val_20d_ago": 1.0813,
-      "diff_1d": 0.0,
+      "diff_1d": -0.0045,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.0,
-      "change_5d_pct": -1.26,
-      "change_20d_pct": -2.53,
-      "ma20": 1.0728,
-      "dist_ma20_pct": -1.75,
-      "rsi14": 28.6
+      "change_1d_pct": -0.43,
+      "change_5d_pct": -1.15,
+      "change_20d_pct": -2.42,
+      "ma20": 1.0732,
+      "dist_ma20_pct": -1.67,
+      "rsi14": 29.3
     },
     {
       "code": "GBP/USD",
@@ -452,17 +452,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-31",
-      "close": 1.2677,
-      "prev_close": 1.2677,
+      "close": 1.2667,
+      "prev_close": 1.2701,
       "val_20d_ago": 1.2966,
-      "diff_1d": -0.0,
+      "diff_1d": -0.0034,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.0,
-      "change_5d_pct": -0.57,
-      "change_20d_pct": -2.23,
-      "ma20": 1.2842,
-      "dist_ma20_pct": -1.29,
-      "rsi14": 22.8
+      "change_1d_pct": -0.27,
+      "change_5d_pct": -0.65,
+      "change_20d_pct": -2.3,
+      "ma20": 1.2843,
+      "dist_ma20_pct": -1.37,
+      "rsi14": 22.3
     },
     {
       "code": "USD/CNY",
@@ -471,17 +471,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-31",
-      "close": 6.6654,
-      "prev_close": 6.6654,
+      "close": 6.665,
+      "prev_close": 6.7052,
       "val_20d_ago": 6.66,
-      "diff_1d": -0.0,
+      "diff_1d": -0.0402,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.0,
-      "change_5d_pct": -0.59,
+      "change_1d_pct": -0.6,
+      "change_5d_pct": -0.6,
       "change_20d_pct": 0.08,
-      "ma20": 6.6881,
-      "dist_ma20_pct": -0.34,
-      "rsi14": 41.9
+      "ma20": 6.6901,
+      "dist_ma20_pct": -0.38,
+      "rsi14": 41.7
     },
     {
       "code": "AUD/USD",
@@ -490,17 +490,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2026-12-31",
-      "close": 0.6478,
-      "prev_close": 0.6478,
+      "close": 0.6472,
+      "prev_close": 0.6471,
       "val_20d_ago": 0.662,
-      "diff_1d": 0.0,
+      "diff_1d": 0.0001,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.0,
-      "change_5d_pct": -0.39,
-      "change_20d_pct": -2.15,
+      "change_1d_pct": 0.01,
+      "change_5d_pct": -0.48,
+      "change_20d_pct": -2.24,
       "ma20": 0.6507,
-      "dist_ma20_pct": -0.45,
-      "rsi14": 47.7
+      "dist_ma20_pct": -0.53,
+      "rsi14": 46.9
     }
   ],
   "commodities": [
