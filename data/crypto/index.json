@@ -3,10 +3,10 @@
   "dates": [
     {
       "date": "2027-01-01",
-      "btc_close": 49286.3,
-      "btc_change_pct": -0.07,
+      "btc_close": 49421.6,
+      "btc_change_pct": 0.2,
       "fng": 19,
-      "score": 1,
+      "score": 2,
       "label": "溫和偏多"
     },
     {
