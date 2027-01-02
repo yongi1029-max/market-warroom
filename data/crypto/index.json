@@ -3,11 +3,11 @@
   "dates": [
     {
       "date": "2027-01-02",
-      "btc_close": 47187.6,
-      "btc_change_pct": -4.33,
+      "btc_close": 46935.1,
+      "btc_change_pct": -0.87,
       "fng": 12,
-      "score": -3,
-      "label": "震盪偏弱"
+      "score": -4,
+      "label": "恐慌警戒"
     },
     {
       "date": "2027-01-01",

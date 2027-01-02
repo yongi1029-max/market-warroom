@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 11:25 (台北)",
+  "generated_at": "2027-01-02 15:15 (台北)",
   "source_note": "同步自 Yahoo Finance 全球外匯、美國公債殖利率與大宗商品公開行情",
   "regime": {
     "score": -1,
@@ -471,17 +471,17 @@
       "group": "fx",
       "tenor": "",
       "date": "2027-01-01",
-      "close": 6.6543,
+      "close": 6.665,
       "prev_close": 6.7052,
       "val_20d_ago": 6.66,
-      "diff_1d": -0.0509,
+      "diff_1d": -0.0402,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.76,
-      "change_5d_pct": -0.76,
-      "change_20d_pct": -0.09,
-      "ma20": 6.6896,
-      "dist_ma20_pct": -0.53,
-      "rsi14": 36.7
+      "change_1d_pct": -0.6,
+      "change_5d_pct": -0.6,
+      "change_20d_pct": 0.08,
+      "ma20": 6.6901,
+      "dist_ma20_pct": -0.38,
+      "rsi14": 41.7
     },
     {
       "code": "AUD/USD",
@@ -489,7 +489,7 @@
       "tag": "商品風險貨幣",
       "group": "fx",
       "tenor": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "close": 0.6478,
       "prev_close": 0.6471,
       "val_20d_ago": 0.662,
