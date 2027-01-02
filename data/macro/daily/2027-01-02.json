@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 07:30 (台北)",
+  "generated_at": "2027-01-02 11:25 (台北)",
   "source_note": "同步自 Yahoo Finance 全球外匯、美國公債殖利率與大宗商品公開行情",
   "regime": {
     "score": -1,
@@ -39,7 +39,7 @@
         "name": "日圓套利穩定度",
         "score": 1,
         "max": 1,
-        "detail": "USD/JPY 162.55（5日 +0.40%）"
+        "detail": "USD/JPY 162.55（5日 +0.46%）"
       }
     ]
   },
@@ -211,16 +211,16 @@
       "tenor": "",
       "date": "2027-01-01",
       "close": 162.55,
-      "prev_close": 162.55,
-      "val_20d_ago": 160.74,
-      "diff_1d": -0.0,
+      "prev_close": 162.43,
+      "val_20d_ago": 160.93,
+      "diff_1d": 0.12,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.0,
-      "change_5d_pct": 0.4,
-      "change_20d_pct": 1.13,
-      "ma20": 161.73,
-      "dist_ma20_pct": 0.51,
-      "rsi14": 67.7
+      "change_1d_pct": 0.08,
+      "change_5d_pct": 0.46,
+      "change_20d_pct": 1.0,
+      "ma20": 161.65,
+      "dist_ma20_pct": 0.56,
+      "rsi14": 64.7
     },
     "gold": {
       "code": "GOLD",
@@ -279,7 +279,7 @@
       {
         "title": "日圓套利交易（USD/JPY）波動監控",
         "severity": "low",
-        "metric": "USD/JPY 162.55（單日 -0.00% ｜ 5日 +0.40%）",
+        "metric": "USD/JPY 162.55（單日 +0.08% ｜ 5日 +0.46%）",
         "interpretation": "日圓若短線急升（USD/JPY 大跌），易觸發全球日圓套利交易（Carry Trade）平倉賣壓，拖累美日台科技股。"
       },
       {
@@ -415,16 +415,16 @@
       "tenor": "",
       "date": "2027-01-01",
       "close": 162.55,
-      "prev_close": 162.55,
-      "val_20d_ago": 160.74,
-      "diff_1d": -0.0,
+      "prev_close": 162.43,
+      "val_20d_ago": 160.93,
+      "diff_1d": 0.12,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.0,
-      "change_5d_pct": 0.4,
-      "change_20d_pct": 1.13,
-      "ma20": 161.73,
-      "dist_ma20_pct": 0.51,
-      "rsi14": 67.7
+      "change_1d_pct": 0.08,
+      "change_5d_pct": 0.46,
+      "change_20d_pct": 1.0,
+      "ma20": 161.65,
+      "dist_ma20_pct": 0.56,
+      "rsi14": 64.7
     },
     {
       "code": "EUR/USD",
@@ -434,16 +434,16 @@
       "tenor": "",
       "date": "2027-01-01",
       "close": 1.0544,
-      "prev_close": 1.0544,
-      "val_20d_ago": 1.0822,
-      "diff_1d": -0.0,
+      "prev_close": 1.0597,
+      "val_20d_ago": 1.0813,
+      "diff_1d": -0.0053,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.0,
-      "change_5d_pct": -1.44,
-      "change_20d_pct": -2.57,
-      "ma20": 1.0718,
-      "dist_ma20_pct": -1.62,
-      "rsi14": 25.5
+      "change_1d_pct": -0.5,
+      "change_5d_pct": -1.22,
+      "change_20d_pct": -2.49,
+      "ma20": 1.0731,
+      "dist_ma20_pct": -1.75,
+      "rsi14": 28.8
     },
     {
       "code": "GBP/USD",
@@ -453,16 +453,16 @@
       "tenor": "",
       "date": "2027-01-01",
       "close": 1.2677,
-      "prev_close": 1.2677,
-      "val_20d_ago": 1.2985,
-      "diff_1d": -0.0,
+      "prev_close": 1.2701,
+      "val_20d_ago": 1.2966,
+      "diff_1d": -0.0024,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.0,
-      "change_5d_pct": -0.85,
-      "change_20d_pct": -2.37,
-      "ma20": 1.2829,
-      "dist_ma20_pct": -1.18,
-      "rsi14": 21.0
+      "change_1d_pct": -0.19,
+      "change_5d_pct": -0.57,
+      "change_20d_pct": -2.23,
+      "ma20": 1.2843,
+      "dist_ma20_pct": -1.3,
+      "rsi14": 22.8
     },
     {
       "code": "USD/CNY",
@@ -472,15 +472,15 @@
       "tenor": "",
       "date": "2027-01-01",
       "close": 6.6543,
-      "prev_close": 6.6543,
-      "val_20d_ago": 6.6701,
-      "diff_1d": -0.0,
+      "prev_close": 6.7052,
+      "val_20d_ago": 6.66,
+      "diff_1d": -0.0509,
       "diff_bp": 0.0,
-      "change_1d_pct": -0.0,
+      "change_1d_pct": -0.76,
       "change_5d_pct": -0.76,
-      "change_20d_pct": -0.24,
-      "ma20": 6.6893,
-      "dist_ma20_pct": -0.52,
+      "change_20d_pct": -0.09,
+      "ma20": 6.6896,
+      "dist_ma20_pct": -0.53,
       "rsi14": 36.7
     },
     {
@@ -491,16 +491,16 @@
       "tenor": "",
       "date": "2027-01-01",
       "close": 0.6478,
-      "prev_close": 0.6478,
-      "val_20d_ago": 0.6586,
-      "diff_1d": 0.0,
+      "prev_close": 0.6471,
+      "val_20d_ago": 0.662,
+      "diff_1d": 0.0007,
       "diff_bp": 0.0,
-      "change_1d_pct": 0.01,
-      "change_5d_pct": -0.49,
-      "change_20d_pct": -1.64,
-      "ma20": 0.65,
-      "dist_ma20_pct": -0.34,
-      "rsi14": 42.6
+      "change_1d_pct": 0.1,
+      "change_5d_pct": -0.39,
+      "change_20d_pct": -2.15,
+      "ma20": 0.6507,
+      "dist_ma20_pct": -0.44,
+      "rsi14": 47.8
     }
   ],
   "commodities": [

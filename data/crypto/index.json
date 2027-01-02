@@ -3,9 +3,9 @@
   "dates": [
     {
       "date": "2027-01-02",
-      "btc_close": 47237.3,
-      "btc_change_pct": -4.23,
-      "fng": 19,
+      "btc_close": 47187.6,
+      "btc_change_pct": -4.33,
+      "fng": 12,
       "score": -3,
       "label": "震盪偏弱"
     },
